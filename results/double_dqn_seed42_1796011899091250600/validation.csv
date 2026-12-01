@@ -1,0 +1,2 @@
+algorithm,seed,total_steps,mean_reward,std_reward,mean_distance,success_rate
+double_dqn,42,1000,-415.0,0.0,40.0,0.0

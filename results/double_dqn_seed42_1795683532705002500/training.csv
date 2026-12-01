@@ -1,0 +1,2 @@
+agent,level,seed,episode,total_steps,episode_steps,reward,max_x,success,truncated,epsilon,loss,elapsed_seconds
+double_dqn,1-1,42,1,846,846,972.5,1222,0,False,0.40075000000000005,0.8065287651703319,67.15027230000123

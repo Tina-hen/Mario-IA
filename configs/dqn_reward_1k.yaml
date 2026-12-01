@@ -1,0 +1,27 @@
+algorithm: dqn
+
+level: "1-1"
+seed: 42
+
+device: cpu
+
+total_steps: 1000
+max_episode_steps: 10000
+
+learning_rate: 0.0001
+gamma: 0.75
+
+buffer_size: 2000
+batch_size: 32
+
+learning_starts: 100
+train_frequency: 4
+target_update_frequency: 100
+
+epsilon_start: 1.0
+epsilon_end: 0.1
+epsilon_decay_steps: 800
+
+reward_shaping: true
+death_penalty: 50.0
+success_bonus: 100.0

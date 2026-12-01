@@ -1,0 +1,2 @@
+agent,level,episode,seed,reward,max_x,steps,success,truncated,duration
+double_dqn,1-1,1,1000,239.0,304,36,0,False,2.172316000011051

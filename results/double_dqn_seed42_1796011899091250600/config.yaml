@@ -1,0 +1,30 @@
+algorithm: double_dqn
+
+level: "1-1"
+seed: 42
+
+device: auto
+
+total_steps: 1000
+max_episode_steps: 10000
+
+learning_rate: 0.0001
+gamma: 0.99
+
+buffer_size: 20000
+batch_size: 32
+
+learning_starts: 5000
+train_frequency: 4
+target_update_frequency: 1000
+
+epsilon_start: 1.0
+epsilon_end: 0.1
+epsilon_decay_steps: 80000
+
+reward_shaping: true
+death_penalty: 50.0
+success_bonus: 100.0
+
+eval_frequency: 5000
+eval_episodes: 3
