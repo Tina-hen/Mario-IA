@@ -3,3 +3,12 @@ __pycache__/
 *.pyc
 .vscode/
 .conda/
+.venv/
+.venv-py312/
+__pycache__/
+*.pyc
+
+.venv/
+.venv-py312/
+__pycache__/
+*.pyc
