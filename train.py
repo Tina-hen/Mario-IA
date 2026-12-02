@@ -100,7 +100,7 @@ def train(config_path):
 
     validation_results = []
 
-    best_reward = float("-inf")
+    best_score = (-float("inf"),) * 3
 
     eval_frequency = cfg.get("eval_frequency", 10000)
 
@@ -119,9 +119,32 @@ def train(config_path):
     start_time = time.perf_counter()
 
     try:
+        if initial_model:
+            metrics = validate_agent(
+                agent=agent,
+                level=cfg["level"],
+                max_steps=cfg["max_episode_steps"],
+                episodes=eval_episodes
+            )
+
+            best_score = (
+                metrics["success_rate"],
+                metrics["mean_distance"],
+                metrics["mean_reward"]
+            )
+
+            validation_results.append({
+                "algorithm": algorithm,
+                "seed": seed,
+                "total_steps": 0,
+                **metrics
+            })
+
+            agent.save(model_dir / "best_model.pt")
+
+            print("VALIDACION INICIAL:", metrics)
 
         for step in range(1, cfg["total_steps"] + 1):
-
             # Decaimiento lineal de epsilon
             progress = min(
                 step / cfg["epsilon_decay_steps"],
@@ -262,9 +285,14 @@ def train(config_path):
                     f"Exito: {metrics['success_rate']:.2f}%"
                 )
 
-                if metrics["mean_reward"] > best_reward:
+                score = (
+                    metrics["success_rate"],
+                    metrics["mean_distance"],
+                    metrics["mean_reward"]
+                )
 
-                    best_reward = metrics["mean_reward"]
+                if score > best_score:
+                    best_score = score
 
                     agent.save(
                         model_dir / "best_model.pt"
