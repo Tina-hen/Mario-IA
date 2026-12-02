@@ -141,13 +141,17 @@ def train(config_path):
             )
 
             # Guardar experiencia
+            learning_reward = reward * cfg.get(
+                "reward_scale", 1.0
+            )
+
             agent.memory.add(
                 obs,
                 action,
-                reward,
+                learning_reward,
                 next_obs,
                 terminated
-            )
+                )
 
             obs = next_obs
 
