@@ -138,6 +138,18 @@ class RewardShaping(gym.Wrapper):
         self.death_penalty = death_penalty
         self.success_bonus = success_bonus
 
+        self.max_x = 0
+        self.stuck_steps = 0
+
+    def reset(self, **kwargs):
+
+        obs, info = self.env.reset(**kwargs)
+
+        self.max_x = info.get("x_pos", 0)
+        self.stuck_steps = 0
+
+        return obs, info
+
     def step(self, action):
 
         obs, reward, terminated, truncated, info = (
@@ -146,12 +158,26 @@ class RewardShaping(gym.Wrapper):
 
         original_reward = float(reward)
         reward = original_reward
-
         info = dict(info)
 
+        x = info.get("x_pos", 0)
+
+        # Comprobar si Mario consigue avanzar
+        if x > self.max_x:
+            self.max_x = x
+            self.stuck_steps = 0
+        else:
+            self.stuck_steps += 1
+
+        # Penalizar el estancamiento prolongado
+        if self.stuck_steps >= 120:
+            reward -= 0.5
+
+        # Recompensa por completar el nivel
         if info.get("flag_get", False):
             reward += self.success_bonus
 
+        # Penalizacion por muerte
         elif terminated:
             reward -= self.death_penalty
 

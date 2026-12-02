@@ -17,6 +17,8 @@ learning_starts: 5000
 train_frequency: 4
 target_update_frequency: 1000
 
+success_fraction: 0.0
+
 epsilon_start: 0.2
 epsilon_end: 0.05
 epsilon_decay_steps: 40000

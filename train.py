@@ -74,6 +74,9 @@ def train(config_path):
         device=device
     )
     # Cargar un modelo previamente entrenado
+    agent.memory.success_fraction = cfg.get(
+        "success_fraction", 0.0
+        )
     initial_model = cfg.get("initial_model")
 
     if initial_model:
@@ -210,6 +213,10 @@ def train(config_path):
 
             # Fin del episodio
             if terminated or truncated:
+
+                agent.memory.finish_episode(
+                    success=bool(info.get("flag_get", False))
+                )
 
                 episode += 1
 
@@ -379,3 +386,4 @@ if __name__ == "__main__":
 # $model = Get-ChildItem models -Directory -Filter "double_dqn_seed*" | Sort-Object LastWriteTime -Descending | Select-Object -First 1
 # .\.venv\Scripts\python.exe evaluate.py --model "$($model.FullName)\best_model.pt" --level 1-1 --episodes 1 --render
 
+# 
