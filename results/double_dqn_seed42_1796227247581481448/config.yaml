@@ -1,0 +1,35 @@
+algorithm: double_dqn
+level: "1-1"
+seed: 42
+device: cuda
+
+initial_model: "models/double_dqn_seed42_1796225894990302421/best_model.pt"
+#initial_model: "models/double_dqn_seed42_1796222040649520223/best_model.pt"
+#initial_model: "models/double_dqn_seed42_1795683532705002500/best_model.pt"
+#"double_dqn_seed42_1795683532705002500" Ahora porbamos con esto 
+# "models/double_dqn_seed42_1796214573987127013/best_model.pt"
+total_steps: 50000
+max_episode_steps: 1000000
+
+learning_rate: 0.000025
+gamma: 0.995
+
+buffer_size: 50000
+batch_size: 32
+learning_starts: 5000
+train_frequency: 4
+target_update_frequency: 1000
+
+success_fraction: 0.0
+
+epsilon_start: 0.3
+epsilon_end: 0.1
+epsilon_decay_steps: 40000
+
+reward_shaping: true
+death_penalty: 25.0
+success_bonus: 300.0
+reward_scale: 0.1
+
+eval_frequency: 2500
+eval_episodes: 3

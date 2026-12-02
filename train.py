@@ -77,6 +77,9 @@ def train(config_path):
     agent.memory.success_fraction = cfg.get(
         "success_fraction", 0.0
         )
+    agent.memory.n_step = cfg.get("n_step", 1)
+    agent.memory.gamma = cfg["gamma"]
+
     initial_model = cfg.get("initial_model")
 
     if initial_model:
@@ -118,6 +121,10 @@ def train(config_path):
     max_x = info.get("x_pos", 0)
 
     epsilon = cfg["epsilon_start"]
+
+    stuck_steps = 0
+    exploration_remaining = 0
+    exploration_action = None
 
     start_time = time.perf_counter()
 
@@ -163,9 +170,24 @@ def train(config_path):
             )
 
             # Seleccionar accion
-            action = agent.select_action(
-                obs, epsilon
-            )
+            # Exploracion adicional ante estancamiento
+            if stuck_steps >= 15 and exploration_remaining == 0:
+
+                exploration_action = random.randrange(
+                    env.action_space.n
+                )
+
+                exploration_remaining = 4
+                stuck_steps = 0
+
+            if exploration_remaining > 0:
+
+                action = exploration_action
+                exploration_remaining -= 1
+
+            else:
+
+                action = agent.select_action(obs, epsilon)
 
             # Interactuar con Mario
             next_obs, reward, terminated, truncated, info = (
@@ -182,7 +204,8 @@ def train(config_path):
                 action,
                 learning_reward,
                 next_obs,
-                terminated
+                terminated,
+                truncated
                 )
 
             obs = next_obs
@@ -190,10 +213,15 @@ def train(config_path):
             episode_reward += reward
             episode_steps += 1
 
-            max_x = max(
-                max_x,
-                info.get("x_pos", 0)
-            )
+            
+            current_x = info.get("x_pos", 0)
+
+            if current_x > max_x:
+                stuck_steps = 0
+            else:
+                stuck_steps += 1
+
+            max_x = max(max_x, current_x)
 
             # Entrenar la red
             if (

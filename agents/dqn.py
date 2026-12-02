@@ -73,8 +73,13 @@ class DQNAgent:
         if len(self.memory) < self.batch_size:
             return None
 
-        states, actions, rewards, next_states, dones = (
+        states, actions, rewards, next_states, dones, steps = (
             self.memory.sample(self.batch_size)
+        )
+
+        steps = torch.as_tensor(
+            steps,
+            device=self.device
         )
 
         states = torch.as_tensor(
@@ -107,9 +112,13 @@ class DQNAgent:
 
             next_q = self.compute_next_q(next_states)
 
-            target_q = (
+            '''target_q = (
                 rewards
                 + self.gamma * (1 - dones) * next_q
+            )'''
+            target_q = (
+                rewards
+                + (self.gamma ** steps) * (1 - dones) * next_q
             )
 
         # Calcular error
