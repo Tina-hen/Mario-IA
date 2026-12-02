@@ -147,6 +147,8 @@ class RewardShaping(gym.Wrapper):
 
         self.max_x = info.get("x_pos", 0)
         self.stuck_steps = 0
+        self.previous_score = info.get("score", 0)
+        self.previous_status = info.get("status", "small")
 
         return obs, info
 
@@ -180,6 +182,44 @@ class RewardShaping(gym.Wrapper):
         # Penalizacion por muerte
         elif terminated:
             reward -= self.death_penalty
+
+        # Recompensa adicional por puntuacion
+        current_score = info.get("score", 0)
+
+        if not info.get("flag_get", False):
+            score_gain = max(
+                0,
+                current_score - self.previous_score
+            )
+
+            reward += min(score_gain, 1000) * 0.005
+
+        self.previous_score = current_score
+
+        # Nivel de potenciacion de Mario
+        status_values = {
+            "small": 0,
+            "tall": 1,
+            "fireball": 2
+        }
+
+        current_status = info.get("status", "small")
+
+        previous_power = status_values.get(
+            self.previous_status, 0
+        )
+
+        current_power = status_values.get(
+            current_status, 0
+        )
+
+        # Premiar potenciaciones y penalizar perderlas
+        if not terminated:
+            reward += 20.0 * (
+                current_power - previous_power
+            )
+
+        self.previous_status = current_status
 
         info["original_reward"] = original_reward
         info["shaped_reward"] = reward

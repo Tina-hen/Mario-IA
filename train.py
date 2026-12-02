@@ -106,7 +106,7 @@ def train(config_path):
 
     validation_results = []
 
-    best_score = (-float("inf"),) * 3
+    best_score = (-float("inf"),) * 7
 
     eval_frequency = cfg.get("eval_frequency", 10000)
 
@@ -140,6 +140,10 @@ def train(config_path):
             best_score = (
                 metrics["success_rate"],
                 metrics["mean_distance"],
+                metrics["mean_powerups"],
+                metrics["mean_gameplay_score"],
+                metrics["mean_coins"],
+                metrics["mean_time"],
                 metrics["mean_reward"]
             )
 
@@ -324,9 +328,13 @@ def train(config_path):
                 )
 
                 score = (
-                    metrics["success_rate"],
-                    metrics["mean_distance"],
-                    metrics["mean_reward"]
+                metrics["success_rate"],
+                metrics["mean_distance"],
+                metrics["mean_powerups"],
+                metrics["mean_gameplay_score"],
+                metrics["mean_coins"],
+                metrics["mean_time"],
+                metrics["mean_reward"]
                 )
 
                 if score > best_score:
