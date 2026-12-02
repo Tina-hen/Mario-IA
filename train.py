@@ -73,6 +73,12 @@ def train(config_path):
         batch_size=cfg["batch_size"],
         device=device
     )
+    # Cargar un modelo previamente entrenado
+    initial_model = cfg.get("initial_model")
+
+    if initial_model:
+        agent.load(initial_model)
+        print("Continuando desde:", initial_model)
 
     # Carpetas de resultados
     run_name = (

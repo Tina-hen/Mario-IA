@@ -63,16 +63,17 @@ def generate_frames():
 
             frame = cv2.resize(
                 frame,
-                (768, 720),
+                (384, 360),
                 interpolation=cv2.INTER_NEAREST
             )
+
 
             movement = "+".join(
                 SIMPLE_MOVEMENT[action]
             )
 
             cv2.rectangle(
-                frame, (0, 0), (768, 90),
+                frame, (0, 0), (384, 60),
                 (0, 0, 0), -1
             )
 
@@ -87,17 +88,17 @@ def generate_frames():
                 cv2.putText(
                     frame,
                     line,
-                    (15, 25 + i * 27),
+                    (8, 15 + i * 18),
                     cv2.FONT_HERSHEY_SIMPLEX,
-                    0.65,
+                    0.4,
                     (255, 255, 255),
-                    2
+                    1
                 )
 
             ok, buffer = cv2.imencode(
                 ".jpg",
                 frame,
-                [cv2.IMWRITE_JPEG_QUALITY, 90]
+                [cv2.IMWRITE_JPEG_QUALITY, 65]
             )
 
             if ok:
@@ -109,7 +110,7 @@ def generate_frames():
                     + b"\r\n"
                 )
 
-            time.sleep(0.06)
+            time.sleep(0.03)
 
             if terminated or truncated:
 
@@ -138,7 +139,9 @@ def index():
         <p>Evaluacion en directo | Epsilon = 0</p>
 
         <img src="/video" width="768"
-             style="max-width:95%;border-radius:8px">
+            style="max-width:95%;
+                    image-rendering:pixelated;
+                    border-radius:8px">
 
     </body>
     </html>
