@@ -285,6 +285,9 @@ def train(config_path):
                 obs, info = env.reset(
                     seed=seed + episode
                 )
+                stuck_steps = 0
+                exploration_remaining = 0
+                exploration_action = None
 
                 episode_reward = 0.0
                 episode_steps = 0

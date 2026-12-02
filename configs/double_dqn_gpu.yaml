@@ -36,3 +36,6 @@ eval_episodes: 3
 #initial_model: "models/double_dqn_seed42_1795683532705002500/best_model.pt"
 #"double_dqn_seed42_1795683532705002500" Ahora porbamos con esto 
 # "models/double_dqn_seed42_1796214573987127013/best_model.pt"
+
+# MARIO GANADOR : 
+# python -u live_mario.py --model models/ganador/mario_ganador.pt --level 1-1
