@@ -1,0 +1,11 @@
+algorithm,seed,total_steps,mean_reward,std_reward,mean_distance,success_rate
+double_dqn,42,0,1956.0,0.0,2402.0,0.0
+double_dqn,42,2500,1956.0,0.0,2402.0,0.0
+double_dqn,42,5000,1955.0,0.0,2042.0,0.0
+double_dqn,42,7500,820.0,0.0,899.0,0.0
+double_dqn,42,10000,1332.0,0.0,1415.0,0.0
+double_dqn,42,12500,821.0,0.0,900.0,0.0
+double_dqn,42,15000,632.0,0.0,702.0,0.0
+double_dqn,42,17500,140.0,0.0,595.0,0.0
+double_dqn,42,20000,1739.0,0.0,1816.0,0.0
+double_dqn,42,22500,654.0,0.0,722.0,0.0
