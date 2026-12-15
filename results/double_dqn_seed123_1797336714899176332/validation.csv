@@ -1,0 +1,2 @@
+algorithm,seed,total_steps,mean_reward,std_reward,mean_distance,success_rate,mean_score,mean_gameplay_score,mean_coins,mean_powerups,mean_time,mean_steps
+double_dqn,123,5000,231.0,0.0,296.0,0.0,0.0,0.0,0.0,0.0,392.0,40.0
