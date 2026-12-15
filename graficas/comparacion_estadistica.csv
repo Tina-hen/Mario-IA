@@ -1,0 +1,5 @@
+,Mejor recompensa,Mejor recompensa,Mejor distancia,Mejor distancia,Mejor exito,Mejor exito,Recompensa final,Recompensa final,Distancia final,Distancia final,Exito final,Exito final
+,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std
+Algoritmo,,,,,,,,,,,,
+double_dqn,1232.3333333333333,313.22249812766216,1313.0,311.8092365533773,0.0,0.0,486.0,491.02749413856657,814.3333333333334,278.2379077935523,0.0,0.0
+dqn,787.3333333333334,448.0338528876287,991.0,231.22932339995288,0.0,0.0,212.33333333333334,62.66046068561364,405.6666666666667,163.10834844769084,0.0,0.0

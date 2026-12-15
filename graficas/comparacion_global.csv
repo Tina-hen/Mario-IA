@@ -1,0 +1,5 @@
+Agente,Recompensa,Distancia,Exito
+Aleatorio,578.66,696.3,0.0
+DQN,787.3333333333334,991.0,0.0
+Double DQN,1232.3333333333333,1313.0,0.0
+DDQN optimizado,3074.0,3161.0,100.0

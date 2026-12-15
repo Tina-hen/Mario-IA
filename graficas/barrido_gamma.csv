@@ -1,0 +1,5 @@
+Gamma,Experimento,Mejor paso,Mejor recompensa,Mejor distancia,Mejor exito,Recompensa final,Distancia final,Exito final
+0.95,double_dqn_seed42_1797004047738674311,65000,835.0,900.0,0.0,241.0,304.0,0.0
+0.99,double_dqn_seed42_1796996974060751388,90000,1594.0,1673.0,0.0,140.0,594.0,0.0
+0.993,double_dqn_seed42_1797004710325907321,100000,820.0,898.0,0.0,820.0,898.0,0.0
+0.995,double_dqn_seed42_1797005370739522028,50000,1347.0,1435.0,0.0,139.0,594.0,0.0
