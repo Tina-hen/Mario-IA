@@ -33,759 +33,755 @@ Episodio: 23 | Paso: 5120 | Reward: 220.00 | Distancia: 283 | Epsilon: 0.942
 Episodio: 24 | Paso: 5250 | Reward: 579.00 | Distancia: 653 | Epsilon: 0.941
 Episodio: 25 | Paso: 5289 | Reward: 246.00 | Distancia: 302 | Epsilon: 0.940
 Progreso: 6000/100000
-Episodio: 26 | Paso: 6043 | Reward: 696.00 | Distancia: 898 | Epsilon: 0.932
-Episodio: 27 | Paso: 6088 | Reward: 225.00 | Distancia: 291 | Epsilon: 0.932
-Episodio: 28 | Paso: 6134 | Reward: 235.00 | Distancia: 294 | Epsilon: 0.931
-Episodio: 29 | Paso: 6183 | Reward: 201.00 | Distancia: 267 | Epsilon: 0.930
-Episodio: 30 | Paso: 6470 | Reward: 1299.00 | Distancia: 1409 | Epsilon: 0.927
-Episodio: 31 | Paso: 6636 | Reward: 648.00 | Distancia: 722 | Epsilon: 0.925
-Episodio: 32 | Paso: 6677 | Reward: 239.00 | Distancia: 297 | Epsilon: 0.925
+Episodio: 26 | Paso: 6241 | Reward: 890.00 | Distancia: 1131 | Epsilon: 0.930
+Episodio: 27 | Paso: 6299 | Reward: 234.00 | Distancia: 302 | Epsilon: 0.929
+Episodio: 28 | Paso: 6414 | Reward: 600.00 | Distancia: 672 | Epsilon: 0.928
+Episodio: 29 | Paso: 6473 | Reward: 198.00 | Distancia: 266 | Epsilon: 0.927
+Episodio: 30 | Paso: 6604 | Reward: 599.00 | Distancia: 681 | Epsilon: 0.926
+Episodio: 31 | Paso: 6691 | Reward: 610.00 | Distancia: 678 | Epsilon: 0.925
 Progreso: 7000/100000
-Episodio: 33 | Paso: 7047 | Reward: 771.00 | Distancia: 898 | Epsilon: 0.921
-Episodio: 34 | Paso: 7433 | Reward: 1293.00 | Distancia: 1427 | Epsilon: 0.916
-Episodio: 35 | Paso: 7463 | Reward: 253.00 | Distancia: 310 | Epsilon: 0.916
-Episodio: 36 | Paso: 7507 | Reward: 238.00 | Distancia: 303 | Epsilon: 0.916
-Episodio: 37 | Paso: 7980 | Reward: 986.00 | Distancia: 1125 | Epsilon: 0.910
+Episodio: 32 | Paso: 7227 | Reward: 753.00 | Distancia: 900 | Epsilon: 0.919
+Episodio: 33 | Paso: 7899 | Reward: 968.00 | Distancia: 1140 | Epsilon: 0.911
+Episodio: 34 | Paso: 7940 | Reward: 227.00 | Distancia: 292 | Epsilon: 0.911
 Progreso: 8000/100000
-Episodio: 38 | Paso: 8077 | Reward: 620.00 | Distancia: 696 | Epsilon: 0.909
-Episodio: 39 | Paso: 8209 | Reward: 600.00 | Distancia: 682 | Epsilon: 0.908
-Episodio: 40 | Paso: 8572 | Reward: 781.00 | Distancia: 898 | Epsilon: 0.904
-Episodio: 41 | Paso: 8620 | Reward: 228.00 | Distancia: 293 | Epsilon: 0.903
-Episodio: 42 | Paso: 8739 | Reward: 628.00 | Distancia: 701 | Epsilon: 0.902
-Episodio: 43 | Paso: 8836 | Reward: 612.00 | Distancia: 686 | Epsilon: 0.901
+Episodio: 35 | Paso: 8125 | Reward: 595.00 | Distancia: 680 | Epsilon: 0.909
+Episodio: 36 | Paso: 8567 | Reward: 1286.00 | Distancia: 1411 | Epsilon: 0.904
+Episodio: 37 | Paso: 8788 | Reward: 630.00 | Distancia: 722 | Epsilon: 0.901
+Episodio: 38 | Paso: 8844 | Reward: 240.00 | Distancia: 301 | Epsilon: 0.901
 Progreso: 9000/100000
-Episodio: 44 | Paso: 9004 | Reward: 600.00 | Distancia: 682 | Epsilon: 0.899
-Episodio: 45 | Paso: 9367 | Reward: 1005.00 | Distancia: 1128 | Epsilon: 0.895
-Episodio: 46 | Paso: 9496 | Reward: 601.00 | Distancia: 682 | Epsilon: 0.893
-Episodio: 47 | Paso: 9540 | Reward: 233.00 | Distancia: 299 | Epsilon: 0.893
-Episodio: 48 | Paso: 9720 | Reward: 734.00 | Distancia: 823 | Epsilon: 0.891
+Episodio: 39 | Paso: 9060 | Reward: 632.00 | Distancia: 723 | Epsilon: 0.898
+Episodio: 40 | Paso: 9108 | Reward: 237.00 | Distancia: 296 | Epsilon: 0.898
+Episodio: 41 | Paso: 9151 | Reward: 234.00 | Distancia: 291 | Epsilon: 0.897
+Episodio: 42 | Paso: 9467 | Reward: 1289.00 | Distancia: 1407 | Epsilon: 0.893
+Episodio: 43 | Paso: 9771 | Reward: 1010.00 | Distancia: 1123 | Epsilon: 0.890
+Episodio: 44 | Paso: 9823 | Reward: 228.00 | Distancia: 288 | Epsilon: 0.889
+Episodio: 45 | Paso: 9877 | Reward: 240.00 | Distancia: 300 | Epsilon: 0.889
 
-VALIDACION | Paso: 10000 | Reward: 241.00 | Distancia: 304.00 | Exito: 0.00%
+VALIDACION | Paso: 10000 | Reward: 234.00 | Distancia: 300.00 | Exito: 0.00%
 Progreso: 10000/100000
-Episodio: 49 | Paso: 10061 | Reward: 786.00 | Distancia: 898 | Epsilon: 0.887
-Episodio: 50 | Paso: 10915 | Reward: 911.00 | Distancia: 1133 | Epsilon: 0.877
+Episodio: 46 | Paso: 10305 | Reward: 996.00 | Distancia: 1133 | Epsilon: 0.884
+Episodio: 47 | Paso: 10351 | Reward: 235.00 | Distancia: 295 | Epsilon: 0.884
+Episodio: 48 | Paso: 10524 | Reward: 594.00 | Distancia: 677 | Epsilon: 0.882
+Episodio: 49 | Paso: 10579 | Reward: 212.00 | Distancia: 272 | Epsilon: 0.881
+Episodio: 50 | Paso: 10721 | Reward: 642.00 | Distancia: 723 | Epsilon: 0.879
+Episodio: 51 | Paso: 10840 | Reward: 592.00 | Distancia: 664 | Epsilon: 0.878
 Progreso: 11000/100000
-Episodio: 51 | Paso: 11333 | Reward: 762.00 | Distancia: 898 | Epsilon: 0.873
-Episodio: 52 | Paso: 11389 | Reward: 218.00 | Distancia: 284 | Epsilon: 0.872
-Episodio: 53 | Paso: 11601 | Reward: 759.00 | Distancia: 855 | Epsilon: 0.869
+Episodio: 52 | Paso: 11163 | Reward: 1415.00 | Distancia: 1526 | Epsilon: 0.874
+Episodio: 53 | Paso: 11337 | Reward: 635.00 | Distancia: 723 | Epsilon: 0.872
+Episodio: 54 | Paso: 11767 | Reward: 1281.00 | Distancia: 1412 | Epsilon: 0.868
 Progreso: 12000/100000
-Episodio: 54 | Paso: 12488 | Reward: 1203.00 | Distancia: 1420 | Epsilon: 0.860
-Episodio: 55 | Paso: 12809 | Reward: 1016.00 | Distancia: 1128 | Epsilon: 0.856
+Episodio: 55 | Paso: 12224 | Reward: 981.00 | Distancia: 1122 | Epsilon: 0.862
+Episodio: 56 | Paso: 12257 | Reward: 240.00 | Distancia: 303 | Epsilon: 0.862
+Episodio: 57 | Paso: 12297 | Reward: 239.00 | Distancia: 296 | Epsilon: 0.862
+Episodio: 58 | Paso: 12486 | Reward: 632.00 | Distancia: 722 | Epsilon: 0.860
+Episodio: 59 | Paso: 12717 | Reward: 766.00 | Distancia: 868 | Epsilon: 0.857
+Episodio: 60 | Paso: 12960 | Reward: 622.00 | Distancia: 723 | Epsilon: 0.854
 Progreso: 13000/100000
-Episodio: 56 | Paso: 13059 | Reward: 1030.00 | Distancia: 1134 | Epsilon: 0.853
-Episodio: 57 | Paso: 13375 | Reward: 1027.00 | Distancia: 1138 | Epsilon: 0.850
+Episodio: 61 | Paso: 13052 | Reward: 639.00 | Distancia: 706 | Epsilon: 0.853
+Episodio: 62 | Paso: 13278 | Reward: 630.00 | Distancia: 722 | Epsilon: 0.851
+Episodio: 63 | Paso: 13620 | Reward: 1006.00 | Distancia: 1126 | Epsilon: 0.847
+Episodio: 64 | Paso: 13850 | Reward: 727.00 | Distancia: 828 | Epsilon: 0.844
+Episodio: 65 | Paso: 13961 | Reward: 599.00 | Distancia: 677 | Epsilon: 0.843
 Progreso: 14000/100000
-Episodio: 58 | Paso: 14254 | Reward: 1202.00 | Distancia: 1432 | Epsilon: 0.840
-Episodio: 59 | Paso: 14293 | Reward: 239.00 | Distancia: 296 | Epsilon: 0.839
-Episodio: 60 | Paso: 14416 | Reward: 599.00 | Distancia: 678 | Epsilon: 0.838
-Episodio: 61 | Paso: 14989 | Reward: 972.00 | Distancia: 1123 | Epsilon: 0.831
+Episodio: 66 | Paso: 14262 | Reward: 687.00 | Distancia: 795 | Epsilon: 0.840
+Episodio: 67 | Paso: 14852 | Reward: 961.00 | Distancia: 1132 | Epsilon: 0.833
+Episodio: 68 | Paso: 14946 | Reward: 651.00 | Distancia: 723 | Epsilon: 0.832
 
-VALIDACION | Paso: 15000 | Reward: -415.00 | Distancia: 40.00 | Exito: 0.00%
+VALIDACION | Paso: 15000 | Reward: -148.00 | Distancia: 307.00 | Exito: 0.00%
 Progreso: 15000/100000
-Episodio: 62 | Paso: 15230 | Reward: 1034.00 | Distancia: 1137 | Epsilon: 0.829
-Episodio: 63 | Paso: 15375 | Reward: 593.00 | Distancia: 679 | Epsilon: 0.827
-Episodio: 64 | Paso: 15416 | Reward: 250.00 | Distancia: 316 | Epsilon: 0.827
-Episodio: 65 | Paso: 15881 | Reward: 980.00 | Distancia: 1126 | Epsilon: 0.821
+Episodio: 69 | Paso: 15299 | Reward: 1267.00 | Distancia: 1391 | Epsilon: 0.828
+Episodio: 70 | Paso: 15532 | Reward: 743.00 | Distancia: 844 | Epsilon: 0.825
+Episodio: 71 | Paso: 15577 | Reward: 227.00 | Distancia: 294 | Epsilon: 0.825
 Progreso: 16000/100000
-Episodio: 66 | Paso: 16203 | Reward: 1011.00 | Distancia: 1126 | Epsilon: 0.818
-Episodio: 67 | Paso: 16252 | Reward: 218.00 | Distancia: 283 | Epsilon: 0.817
-Episodio: 68 | Paso: 16296 | Reward: 234.00 | Distancia: 292 | Epsilon: 0.817
-Episodio: 69 | Paso: 16459 | Reward: 635.00 | Distancia: 722 | Epsilon: 0.815
-Episodio: 70 | Paso: 16620 | Reward: 1037.00 | Distancia: 1124 | Epsilon: 0.813
-Episodio: 71 | Paso: 16701 | Reward: 631.00 | Distancia: 704 | Epsilon: 0.812
-Episodio: 72 | Paso: 16876 | Reward: 757.00 | Distancia: 846 | Epsilon: 0.810
-Episodio: 73 | Paso: 16986 | Reward: 629.00 | Distancia: 699 | Epsilon: 0.809
+Episodio: 72 | Paso: 16231 | Reward: 951.00 | Distancia: 1125 | Epsilon: 0.817
+Episodio: 73 | Paso: 16319 | Reward: 636.00 | Distancia: 708 | Epsilon: 0.816
+Episodio: 74 | Paso: 16695 | Reward: 1302.00 | Distancia: 1417 | Epsilon: 0.812
+Episodio: 75 | Paso: 16740 | Reward: 223.00 | Distancia: 288 | Epsilon: 0.812
+Episodio: 76 | Paso: 16775 | Reward: 251.00 | Distancia: 308 | Epsilon: 0.811
+Episodio: 77 | Paso: 16824 | Reward: 222.00 | Distancia: 281 | Epsilon: 0.811
+Episodio: 78 | Paso: 16865 | Reward: 228.00 | Distancia: 286 | Epsilon: 0.810
 Progreso: 17000/100000
-Episodio: 74 | Paso: 17349 | Reward: 702.00 | Distancia: 828 | Epsilon: 0.805
-Episodio: 75 | Paso: 17506 | Reward: 743.00 | Distancia: 828 | Epsilon: 0.803
-Episodio: 76 | Paso: 17919 | Reward: 1294.00 | Distancia: 1431 | Epsilon: 0.798
-Episodio: 77 | Paso: 17967 | Reward: 237.00 | Distancia: 304 | Epsilon: 0.798
+Episodio: 79 | Paso: 17257 | Reward: 724.00 | Distancia: 843 | Epsilon: 0.806
+Episodio: 80 | Paso: 17426 | Reward: 641.00 | Distancia: 722 | Epsilon: 0.804
+Episodio: 81 | Paso: 17647 | Reward: 1126.00 | Distancia: 1228 | Epsilon: 0.801
+Episodio: 82 | Paso: 17771 | Reward: 617.00 | Distancia: 690 | Epsilon: 0.800
+Episodio: 83 | Paso: 17820 | Reward: 230.00 | Distancia: 288 | Epsilon: 0.800
+Episodio: 84 | Paso: 17978 | Reward: 617.00 | Distancia: 705 | Epsilon: 0.798
 Progreso: 18000/100000
-Episodio: 78 | Paso: 18257 | Reward: 728.00 | Distancia: 834 | Epsilon: 0.795
-Episodio: 79 | Paso: 18357 | Reward: 612.00 | Distancia: 680 | Epsilon: 0.793
-Episodio: 80 | Paso: 18546 | Reward: 815.00 | Distancia: 898 | Epsilon: 0.791
-Episodio: 81 | Paso: 18592 | Reward: 237.00 | Distancia: 295 | Epsilon: 0.791
-Episodio: 82 | Paso: 18773 | Reward: 631.00 | Distancia: 722 | Epsilon: 0.789
+Episodio: 85 | Paso: 18288 | Reward: 1314.00 | Distancia: 1433 | Epsilon: 0.794
+Episodio: 86 | Paso: 18638 | Reward: 1546.00 | Distancia: 1662 | Epsilon: 0.790
+Episodio: 87 | Paso: 18693 | Reward: 207.00 | Distancia: 273 | Epsilon: 0.790
+Episodio: 88 | Paso: 18728 | Reward: 256.00 | Distancia: 313 | Epsilon: 0.789
+Episodio: 89 | Paso: 18763 | Reward: 244.00 | Distancia: 307 | Epsilon: 0.789
+Episodio: 90 | Paso: 18799 | Reward: 242.00 | Distancia: 306 | Epsilon: 0.789
+Episodio: 91 | Paso: 18845 | Reward: 234.00 | Distancia: 293 | Epsilon: 0.788
+Episodio: 92 | Paso: 18951 | Reward: 610.00 | Distancia: 686 | Epsilon: 0.787
 Progreso: 19000/100000
-Episodio: 83 | Paso: 19196 | Reward: 586.00 | Distancia: 723 | Epsilon: 0.784
-Episodio: 84 | Paso: 19340 | Reward: 594.00 | Distancia: 678 | Epsilon: 0.782
-Episodio: 85 | Paso: 19423 | Reward: 620.00 | Distancia: 693 | Epsilon: 0.781
-Episodio: 86 | Paso: 19588 | Reward: 783.00 | Distancia: 873 | Epsilon: 0.780
+Episodio: 93 | Paso: 19196 | Reward: 1033.00 | Distancia: 1126 | Epsilon: 0.784
+Episodio: 94 | Paso: 19724 | Reward: 985.00 | Distancia: 1136 | Epsilon: 0.778
+Episodio: 95 | Paso: 19926 | Reward: 634.00 | Distancia: 722 | Epsilon: 0.776
 
-VALIDACION | Paso: 20000 | Reward: 244.00 | Distancia: 310.00 | Exito: 0.00%
+VALIDACION | Paso: 20000 | Reward: 245.00 | Distancia: 309.00 | Exito: 0.00%
 Progreso: 20000/100000
-Episodio: 87 | Paso: 20269 | Reward: 607.00 | Distancia: 798 | Epsilon: 0.772
-Episodio: 88 | Paso: 20414 | Reward: 717.00 | Distancia: 802 | Epsilon: 0.770
-Episodio: 89 | Paso: 20712 | Reward: 787.00 | Distancia: 899 | Epsilon: 0.767
-Episodio: 90 | Paso: 20968 | Reward: 600.00 | Distancia: 701 | Epsilon: 0.764
+Episodio: 96 | Paso: 20216 | Reward: 1037.00 | Distancia: 1148 | Epsilon: 0.773
+Episodio: 97 | Paso: 20338 | Reward: 595.00 | Distancia: 676 | Epsilon: 0.771
+Episodio: 98 | Paso: 20393 | Reward: 206.00 | Distancia: 273 | Epsilon: 0.771
+Episodio: 99 | Paso: 20434 | Reward: 240.00 | Distancia: 299 | Epsilon: 0.770
+Episodio: 100 | Paso: 20466 | Reward: 254.00 | Distancia: 311 | Epsilon: 0.770
+Episodio: 101 | Paso: 20638 | Reward: 650.00 | Distancia: 723 | Epsilon: 0.768
+Episodio: 102 | Paso: 20824 | Reward: 598.00 | Distancia: 684 | Epsilon: 0.766
+Episodio: 103 | Paso: 20932 | Reward: 594.00 | Distancia: 672 | Epsilon: 0.765
+Episodio: 104 | Paso: 20984 | Reward: 224.00 | Distancia: 291 | Epsilon: 0.764
 Progreso: 21000/100000
-Episodio: 91 | Paso: 21139 | Reward: 712.00 | Distancia: 802 | Epsilon: 0.762
-Episodio: 92 | Paso: 21176 | Reward: 237.00 | Distancia: 301 | Epsilon: 0.762
-Episodio: 93 | Paso: 21320 | Reward: 570.00 | Distancia: 655 | Epsilon: 0.760
-Episodio: 94 | Paso: 21360 | Reward: 243.00 | Distancia: 308 | Epsilon: 0.760
-Episodio: 95 | Paso: 21395 | Reward: 246.00 | Distancia: 302 | Epsilon: 0.759
-Episodio: 96 | Paso: 21540 | Reward: 647.00 | Distancia: 722 | Epsilon: 0.758
-Episodio: 97 | Paso: 21805 | Reward: 1045.00 | Distancia: 1153 | Epsilon: 0.755
+Episodio: 105 | Paso: 21375 | Reward: 1505.00 | Distancia: 1626 | Epsilon: 0.760
+Episodio: 106 | Paso: 21415 | Reward: 238.00 | Distancia: 303 | Epsilon: 0.759
+Episodio: 107 | Paso: 21454 | Reward: 256.00 | Distancia: 314 | Epsilon: 0.759
+Episodio: 108 | Paso: 21574 | Reward: 633.00 | Distancia: 699 | Epsilon: 0.757
+Episodio: 109 | Paso: 21901 | Reward: 1312.00 | Distancia: 1429 | Epsilon: 0.754
 Progreso: 22000/100000
-Episodio: 98 | Paso: 22152 | Reward: 1299.00 | Distancia: 1415 | Epsilon: 0.751
-Episodio: 99 | Paso: 22198 | Reward: 245.00 | Distancia: 305 | Epsilon: 0.750
-Episodio: 100 | Paso: 22239 | Reward: 240.00 | Distancia: 306 | Epsilon: 0.750
-Episodio: 101 | Paso: 22322 | Reward: 630.00 | Distancia: 695 | Epsilon: 0.749
-Episodio: 102 | Paso: 22854 | Reward: 1253.00 | Distancia: 1412 | Epsilon: 0.743
-Episodio: 103 | Paso: 22897 | Reward: 226.00 | Distancia: 291 | Epsilon: 0.742
-Episodio: 104 | Paso: 23000 | Reward: 600.00 | Distancia: 676 | Epsilon: 0.741
+Episodio: 110 | Paso: 22477 | Reward: 1260.00 | Distancia: 1430 | Epsilon: 0.747
+Episodio: 111 | Paso: 22794 | Reward: 781.00 | Distancia: 898 | Epsilon: 0.744
 Progreso: 23000/100000
-Episodio: 105 | Paso: 23045 | Reward: 243.00 | Distancia: 309 | Epsilon: 0.741
-Episodio: 106 | Paso: 23225 | Reward: 560.00 | Distancia: 650 | Epsilon: 0.739
-Episodio: 107 | Paso: 23373 | Reward: 585.00 | Distancia: 664 | Epsilon: 0.737
-Episodio: 108 | Paso: 23523 | Reward: 822.00 | Distancia: 898 | Epsilon: 0.735
-Episodio: 109 | Paso: 23747 | Reward: 1025.00 | Distancia: 1124 | Epsilon: 0.733
-Episodio: 110 | Paso: 23991 | Reward: 1032.00 | Distancia: 1134 | Epsilon: 0.730
+Episodio: 112 | Paso: 23113 | Reward: 1023.00 | Distancia: 1133 | Epsilon: 0.740
+Episodio: 113 | Paso: 23339 | Reward: 1325.00 | Distancia: 1419 | Epsilon: 0.737
+Episodio: 114 | Paso: 23382 | Reward: 233.00 | Distancia: 291 | Epsilon: 0.737
+Episodio: 115 | Paso: 23433 | Reward: 224.00 | Distancia: 284 | Epsilon: 0.736
+Episodio: 116 | Paso: 23481 | Reward: 228.00 | Distancia: 287 | Epsilon: 0.736
+Episodio: 117 | Paso: 23534 | Reward: 207.00 | Distancia: 274 | Epsilon: 0.735
+Episodio: 118 | Paso: 23566 | Reward: 255.00 | Distancia: 312 | Epsilon: 0.735
+Episodio: 119 | Paso: 23852 | Reward: 1015.00 | Distancia: 1123 | Epsilon: 0.732
 Progreso: 24000/100000
-Episodio: 111 | Paso: 24508 | Reward: 649.00 | Distancia: 807 | Epsilon: 0.724
-Episodio: 112 | Paso: 24669 | Reward: 642.00 | Distancia: 722 | Epsilon: 0.722
-Episodio: 113 | Paso: 24730 | Reward: 224.00 | Distancia: 285 | Epsilon: 0.722
-Episodio: 114 | Paso: 24778 | Reward: 253.00 | Distancia: 312 | Epsilon: 0.721
-Episodio: 115 | Paso: 24905 | Reward: 593.00 | Distancia: 674 | Epsilon: 0.720
-Episodio: 116 | Paso: 24938 | Reward: 250.00 | Distancia: 314 | Epsilon: 0.719
+Episodio: 120 | Paso: 24113 | Reward: 1020.00 | Distancia: 1122 | Epsilon: 0.729
+Episodio: 121 | Paso: 24449 | Reward: 1312.00 | Distancia: 1434 | Epsilon: 0.725
+Episodio: 122 | Paso: 24621 | Reward: 773.00 | Distancia: 861 | Epsilon: 0.723
+Episodio: 123 | Paso: 24797 | Reward: 777.00 | Distancia: 861 | Epsilon: 0.721
+Episodio: 124 | Paso: 24982 | Reward: 745.00 | Distancia: 838 | Epsilon: 0.719
 
-VALIDACION | Paso: 25000 | Reward: 612.00 | Distancia: 684.00 | Exito: 0.00%
+VALIDACION | Paso: 25000 | Reward: -20.00 | Distancia: 434.00 | Exito: 0.00%
 Nuevo mejor modelo guardado
 Progreso: 25000/100000
-Episodio: 117 | Paso: 25305 | Reward: 1284.00 | Distancia: 1402 | Epsilon: 0.715
-Episodio: 118 | Paso: 25337 | Reward: 246.00 | Distancia: 309 | Epsilon: 0.715
-Episodio: 119 | Paso: 25446 | Reward: 606.00 | Distancia: 683 | Epsilon: 0.714
-Episodio: 120 | Paso: 25834 | Reward: 751.00 | Distancia: 884 | Epsilon: 0.709
-Episodio: 121 | Paso: 25915 | Reward: 631.00 | Distancia: 703 | Epsilon: 0.708
-Episodio: 122 | Paso: 25957 | Reward: 240.00 | Distancia: 305 | Epsilon: 0.708
+Episodio: 125 | Paso: 25259 | Reward: 1044.00 | Distancia: 1152 | Epsilon: 0.716
+Episodio: 126 | Paso: 25309 | Reward: 215.00 | Distancia: 275 | Epsilon: 0.715
+Episodio: 127 | Paso: 25349 | Reward: 248.00 | Distancia: 307 | Epsilon: 0.715
+Episodio: 128 | Paso: 25620 | Reward: 1304.00 | Distancia: 1410 | Epsilon: 0.712
+Episodio: 129 | Paso: 25654 | Reward: 239.00 | Distancia: 303 | Epsilon: 0.711
+Episodio: 130 | Paso: 25800 | Reward: 646.00 | Distancia: 722 | Epsilon: 0.710
+Episodio: 131 | Paso: 25842 | Reward: 226.00 | Distancia: 291 | Epsilon: 0.709
 Progreso: 26000/100000
-Episodio: 123 | Paso: 26002 | Reward: 227.00 | Distancia: 286 | Epsilon: 0.707
-Episodio: 124 | Paso: 26168 | Reward: 1048.00 | Distancia: 1136 | Epsilon: 0.706
-Episodio: 125 | Paso: 26336 | Reward: 741.00 | Distancia: 828 | Epsilon: 0.704
-Episodio: 126 | Paso: 26652 | Reward: 1294.00 | Distancia: 1412 | Epsilon: 0.700
-Episodio: 127 | Paso: 26852 | Reward: 1427.00 | Distancia: 1523 | Epsilon: 0.698
-Episodio: 128 | Paso: 26899 | Reward: 218.00 | Distancia: 283 | Epsilon: 0.697
-Episodio: 129 | Paso: 26935 | Reward: 247.00 | Distancia: 312 | Epsilon: 0.697
+Episodio: 132 | Paso: 26518 | Reward: 940.00 | Distancia: 1126 | Epsilon: 0.702
+Episodio: 133 | Paso: 26751 | Reward: 807.00 | Distancia: 899 | Epsilon: 0.699
+Episodio: 134 | Paso: 26863 | Reward: 632.00 | Distancia: 709 | Epsilon: 0.698
+Episodio: 135 | Paso: 26901 | Reward: 250.00 | Distancia: 307 | Epsilon: 0.697
+Episodio: 136 | Paso: 26954 | Reward: 210.00 | Distancia: 277 | Epsilon: 0.697
 Progreso: 27000/100000
-Episodio: 130 | Paso: 27067 | Reward: 648.00 | Distancia: 722 | Epsilon: 0.695
-Episodio: 131 | Paso: 27389 | Reward: 1013.00 | Distancia: 1123 | Epsilon: 0.692
-Episodio: 132 | Paso: 27521 | Reward: 598.00 | Distancia: 674 | Epsilon: 0.690
-Episodio: 133 | Paso: 27625 | Reward: 619.00 | Distancia: 697 | Epsilon: 0.689
-Episodio: 134 | Paso: 27970 | Reward: 1012.00 | Distancia: 1126 | Epsilon: 0.685
+Episodio: 137 | Paso: 27215 | Reward: 1051.00 | Distancia: 1152 | Epsilon: 0.694
+Episodio: 138 | Paso: 27907 | Reward: 940.00 | Distancia: 1124 | Epsilon: 0.686
 Progreso: 28000/100000
-Episodio: 135 | Paso: 28077 | Reward: 620.00 | Distancia: 692 | Epsilon: 0.684
-Episodio: 136 | Paso: 28135 | Reward: 225.00 | Distancia: 285 | Epsilon: 0.683
-Episodio: 137 | Paso: 28167 | Reward: 242.00 | Distancia: 305 | Epsilon: 0.683
-Episodio: 138 | Paso: 28651 | Reward: 978.00 | Distancia: 1124 | Epsilon: 0.678
-Episodio: 139 | Paso: 28901 | Reward: 1024.00 | Distancia: 1126 | Epsilon: 0.675
+Episodio: 139 | Paso: 28025 | Reward: 627.00 | Distancia: 707 | Epsilon: 0.685
+Episodio: 140 | Paso: 28068 | Reward: 239.00 | Distancia: 297 | Epsilon: 0.684
+Episodio: 141 | Paso: 28346 | Reward: 1120.00 | Distancia: 1219 | Epsilon: 0.681
+Episodio: 142 | Paso: 28447 | Reward: 601.00 | Distancia: 677 | Epsilon: 0.680
+Episodio: 143 | Paso: 28483 | Reward: 243.00 | Distancia: 301 | Epsilon: 0.680
+Episodio: 144 | Paso: 28647 | Reward: 1038.00 | Distancia: 1126 | Epsilon: 0.678
+Episodio: 145 | Paso: 28691 | Reward: 238.00 | Distancia: 302 | Epsilon: 0.677
+Episodio: 146 | Paso: 28791 | Reward: 631.00 | Distancia: 699 | Epsilon: 0.676
+Episodio: 147 | Paso: 28948 | Reward: 645.00 | Distancia: 722 | Epsilon: 0.674
 Progreso: 29000/100000
-Episodio: 140 | Paso: 29004 | Reward: 627.00 | Distancia: 704 | Epsilon: 0.674
-Episodio: 141 | Paso: 29423 | Reward: 1288.00 | Distancia: 1414 | Epsilon: 0.669
-Episodio: 142 | Paso: 29607 | Reward: 702.00 | Distancia: 793 | Epsilon: 0.667
-Episodio: 143 | Paso: 29775 | Reward: 781.00 | Distancia: 870 | Epsilon: 0.665
+Episodio: 148 | Paso: 29350 | Reward: 1011.00 | Distancia: 1139 | Epsilon: 0.670
+Episodio: 149 | Paso: 29386 | Reward: 247.00 | Distancia: 312 | Epsilon: 0.669
+Episodio: 150 | Paso: 29760 | Reward: 1690.00 | Distancia: 1787 | Epsilon: 0.665
+Episodio: 151 | Paso: 29801 | Reward: 235.00 | Distancia: 294 | Epsilon: 0.665
+Episodio: 152 | Paso: 29839 | Reward: 244.00 | Distancia: 309 | Epsilon: 0.664
+Episodio: 153 | Paso: 30000 | Reward: 636.00 | Distancia: 723 | Epsilon: 0.662
 
-VALIDACION | Paso: 30000 | Reward: -20.00 | Distancia: 434.00 | Exito: 0.00%
+VALIDACION | Paso: 30000 | Reward: -415.00 | Distancia: 40.00 | Exito: 0.00%
 Progreso: 30000/100000
-Episodio: 144 | Paso: 30011 | Reward: 1025.00 | Distancia: 1123 | Epsilon: 0.662
-Episodio: 145 | Paso: 30402 | Reward: 670.00 | Distancia: 796 | Epsilon: 0.658
-Episodio: 146 | Paso: 30501 | Reward: 615.00 | Distancia: 690 | Epsilon: 0.657
-Episodio: 147 | Paso: 30554 | Reward: 243.00 | Distancia: 304 | Epsilon: 0.656
-Episodio: 148 | Paso: 30709 | Reward: 645.00 | Distancia: 722 | Epsilon: 0.655
-Episodio: 149 | Paso: 30747 | Reward: 234.00 | Distancia: 290 | Epsilon: 0.654
-Episodio: 150 | Paso: 30986 | Reward: 704.00 | Distancia: 807 | Epsilon: 0.651
+Episodio: 154 | Paso: 30184 | Reward: 795.00 | Distancia: 887 | Epsilon: 0.660
+Episodio: 155 | Paso: 30503 | Reward: 1388.00 | Distancia: 1504 | Epsilon: 0.657
+Episodio: 156 | Paso: 30550 | Reward: 232.00 | Distancia: 290 | Epsilon: 0.656
+Episodio: 157 | Paso: 30583 | Reward: 255.00 | Distancia: 311 | Epsilon: 0.656
+Episodio: 158 | Paso: 30840 | Reward: 1427.00 | Distancia: 1526 | Epsilon: 0.653
+Episodio: 159 | Paso: 30879 | Reward: 240.00 | Distancia: 303 | Epsilon: 0.653
+Episodio: 160 | Paso: 30929 | Reward: 232.00 | Distancia: 291 | Epsilon: 0.652
+Episodio: 161 | Paso: 30969 | Reward: 247.00 | Distancia: 313 | Epsilon: 0.652
 Progreso: 31000/100000
-Episodio: 151 | Paso: 31085 | Reward: 625.00 | Distancia: 693 | Epsilon: 0.650
-Episodio: 152 | Paso: 31512 | Reward: 1644.00 | Distancia: 1776 | Epsilon: 0.645
-Episodio: 153 | Paso: 31635 | Reward: 587.00 | Distancia: 659 | Epsilon: 0.644
-Episodio: 154 | Paso: 31891 | Reward: 1040.00 | Distancia: 1137 | Epsilon: 0.641
+Episodio: 162 | Paso: 31484 | Reward: 975.00 | Distancia: 1129 | Epsilon: 0.646
+Episodio: 163 | Paso: 31627 | Reward: 713.00 | Distancia: 798 | Epsilon: 0.644
+Episodio: 164 | Paso: 31782 | Reward: 761.00 | Distancia: 846 | Epsilon: 0.642
+Episodio: 165 | Paso: 31931 | Reward: 817.00 | Distancia: 898 | Epsilon: 0.641
 Progreso: 32000/100000
-Episodio: 155 | Paso: 32165 | Reward: 1320.00 | Distancia: 1424 | Epsilon: 0.638
-Episodio: 156 | Paso: 32205 | Reward: 234.00 | Distancia: 299 | Epsilon: 0.638
-Episodio: 157 | Paso: 32310 | Reward: 633.00 | Distancia: 696 | Epsilon: 0.637
-Episodio: 158 | Paso: 32405 | Reward: 641.00 | Distancia: 709 | Epsilon: 0.635
-Episodio: 159 | Paso: 32705 | Reward: 791.00 | Distancia: 898 | Epsilon: 0.632
-Episodio: 160 | Paso: 32746 | Reward: 247.00 | Distancia: 306 | Epsilon: 0.632
-Episodio: 161 | Paso: 32952 | Reward: 725.00 | Distancia: 822 | Epsilon: 0.629
+Episodio: 166 | Paso: 32186 | Reward: 797.00 | Distancia: 899 | Epsilon: 0.638
+Episodio: 167 | Paso: 32333 | Reward: 591.00 | Distancia: 677 | Epsilon: 0.636
+Episodio: 168 | Paso: 32416 | Reward: 632.00 | Distancia: 699 | Epsilon: 0.635
+Episodio: 169 | Paso: 32799 | Reward: 770.00 | Distancia: 899 | Epsilon: 0.631
+Episodio: 170 | Paso: 32966 | Reward: 635.00 | Distancia: 722 | Epsilon: 0.629
 Progreso: 33000/100000
-Episodio: 162 | Paso: 33146 | Reward: 638.00 | Distancia: 723 | Epsilon: 0.627
-Episodio: 163 | Paso: 33410 | Reward: 1035.00 | Distancia: 1129 | Epsilon: 0.624
-Episodio: 164 | Paso: 33657 | Reward: 1034.00 | Distancia: 1122 | Epsilon: 0.621
-Episodio: 165 | Paso: 33799 | Reward: 755.00 | Distancia: 830 | Epsilon: 0.620
-Episodio: 166 | Paso: 33973 | Reward: 634.00 | Distancia: 722 | Epsilon: 0.618
+Episodio: 171 | Paso: 33087 | Reward: 642.00 | Distancia: 708 | Epsilon: 0.628
+Episodio: 172 | Paso: 33281 | Reward: 1036.00 | Distancia: 1129 | Epsilon: 0.626
+Episodio: 173 | Paso: 33481 | Reward: 746.00 | Distancia: 834 | Epsilon: 0.623
+Episodio: 174 | Paso: 33610 | Reward: 581.00 | Distancia: 661 | Epsilon: 0.622
+Episodio: 175 | Paso: 33648 | Reward: 243.00 | Distancia: 300 | Epsilon: 0.621
 Progreso: 34000/100000
-Episodio: 167 | Paso: 34117 | Reward: 1054.00 | Distancia: 1128 | Epsilon: 0.616
-Episodio: 168 | Paso: 34631 | Reward: 974.00 | Distancia: 1129 | Epsilon: 0.610
+Episodio: 176 | Paso: 34594 | Reward: 2969.00 | Distancia: 3161 | Epsilon: 0.611
+Episodio: 177 | Paso: 34670 | Reward: 213.00 | Distancia: 277 | Epsilon: 0.610
+Episodio: 178 | Paso: 34921 | Reward: 1023.00 | Distancia: 1126 | Epsilon: 0.607
 
-VALIDACION | Paso: 35000 | Reward: 250.00 | Distancia: 314.00 | Exito: 0.00%
+VALIDACION | Paso: 35000 | Reward: -409.00 | Distancia: 46.00 | Exito: 0.00%
 Progreso: 35000/100000
-Episodio: 169 | Paso: 35110 | Reward: 975.00 | Distancia: 1123 | Epsilon: 0.605
-Episodio: 170 | Paso: 35149 | Reward: 242.00 | Distancia: 307 | Epsilon: 0.605
-Episodio: 171 | Paso: 35243 | Reward: 603.00 | Distancia: 679 | Epsilon: 0.604
-Episodio: 172 | Paso: 35324 | Reward: 622.00 | Distancia: 695 | Epsilon: 0.603
-Episodio: 173 | Paso: 35479 | Reward: 760.00 | Distancia: 845 | Epsilon: 0.601
-Episodio: 174 | Paso: 35590 | Reward: 621.00 | Distancia: 701 | Epsilon: 0.600
-Episodio: 175 | Paso: 35851 | Reward: 751.00 | Distancia: 858 | Epsilon: 0.597
+Episodio: 179 | Paso: 35157 | Reward: 1430.00 | Distancia: 1516 | Epsilon: 0.604
+Episodio: 180 | Paso: 35198 | Reward: 246.00 | Distancia: 305 | Epsilon: 0.604
+Episodio: 181 | Paso: 35243 | Reward: 240.00 | Distancia: 299 | Epsilon: 0.604
+Episodio: 182 | Paso: 35346 | Reward: 632.00 | Distancia: 701 | Epsilon: 0.602
+Episodio: 183 | Paso: 35625 | Reward: 1100.00 | Distancia: 1211 | Epsilon: 0.599
+Episodio: 184 | Paso: 35810 | Reward: 1349.00 | Distancia: 1435 | Epsilon: 0.597
 Progreso: 36000/100000
-Episodio: 176 | Paso: 36075 | Reward: 1033.00 | Distancia: 1122 | Epsilon: 0.594
-Episodio: 177 | Paso: 36275 | Reward: 799.00 | Distancia: 885 | Epsilon: 0.592
-Episodio: 178 | Paso: 36304 | Reward: 250.00 | Distancia: 313 | Epsilon: 0.592
-Episodio: 179 | Paso: 36469 | Reward: 765.00 | Distancia: 853 | Epsilon: 0.590
-Episodio: 180 | Paso: 36594 | Reward: 607.00 | Distancia: 680 | Epsilon: 0.588
-Episodio: 181 | Paso: 36633 | Reward: 256.00 | Distancia: 313 | Epsilon: 0.588
-Episodio: 182 | Paso: 36877 | Reward: 1024.00 | Distancia: 1126 | Epsilon: 0.585
+Episodio: 185 | Paso: 36211 | Reward: 1285.00 | Distancia: 1417 | Epsilon: 0.593
+Episodio: 186 | Paso: 36303 | Reward: 614.00 | Distancia: 690 | Epsilon: 0.592
+Episodio: 187 | Paso: 36581 | Reward: 1020.00 | Distancia: 1130 | Epsilon: 0.588
+Episodio: 188 | Paso: 36818 | Reward: 742.00 | Distancia: 845 | Epsilon: 0.586
+Episodio: 189 | Paso: 36908 | Reward: 614.00 | Distancia: 687 | Epsilon: 0.585
+Episodio: 190 | Paso: 36946 | Reward: 231.00 | Distancia: 294 | Epsilon: 0.584
 Progreso: 37000/100000
-Episodio: 183 | Paso: 37095 | Reward: 1036.00 | Distancia: 1132 | Epsilon: 0.583
-Episodio: 184 | Paso: 37303 | Reward: 805.00 | Distancia: 900 | Epsilon: 0.580
-Episodio: 185 | Paso: 37351 | Reward: 223.00 | Distancia: 290 | Epsilon: 0.580
-Episodio: 186 | Paso: 37390 | Reward: 241.00 | Distancia: 297 | Epsilon: 0.579
-Episodio: 187 | Paso: 37489 | Reward: 638.00 | Distancia: 708 | Epsilon: 0.578
-Episodio: 188 | Paso: 37588 | Reward: 599.00 | Distancia: 666 | Epsilon: 0.577
-Episodio: 189 | Paso: 37624 | Reward: 242.00 | Distancia: 306 | Epsilon: 0.577
-Episodio: 190 | Paso: 37738 | Reward: 589.00 | Distancia: 661 | Epsilon: 0.575
-Episodio: 191 | Paso: 37887 | Reward: 764.00 | Distancia: 841 | Epsilon: 0.574
+Episodio: 191 | Paso: 37058 | Reward: 627.00 | Distancia: 699 | Epsilon: 0.583
+Episodio: 192 | Paso: 37175 | Reward: 627.00 | Distancia: 700 | Epsilon: 0.582
+Episodio: 193 | Paso: 37278 | Reward: 634.00 | Distancia: 711 | Epsilon: 0.581
+Episodio: 194 | Paso: 37425 | Reward: 640.00 | Distancia: 722 | Epsilon: 0.579
+Episodio: 195 | Paso: 37469 | Reward: 213.00 | Distancia: 278 | Epsilon: 0.578
+Episodio: 196 | Paso: 37708 | Reward: 806.00 | Distancia: 899 | Epsilon: 0.576
+Episodio: 197 | Paso: 37745 | Reward: 235.00 | Distancia: 300 | Epsilon: 0.575
+Episodio: 198 | Paso: 37779 | Reward: 252.00 | Distancia: 308 | Epsilon: 0.575
+Episodio: 199 | Paso: 37926 | Reward: 816.00 | Distancia: 898 | Epsilon: 0.573
+Episodio: 200 | Paso: 37961 | Reward: 243.00 | Distancia: 305 | Epsilon: 0.573
 Progreso: 38000/100000
-Episodio: 192 | Paso: 38137 | Reward: 1131.00 | Distancia: 1228 | Epsilon: 0.571
-Episodio: 193 | Paso: 38398 | Reward: 1016.00 | Distancia: 1122 | Epsilon: 0.568
-Episodio: 194 | Paso: 38498 | Reward: 598.00 | Distancia: 668 | Epsilon: 0.567
-Episodio: 195 | Paso: 38717 | Reward: 592.00 | Distancia: 684 | Epsilon: 0.564
-Episodio: 196 | Paso: 38967 | Reward: 1329.00 | Distancia: 1434 | Epsilon: 0.562
+Episodio: 201 | Paso: 38101 | Reward: 712.00 | Distancia: 796 | Epsilon: 0.571
+Episodio: 202 | Paso: 38145 | Reward: 230.00 | Distancia: 288 | Epsilon: 0.571
+Episodio: 203 | Paso: 38520 | Reward: 1304.00 | Distancia: 1432 | Epsilon: 0.567
 Progreso: 39000/100000
-Episodio: 197 | Paso: 39196 | Reward: 1057.00 | Distancia: 1150 | Epsilon: 0.559
-Episodio: 198 | Paso: 39275 | Reward: 619.00 | Distancia: 691 | Epsilon: 0.558
-Episodio: 199 | Paso: 39310 | Reward: 251.00 | Distancia: 309 | Epsilon: 0.558
-Episodio: 200 | Paso: 39514 | Reward: 1334.00 | Distancia: 1414 | Epsilon: 0.555
-Episodio: 201 | Paso: 39559 | Reward: 240.00 | Distancia: 304 | Epsilon: 0.555
-Episodio: 202 | Paso: 39901 | Reward: 1009.00 | Distancia: 1122 | Epsilon: 0.551
+Episodio: 204 | Paso: 39161 | Reward: 1614.00 | Distancia: 1781 | Epsilon: 0.559
+Episodio: 205 | Paso: 39200 | Reward: 237.00 | Distancia: 295 | Epsilon: 0.559
+Episodio: 206 | Paso: 39387 | Reward: 598.00 | Distancia: 684 | Epsilon: 0.557
+Episodio: 207 | Paso: 39435 | Reward: 233.00 | Distancia: 299 | Epsilon: 0.556
+Episodio: 208 | Paso: 39683 | Reward: 1315.00 | Distancia: 1420 | Epsilon: 0.554
+Episodio: 209 | Paso: 39727 | Reward: 237.00 | Distancia: 295 | Epsilon: 0.553
+Episodio: 210 | Paso: 39871 | Reward: 1055.00 | Distancia: 1130 | Epsilon: 0.551
+Episodio: 211 | Paso: 39913 | Reward: 235.00 | Distancia: 293 | Epsilon: 0.551
 
-VALIDACION | Paso: 40000 | Reward: 248.00 | Distancia: 307.00 | Exito: 0.00%
-Progreso: 40000/100000
-Episodio: 203 | Paso: 40006 | Reward: 612.00 | Distancia: 683 | Epsilon: 0.550
-Episodio: 204 | Paso: 40113 | Reward: 596.00 | Distancia: 666 | Epsilon: 0.549
-Episodio: 205 | Paso: 40520 | Reward: 1279.00 | Distancia: 1413 | Epsilon: 0.544
-Episodio: 206 | Paso: 40689 | Reward: 644.00 | Distancia: 723 | Epsilon: 0.542
-Episodio: 207 | Paso: 40731 | Reward: 237.00 | Distancia: 303 | Epsilon: 0.542
-Episodio: 208 | Paso: 40837 | Reward: 612.00 | Distancia: 682 | Epsilon: 0.541
-Episodio: 209 | Paso: 40994 | Reward: 637.00 | Distancia: 722 | Epsilon: 0.539
-Progreso: 41000/100000
-Episodio: 210 | Paso: 41040 | Reward: 251.00 | Distancia: 311 | Epsilon: 0.538
-Episodio: 211 | Paso: 41250 | Reward: 1029.00 | Distancia: 1123 | Epsilon: 0.536
-Episodio: 212 | Paso: 41553 | Reward: 1298.00 | Distancia: 1411 | Epsilon: 0.533
-Episodio: 213 | Paso: 41827 | Reward: 1307.00 | Distancia: 1406 | Epsilon: 0.529
-Progreso: 42000/100000
-Episodio: 214 | Paso: 42086 | Reward: 1327.00 | Distancia: 1427 | Epsilon: 0.527
-Episodio: 215 | Paso: 42322 | Reward: 1039.00 | Distancia: 1126 | Epsilon: 0.524
-Episodio: 216 | Paso: 42361 | Reward: 247.00 | Distancia: 312 | Epsilon: 0.523
-Episodio: 217 | Paso: 42743 | Reward: 1679.00 | Distancia: 1790 | Epsilon: 0.519
-Episodio: 218 | Paso: 42793 | Reward: 218.00 | Distancia: 283 | Epsilon: 0.519
-Episodio: 219 | Paso: 42876 | Reward: 201.00 | Distancia: 265 | Epsilon: 0.518
-Episodio: 220 | Paso: 42929 | Reward: 213.00 | Distancia: 271 | Epsilon: 0.517
-Progreso: 43000/100000
-Episodio: 221 | Paso: 43316 | Reward: 1285.00 | Distancia: 1413 | Epsilon: 0.513
-Episodio: 222 | Paso: 43416 | Reward: 623.00 | Distancia: 693 | Epsilon: 0.512
-Episodio: 223 | Paso: 43561 | Reward: 780.00 | Distancia: 866 | Epsilon: 0.510
-Episodio: 224 | Paso: 43632 | Reward: 608.00 | Distancia: 680 | Epsilon: 0.509
-Episodio: 225 | Paso: 43721 | Reward: 627.00 | Distancia: 702 | Epsilon: 0.508
-Episodio: 226 | Paso: 43782 | Reward: 220.00 | Distancia: 289 | Epsilon: 0.507
-Episodio: 227 | Paso: 43822 | Reward: 250.00 | Distancia: 309 | Epsilon: 0.507
-Episodio: 228 | Paso: 43854 | Reward: 255.00 | Distancia: 312 | Epsilon: 0.507
-Progreso: 44000/100000
-Episodio: 229 | Paso: 44022 | Reward: 635.00 | Distancia: 722 | Epsilon: 0.505
-Episodio: 230 | Paso: 44074 | Reward: 205.00 | Distancia: 263 | Epsilon: 0.504
-Episodio: 231 | Paso: 44115 | Reward: 228.00 | Distancia: 294 | Epsilon: 0.504
-Episodio: 232 | Paso: 44285 | Reward: 763.00 | Distancia: 844 | Epsilon: 0.502
-Episodio: 233 | Paso: 44387 | Reward: 602.00 | Distancia: 678 | Epsilon: 0.501
-Episodio: 234 | Paso: 44680 | Reward: 1868.00 | Distancia: 1956 | Epsilon: 0.497
-Episodio: 235 | Paso: 44872 | Reward: 819.00 | Distancia: 909 | Epsilon: 0.495
-
-VALIDACION | Paso: 45000 | Reward: -14.00 | Distancia: 434.00 | Exito: 0.00%
-Progreso: 45000/100000
-Episodio: 236 | Paso: 45059 | Reward: 1428.00 | Distancia: 1520 | Epsilon: 0.493
-Episodio: 237 | Paso: 45101 | Reward: 239.00 | Distancia: 304 | Epsilon: 0.493
-Episodio: 238 | Paso: 45139 | Reward: 233.00 | Distancia: 297 | Epsilon: 0.492
-Episodio: 239 | Paso: 45321 | Reward: 721.00 | Distancia: 805 | Epsilon: 0.490
-Episodio: 240 | Paso: 45386 | Reward: 610.00 | Distancia: 678 | Epsilon: 0.489
-Episodio: 241 | Paso: 45420 | Reward: 256.00 | Distancia: 312 | Epsilon: 0.489
-Episodio: 242 | Paso: 45757 | Reward: 1531.00 | Distancia: 1646 | Epsilon: 0.485
-Episodio: 243 | Paso: 45855 | Reward: 636.00 | Distancia: 705 | Epsilon: 0.484
-Progreso: 46000/100000
-Episodio: 244 | Paso: 46131 | Reward: 1305.00 | Distancia: 1414 | Epsilon: 0.481
-Episodio: 245 | Paso: 46303 | Reward: 1043.00 | Distancia: 1124 | Epsilon: 0.479
-Episodio: 246 | Paso: 46625 | Reward: 1650.00 | Distancia: 1758 | Epsilon: 0.475
-Episodio: 247 | Paso: 46879 | Reward: 796.00 | Distancia: 898 | Epsilon: 0.473
-Progreso: 47000/100000
-Episodio: 248 | Paso: 47132 | Reward: 1039.00 | Distancia: 1137 | Epsilon: 0.470
-Episodio: 249 | Paso: 47228 | Reward: 616.00 | Distancia: 691 | Epsilon: 0.469
-Episodio: 250 | Paso: 47409 | Reward: 638.00 | Distancia: 722 | Epsilon: 0.467
-Episodio: 251 | Paso: 47443 | Reward: 250.00 | Distancia: 314 | Epsilon: 0.466
-Episodio: 252 | Paso: 47653 | Reward: 1042.00 | Distancia: 1138 | Epsilon: 0.464
-Episodio: 253 | Paso: 47750 | Reward: 635.00 | Distancia: 712 | Epsilon: 0.463
-Episodio: 254 | Paso: 47788 | Reward: 231.00 | Distancia: 294 | Epsilon: 0.462
-Episodio: 255 | Paso: 47867 | Reward: 619.00 | Distancia: 691 | Epsilon: 0.461
-Episodio: 256 | Paso: 47965 | Reward: 610.00 | Distancia: 684 | Epsilon: 0.460
-Progreso: 48000/100000
-Episodio: 257 | Paso: 48132 | Reward: 1352.00 | Distancia: 1434 | Epsilon: 0.459
-Episodio: 258 | Paso: 48347 | Reward: 733.00 | Distancia: 823 | Epsilon: 0.456
-Episodio: 259 | Paso: 48638 | Reward: 1015.00 | Distancia: 1128 | Epsilon: 0.453
-Episodio: 260 | Paso: 48922 | Reward: 1696.00 | Distancia: 1791 | Epsilon: 0.450
-Progreso: 49000/100000
-Episodio: 261 | Paso: 49059 | Reward: 607.00 | Distancia: 683 | Epsilon: 0.448
-Episodio: 262 | Paso: 49239 | Reward: 730.00 | Distancia: 821 | Epsilon: 0.446
-Episodio: 263 | Paso: 49690 | Reward: 662.00 | Distancia: 807 | Epsilon: 0.441
-Episodio: 264 | Paso: 49727 | Reward: 231.00 | Distancia: 295 | Epsilon: 0.441
-Episodio: 265 | Paso: 49947 | Reward: 1027.00 | Distancia: 1123 | Epsilon: 0.438
-
-VALIDACION | Paso: 50000 | Reward: 604.00 | Distancia: 680.00 | Exito: 0.00%
-Progreso: 50000/100000
-Episodio: 266 | Paso: 50090 | Reward: 732.00 | Distancia: 816 | Epsilon: 0.436
-Episodio: 267 | Paso: 50585 | Reward: 1345.00 | Distancia: 1494 | Epsilon: 0.431
-Episodio: 268 | Paso: 50630 | Reward: 222.00 | Distancia: 287 | Epsilon: 0.430
-Episodio: 269 | Paso: 50662 | Reward: 247.00 | Distancia: 311 | Epsilon: 0.430
-Episodio: 270 | Paso: 50702 | Reward: 250.00 | Distancia: 316 | Epsilon: 0.430
-Episodio: 271 | Paso: 50750 | Reward: 227.00 | Distancia: 292 | Epsilon: 0.429
-Episodio: 272 | Paso: 50781 | Reward: 250.00 | Distancia: 313 | Epsilon: 0.429
-Progreso: 51000/100000
-Episodio: 273 | Paso: 51132 | Reward: 1004.00 | Distancia: 1125 | Epsilon: 0.425
-Episodio: 274 | Paso: 51362 | Reward: 1045.00 | Distancia: 1135 | Epsilon: 0.422
-Episodio: 275 | Paso: 51402 | Reward: 235.00 | Distancia: 300 | Epsilon: 0.422
-Episodio: 276 | Paso: 51571 | Reward: 634.00 | Distancia: 722 | Epsilon: 0.420
-Episodio: 277 | Paso: 51712 | Reward: 770.00 | Distancia: 847 | Epsilon: 0.418
-Episodio: 278 | Paso: 51878 | Reward: 1067.00 | Distancia: 1149 | Epsilon: 0.416
-Episodio: 279 | Paso: 51970 | Reward: 628.00 | Distancia: 696 | Epsilon: 0.415
-Progreso: 52000/100000
-Episodio: 280 | Paso: 52208 | Reward: 1038.00 | Distancia: 1127 | Epsilon: 0.413
-Episodio: 281 | Paso: 52360 | Reward: 1348.00 | Distancia: 1435 | Epsilon: 0.411
-Episodio: 282 | Paso: 52405 | Reward: 223.00 | Distancia: 289 | Epsilon: 0.410
-Episodio: 283 | Paso: 52731 | Reward: 781.00 | Distancia: 899 | Epsilon: 0.407
-Progreso: 53000/100000
-Episodio: 284 | Paso: 53022 | Reward: 1312.00 | Distancia: 1423 | Epsilon: 0.404
-Episodio: 285 | Paso: 53320 | Reward: 1046.00 | Distancia: 1151 | Epsilon: 0.400
-Episodio: 286 | Paso: 53495 | Reward: 604.00 | Distancia: 688 | Epsilon: 0.398
-Episodio: 287 | Paso: 53587 | Reward: 610.00 | Distancia: 679 | Epsilon: 0.397
-Episodio: 288 | Paso: 53690 | Reward: 608.00 | Distancia: 679 | Epsilon: 0.396
-Episodio: 289 | Paso: 53856 | Reward: 742.00 | Distancia: 831 | Epsilon: 0.394
-Episodio: 290 | Paso: 53887 | Reward: 250.00 | Distancia: 313 | Epsilon: 0.394
-Episodio: 291 | Paso: 53925 | Reward: 246.00 | Distancia: 303 | Epsilon: 0.393
-Progreso: 54000/100000
-Episodio: 292 | Paso: 54103 | Reward: 1331.00 | Distancia: 1414 | Epsilon: 0.391
-Episodio: 293 | Paso: 54294 | Reward: 1032.00 | Distancia: 1124 | Epsilon: 0.389
-Episodio: 294 | Paso: 54335 | Reward: 237.00 | Distancia: 295 | Epsilon: 0.389
-Episodio: 295 | Paso: 54380 | Reward: 238.00 | Distancia: 304 | Epsilon: 0.388
-Episodio: 296 | Paso: 54428 | Reward: 216.00 | Distancia: 280 | Epsilon: 0.388
-Episodio: 297 | Paso: 54459 | Reward: 247.00 | Distancia: 311 | Epsilon: 0.387
-Episodio: 298 | Paso: 54503 | Reward: 221.00 | Distancia: 286 | Epsilon: 0.387
-Episodio: 299 | Paso: 54715 | Reward: 1041.00 | Distancia: 1131 | Epsilon: 0.384
-
-VALIDACION | Paso: 55000 | Reward: 1308.00 | Distancia: 1438.00 | Exito: 0.00%
+VALIDACION | Paso: 40000 | Reward: 154.00 | Distancia: 594.00 | Exito: 0.00%
 Nuevo mejor modelo guardado
+Progreso: 40000/100000
+Episodio: 212 | Paso: 40090 | Reward: 641.00 | Distancia: 722 | Epsilon: 0.549
+Episodio: 213 | Paso: 40222 | Reward: 596.00 | Distancia: 679 | Epsilon: 0.548
+Episodio: 214 | Paso: 40430 | Reward: 1313.00 | Distancia: 1402 | Epsilon: 0.545
+Episodio: 215 | Paso: 40573 | Reward: 642.00 | Distancia: 722 | Epsilon: 0.544
+Episodio: 216 | Paso: 40818 | Reward: 1034.00 | Distancia: 1127 | Epsilon: 0.541
+Episodio: 217 | Paso: 40971 | Reward: 639.00 | Distancia: 723 | Epsilon: 0.539
+Progreso: 41000/100000
+Episodio: 218 | Paso: 41057 | Reward: 651.00 | Distancia: 722 | Epsilon: 0.538
+Episodio: 219 | Paso: 41237 | Reward: 808.00 | Distancia: 898 | Epsilon: 0.536
+Episodio: 220 | Paso: 41337 | Reward: 581.00 | Distancia: 658 | Epsilon: 0.535
+Episodio: 221 | Paso: 41568 | Reward: 1039.00 | Distancia: 1132 | Epsilon: 0.532
+Episodio: 222 | Paso: 41611 | Reward: 228.00 | Distancia: 292 | Epsilon: 0.532
+Episodio: 223 | Paso: 41720 | Reward: 590.00 | Distancia: 659 | Epsilon: 0.531
+Episodio: 224 | Paso: 41751 | Reward: 250.00 | Distancia: 314 | Epsilon: 0.530
+Episodio: 225 | Paso: 41982 | Reward: 1035.00 | Distancia: 1137 | Epsilon: 0.528
+Progreso: 42000/100000
+Episodio: 226 | Paso: 42170 | Reward: 638.00 | Distancia: 723 | Epsilon: 0.526
+Episodio: 227 | Paso: 42387 | Reward: 1326.00 | Distancia: 1414 | Epsilon: 0.523
+Episodio: 228 | Paso: 42576 | Reward: 1342.00 | Distancia: 1427 | Epsilon: 0.521
+Episodio: 229 | Paso: 42674 | Reward: 631.00 | Distancia: 708 | Epsilon: 0.520
+Episodio: 230 | Paso: 42710 | Reward: 246.00 | Distancia: 310 | Epsilon: 0.520
+Episodio: 231 | Paso: 42993 | Reward: 1111.00 | Distancia: 1218 | Epsilon: 0.516
+Progreso: 43000/100000
+Episodio: 232 | Paso: 43028 | Reward: 232.00 | Distancia: 296 | Epsilon: 0.516
+Episodio: 233 | Paso: 43112 | Reward: 617.00 | Distancia: 691 | Epsilon: 0.515
+Episodio: 234 | Paso: 43145 | Reward: 250.00 | Distancia: 307 | Epsilon: 0.515
+Episodio: 235 | Paso: 43250 | Reward: 613.00 | Distancia: 690 | Epsilon: 0.513
+Episodio: 236 | Paso: 43605 | Reward: 1014.00 | Distancia: 1129 | Epsilon: 0.509
+Episodio: 237 | Paso: 43738 | Reward: 591.00 | Distancia: 673 | Epsilon: 0.508
+Episodio: 238 | Paso: 43960 | Reward: 729.00 | Distancia: 828 | Epsilon: 0.505
+Progreso: 44000/100000
+Episodio: 239 | Paso: 44056 | Reward: 636.00 | Distancia: 698 | Epsilon: 0.504
+Episodio: 240 | Paso: 44286 | Reward: 1131.00 | Distancia: 1223 | Epsilon: 0.502
+Episodio: 241 | Paso: 44321 | Reward: 241.00 | Distancia: 297 | Epsilon: 0.501
+Episodio: 242 | Paso: 44417 | Reward: 627.00 | Distancia: 703 | Epsilon: 0.500
+Episodio: 243 | Paso: 44628 | Reward: 733.00 | Distancia: 831 | Epsilon: 0.498
+Episodio: 244 | Paso: 44806 | Reward: 639.00 | Distancia: 722 | Epsilon: 0.496
+Episodio: 245 | Paso: 44952 | Reward: 722.00 | Distancia: 807 | Epsilon: 0.494
+
+VALIDACION | Paso: 45000 | Reward: 276.00 | Distancia: 722.00 | Exito: 0.00%
+Nuevo mejor modelo guardado
+Progreso: 45000/100000
+Episodio: 246 | Paso: 45255 | Reward: 1026.00 | Distancia: 1138 | Epsilon: 0.491
+Episodio: 247 | Paso: 45293 | Reward: 253.00 | Distancia: 310 | Epsilon: 0.490
+Episodio: 248 | Paso: 45521 | Reward: 756.00 | Distancia: 850 | Epsilon: 0.488
+Episodio: 249 | Paso: 45561 | Reward: 233.00 | Distancia: 298 | Epsilon: 0.487
+Episodio: 250 | Paso: 45601 | Reward: 241.00 | Distancia: 305 | Epsilon: 0.487
+Episodio: 251 | Paso: 45949 | Reward: 1002.00 | Distancia: 1123 | Epsilon: 0.483
+Progreso: 46000/100000
+Episodio: 252 | Paso: 46175 | Reward: 1055.00 | Distancia: 1149 | Epsilon: 0.481
+Episodio: 253 | Paso: 46441 | Reward: 1022.00 | Distancia: 1127 | Epsilon: 0.478
+Episodio: 254 | Paso: 46478 | Reward: 249.00 | Distancia: 306 | Epsilon: 0.477
+Episodio: 255 | Paso: 46611 | Reward: 709.00 | Distancia: 790 | Epsilon: 0.476
+Episodio: 256 | Paso: 46760 | Reward: 816.00 | Distancia: 898 | Epsilon: 0.474
+Episodio: 257 | Paso: 46922 | Reward: 606.00 | Distancia: 679 | Epsilon: 0.472
+Progreso: 47000/100000
+Episodio: 258 | Paso: 47145 | Reward: 723.00 | Distancia: 814 | Epsilon: 0.470
+Episodio: 259 | Paso: 47231 | Reward: 639.00 | Distancia: 713 | Epsilon: 0.469
+Episodio: 260 | Paso: 47429 | Reward: 1041.00 | Distancia: 1134 | Epsilon: 0.466
+Episodio: 261 | Paso: 47606 | Reward: 633.00 | Distancia: 722 | Epsilon: 0.464
+Episodio: 262 | Paso: 47708 | Reward: 620.00 | Distancia: 689 | Epsilon: 0.463
+Episodio: 263 | Paso: 47938 | Reward: 1332.00 | Distancia: 1433 | Epsilon: 0.461
+Progreso: 48000/100000
+Episodio: 264 | Paso: 48302 | Reward: 1002.00 | Distancia: 1129 | Epsilon: 0.457
+Episodio: 265 | Paso: 48338 | Reward: 241.00 | Distancia: 298 | Epsilon: 0.456
+Episodio: 266 | Paso: 48607 | Reward: 608.00 | Distancia: 710 | Epsilon: 0.453
+Episodio: 267 | Paso: 48804 | Reward: 1337.00 | Distancia: 1434 | Epsilon: 0.451
+Episodio: 268 | Paso: 48976 | Reward: 720.00 | Distancia: 796 | Epsilon: 0.449
+Progreso: 49000/100000
+Episodio: 269 | Paso: 49021 | Reward: 235.00 | Distancia: 301 | Epsilon: 0.449
+Episodio: 270 | Paso: 49057 | Reward: 244.00 | Distancia: 302 | Epsilon: 0.448
+Episodio: 271 | Paso: 49091 | Reward: 252.00 | Distancia: 308 | Epsilon: 0.448
+Episodio: 272 | Paso: 49193 | Reward: 628.00 | Distancia: 705 | Epsilon: 0.447
+Episodio: 273 | Paso: 49231 | Reward: 249.00 | Distancia: 307 | Epsilon: 0.446
+Episodio: 274 | Paso: 49411 | Reward: 1047.00 | Distancia: 1129 | Epsilon: 0.444
+Episodio: 275 | Paso: 49442 | Reward: 252.00 | Distancia: 307 | Epsilon: 0.444
+Episodio: 276 | Paso: 49535 | Reward: 622.00 | Distancia: 690 | Epsilon: 0.443
+Episodio: 277 | Paso: 49568 | Reward: 252.00 | Distancia: 309 | Epsilon: 0.442
+Episodio: 278 | Paso: 49606 | Reward: 242.00 | Distancia: 306 | Epsilon: 0.442
+Episodio: 279 | Paso: 49692 | Reward: 622.00 | Distancia: 697 | Epsilon: 0.441
+Episodio: 280 | Paso: 49836 | Reward: 743.00 | Distancia: 825 | Epsilon: 0.439
+
+VALIDACION | Paso: 50000 | Reward: -20.00 | Distancia: 434.00 | Exito: 0.00%
+Progreso: 50000/100000
+Episodio: 281 | Paso: 50246 | Reward: 2349.00 | Distancia: 2466 | Epsilon: 0.435
+Episodio: 282 | Paso: 50500 | Reward: 691.00 | Distancia: 790 | Epsilon: 0.432
+Episodio: 283 | Paso: 50529 | Reward: 249.00 | Distancia: 312 | Epsilon: 0.432
+Episodio: 284 | Paso: 50717 | Reward: 811.00 | Distancia: 899 | Epsilon: 0.429
+Episodio: 285 | Paso: 50756 | Reward: 238.00 | Distancia: 301 | Epsilon: 0.429
+Episodio: 286 | Paso: 50790 | Reward: 247.00 | Distancia: 311 | Epsilon: 0.429
+Progreso: 51000/100000
+Episodio: 287 | Paso: 51048 | Reward: 722.00 | Distancia: 821 | Epsilon: 0.426
+Episodio: 288 | Paso: 51274 | Reward: 721.00 | Distancia: 823 | Epsilon: 0.423
+Episodio: 289 | Paso: 51434 | Reward: 752.00 | Distancia: 839 | Epsilon: 0.421
+Episodio: 290 | Paso: 51750 | Reward: 1383.00 | Distancia: 1500 | Epsilon: 0.418
+Episodio: 291 | Paso: 51787 | Reward: 247.00 | Distancia: 304 | Epsilon: 0.417
+Episodio: 292 | Paso: 51957 | Reward: 598.00 | Distancia: 689 | Epsilon: 0.415
+Progreso: 52000/100000
+Episodio: 293 | Paso: 52170 | Reward: 1035.00 | Distancia: 1132 | Epsilon: 0.413
+Episodio: 294 | Paso: 52395 | Reward: 1037.00 | Distancia: 1128 | Epsilon: 0.411
+Episodio: 295 | Paso: 52685 | Reward: 1318.00 | Distancia: 1432 | Epsilon: 0.407
+Episodio: 296 | Paso: 52716 | Reward: 250.00 | Distancia: 314 | Epsilon: 0.407
+Episodio: 297 | Paso: 52751 | Reward: 235.00 | Distancia: 299 | Epsilon: 0.407
+Episodio: 298 | Paso: 52890 | Reward: 747.00 | Distancia: 823 | Epsilon: 0.405
+Progreso: 53000/100000
+Episodio: 299 | Paso: 53060 | Reward: 772.00 | Distancia: 854 | Epsilon: 0.403
+Episodio: 300 | Paso: 53315 | Reward: 1118.00 | Distancia: 1223 | Epsilon: 0.400
+Episodio: 301 | Paso: 53469 | Reward: 751.00 | Distancia: 838 | Epsilon: 0.398
+Episodio: 302 | Paso: 53613 | Reward: 778.00 | Distancia: 846 | Epsilon: 0.397
+Episodio: 303 | Paso: 53706 | Reward: 622.00 | Distancia: 689 | Epsilon: 0.396
+Episodio: 304 | Paso: 53917 | Reward: 1315.00 | Distancia: 1413 | Epsilon: 0.393
+Episodio: 305 | Paso: 53959 | Reward: 230.00 | Distancia: 295 | Epsilon: 0.393
+Progreso: 54000/100000
+Episodio: 306 | Paso: 54177 | Reward: 1322.00 | Distancia: 1418 | Epsilon: 0.391
+Episodio: 307 | Paso: 54272 | Reward: 629.00 | Distancia: 703 | Epsilon: 0.389
+Episodio: 308 | Paso: 54484 | Reward: 1147.00 | Distancia: 1234 | Epsilon: 0.387
+Episodio: 309 | Paso: 54599 | Reward: 604.00 | Distancia: 676 | Epsilon: 0.386
+Episodio: 310 | Paso: 54642 | Reward: 244.00 | Distancia: 309 | Epsilon: 0.385
+Episodio: 311 | Paso: 54674 | Reward: 248.00 | Distancia: 312 | Epsilon: 0.385
+Episodio: 312 | Paso: 54707 | Reward: 246.00 | Distancia: 303 | Epsilon: 0.385
+Episodio: 313 | Paso: 54742 | Reward: 234.00 | Distancia: 299 | Epsilon: 0.384
+Episodio: 314 | Paso: 54986 | Reward: 1036.00 | Distancia: 1137 | Epsilon: 0.381
+
+VALIDACION | Paso: 55000 | Reward: 140.00 | Distancia: 594.00 | Exito: 0.00%
 Progreso: 55000/100000
-Episodio: 300 | Paso: 55017 | Reward: 1394.00 | Distancia: 1508 | Epsilon: 0.381
-Episodio: 301 | Paso: 55058 | Reward: 231.00 | Distancia: 296 | Epsilon: 0.381
-Episodio: 302 | Paso: 55087 | Reward: 247.00 | Distancia: 309 | Epsilon: 0.380
-Episodio: 303 | Paso: 55285 | Reward: 1038.00 | Distancia: 1132 | Epsilon: 0.378
-Episodio: 304 | Paso: 55506 | Reward: 1027.00 | Distancia: 1126 | Epsilon: 0.376
-Episodio: 305 | Paso: 55611 | Reward: 615.00 | Distancia: 693 | Epsilon: 0.374
-Episodio: 306 | Paso: 55683 | Reward: 630.00 | Distancia: 695 | Epsilon: 0.374
-Episodio: 307 | Paso: 55915 | Reward: 1023.00 | Distancia: 1123 | Epsilon: 0.371
+Episodio: 315 | Paso: 55192 | Reward: 772.00 | Distancia: 869 | Epsilon: 0.379
+Episodio: 316 | Paso: 55300 | Reward: 600.00 | Distancia: 670 | Epsilon: 0.378
+Episodio: 317 | Paso: 55394 | Reward: 607.00 | Distancia: 681 | Epsilon: 0.377
+Episodio: 318 | Paso: 55569 | Reward: 819.00 | Distancia: 899 | Epsilon: 0.375
+Episodio: 319 | Paso: 55802 | Reward: 1336.00 | Distancia: 1431 | Epsilon: 0.372
+Episodio: 320 | Paso: 55914 | Reward: 617.00 | Distancia: 695 | Epsilon: 0.371
+Episodio: 321 | Paso: 55952 | Reward: 247.00 | Distancia: 312 | Epsilon: 0.371
+Episodio: 322 | Paso: 55985 | Reward: 246.00 | Distancia: 308 | Epsilon: 0.370
 Progreso: 56000/100000
-Episodio: 308 | Paso: 56078 | Reward: 713.00 | Distancia: 794 | Epsilon: 0.369
-Episodio: 309 | Paso: 56279 | Reward: 1313.00 | Distancia: 1408 | Epsilon: 0.367
-Episodio: 310 | Paso: 56315 | Reward: 240.00 | Distancia: 302 | Epsilon: 0.366
-Episodio: 311 | Paso: 56346 | Reward: 249.00 | Distancia: 313 | Epsilon: 0.366
-Episodio: 312 | Paso: 56584 | Reward: 1030.00 | Distancia: 1124 | Epsilon: 0.363
-Episodio: 313 | Paso: 56623 | Reward: 245.00 | Distancia: 309 | Epsilon: 0.363
-Episodio: 314 | Paso: 56653 | Reward: 256.00 | Distancia: 311 | Epsilon: 0.363
-Episodio: 315 | Paso: 56737 | Reward: 231.00 | Distancia: 295 | Epsilon: 0.362
-Episodio: 316 | Paso: 56773 | Reward: 245.00 | Distancia: 302 | Epsilon: 0.361
-Episodio: 317 | Paso: 56849 | Reward: 615.00 | Distancia: 686 | Epsilon: 0.360
-Episodio: 318 | Paso: 56884 | Reward: 252.00 | Distancia: 309 | Epsilon: 0.360
-Episodio: 319 | Paso: 56999 | Reward: 613.00 | Distancia: 693 | Epsilon: 0.359
+Episodio: 323 | Paso: 56332 | Reward: 1016.00 | Distancia: 1137 | Epsilon: 0.366
+Episodio: 324 | Paso: 56426 | Reward: 629.00 | Distancia: 704 | Epsilon: 0.365
+Episodio: 325 | Paso: 56775 | Reward: 1000.00 | Distancia: 1122 | Epsilon: 0.361
+Episodio: 326 | Paso: 56916 | Reward: 764.00 | Distancia: 847 | Epsilon: 0.360
+Episodio: 327 | Paso: 56956 | Reward: 231.00 | Distancia: 296 | Epsilon: 0.359
 Progreso: 57000/100000
-Episodio: 320 | Paso: 57040 | Reward: 238.00 | Distancia: 303 | Epsilon: 0.358
-Episodio: 321 | Paso: 57191 | Reward: 639.00 | Distancia: 723 | Epsilon: 0.357
-Episodio: 322 | Paso: 57357 | Reward: 777.00 | Distancia: 860 | Epsilon: 0.355
-Episodio: 323 | Paso: 57460 | Reward: 617.00 | Distancia: 687 | Epsilon: 0.354
-Episodio: 324 | Paso: 57499 | Reward: 248.00 | Distancia: 312 | Epsilon: 0.353
-Episodio: 325 | Paso: 57697 | Reward: 1326.00 | Distancia: 1412 | Epsilon: 0.351
-Episodio: 326 | Paso: 57789 | Reward: 613.00 | Distancia: 680 | Epsilon: 0.350
-Episodio: 327 | Paso: 57827 | Reward: 242.00 | Distancia: 298 | Epsilon: 0.349
-Episodio: 328 | Paso: 57862 | Reward: 249.00 | Distancia: 312 | Epsilon: 0.349
+Episodio: 328 | Paso: 57288 | Reward: 1913.00 | Distancia: 2019 | Epsilon: 0.356
+Episodio: 329 | Paso: 57577 | Reward: 1322.00 | Distancia: 1433 | Epsilon: 0.352
+Episodio: 330 | Paso: 57873 | Reward: 1022.00 | Distancia: 1128 | Epsilon: 0.349
 Progreso: 58000/100000
-Episodio: 329 | Paso: 58121 | Reward: 1332.00 | Distancia: 1432 | Epsilon: 0.346
-Episodio: 330 | Paso: 58167 | Reward: 251.00 | Distancia: 311 | Epsilon: 0.346
-Episodio: 331 | Paso: 58250 | Reward: 618.00 | Distancia: 691 | Epsilon: 0.345
-Episodio: 332 | Paso: 58361 | Reward: 580.00 | Distancia: 658 | Epsilon: 0.343
-Episodio: 333 | Paso: 58446 | Reward: 645.00 | Distancia: 705 | Epsilon: 0.342
-Episodio: 334 | Paso: 58605 | Reward: 819.00 | Distancia: 897 | Epsilon: 0.341
-Episodio: 335 | Paso: 58643 | Reward: 247.00 | Distancia: 303 | Epsilon: 0.340
-Episodio: 336 | Paso: 58953 | Reward: 1299.00 | Distancia: 1410 | Epsilon: 0.337
+Episodio: 331 | Paso: 58077 | Reward: 1034.00 | Distancia: 1127 | Epsilon: 0.347
+Episodio: 332 | Paso: 58318 | Reward: 1027.00 | Distancia: 1128 | Epsilon: 0.344
+Episodio: 333 | Paso: 58348 | Reward: 249.00 | Distancia: 311 | Epsilon: 0.344
+Episodio: 334 | Paso: 58553 | Reward: 1032.00 | Distancia: 1123 | Epsilon: 0.341
+Episodio: 335 | Paso: 58584 | Reward: 248.00 | Distancia: 310 | Epsilon: 0.341
+Episodio: 336 | Paso: 58616 | Reward: 244.00 | Distancia: 307 | Epsilon: 0.341
+Episodio: 337 | Paso: 58730 | Reward: 606.00 | Distancia: 685 | Epsilon: 0.339
 Progreso: 59000/100000
-Episodio: 337 | Paso: 59020 | Reward: 615.00 | Distancia: 679 | Epsilon: 0.336
-Episodio: 338 | Paso: 59052 | Reward: 256.00 | Distancia: 312 | Epsilon: 0.336
-Episodio: 339 | Paso: 59166 | Reward: 613.00 | Distancia: 686 | Epsilon: 0.334
-Episodio: 340 | Paso: 59207 | Reward: 239.00 | Distancia: 296 | Epsilon: 0.334
-Episodio: 341 | Paso: 59446 | Reward: 1024.00 | Distancia: 1125 | Epsilon: 0.331
-Episodio: 342 | Paso: 59662 | Reward: 1149.00 | Distancia: 1242 | Epsilon: 0.329
-Episodio: 343 | Paso: 59698 | Reward: 254.00 | Distancia: 312 | Epsilon: 0.328
-Episodio: 344 | Paso: 59728 | Reward: 250.00 | Distancia: 312 | Epsilon: 0.328
-Episodio: 345 | Paso: 59759 | Reward: 254.00 | Distancia: 310 | Epsilon: 0.328
+Episodio: 338 | Paso: 59034 | Reward: 1562.00 | Distancia: 1671 | Epsilon: 0.336
+Episodio: 339 | Paso: 59069 | Reward: 242.00 | Distancia: 306 | Epsilon: 0.335
+Episodio: 340 | Paso: 59137 | Reward: 606.00 | Distancia: 675 | Epsilon: 0.335
+Episodio: 341 | Paso: 59178 | Reward: 241.00 | Distancia: 306 | Epsilon: 0.334
+Episodio: 342 | Paso: 59501 | Reward: 1317.00 | Distancia: 1437 | Epsilon: 0.331
+Episodio: 343 | Paso: 59594 | Reward: 618.00 | Distancia: 692 | Epsilon: 0.330
+Episodio: 344 | Paso: 59692 | Reward: 618.00 | Distancia: 692 | Epsilon: 0.328
 
-VALIDACION | Paso: 60000 | Reward: 253.00 | Distancia: 309.00 | Exito: 0.00%
+VALIDACION | Paso: 60000 | Reward: 628.00 | Distancia: 702.00 | Exito: 0.00%
 Progreso: 60000/100000
-Episodio: 346 | Paso: 60060 | Reward: 1012.00 | Distancia: 1125 | Epsilon: 0.324
-Episodio: 347 | Paso: 60255 | Reward: 808.00 | Distancia: 899 | Epsilon: 0.322
-Episodio: 348 | Paso: 60384 | Reward: 1047.00 | Distancia: 1127 | Epsilon: 0.321
-Episodio: 349 | Paso: 60468 | Reward: 658.00 | Distancia: 722 | Epsilon: 0.320
-Episodio: 350 | Paso: 60505 | Reward: 247.00 | Distancia: 304 | Epsilon: 0.319
-Episodio: 351 | Paso: 60540 | Reward: 239.00 | Distancia: 301 | Epsilon: 0.319
-Episodio: 352 | Paso: 60634 | Reward: 605.00 | Distancia: 680 | Epsilon: 0.318
-Episodio: 353 | Paso: 60760 | Reward: 825.00 | Distancia: 898 | Epsilon: 0.316
-Episodio: 354 | Paso: 60840 | Reward: 624.00 | Distancia: 698 | Epsilon: 0.316
-Episodio: 355 | Paso: 60914 | Reward: 618.00 | Distancia: 683 | Epsilon: 0.315
-Episodio: 356 | Paso: 60950 | Reward: 236.00 | Distancia: 293 | Epsilon: 0.314
+Episodio: 345 | Paso: 60153 | Reward: 1888.00 | Distancia: 2007 | Epsilon: 0.323
+Episodio: 346 | Paso: 60395 | Reward: 1026.00 | Distancia: 1123 | Epsilon: 0.321
+Episodio: 347 | Paso: 60606 | Reward: 1125.00 | Distancia: 1219 | Epsilon: 0.318
+Episodio: 348 | Paso: 60963 | Reward: 1294.00 | Distancia: 1420 | Epsilon: 0.314
 Progreso: 61000/100000
-Episodio: 357 | Paso: 61145 | Reward: 1047.00 | Distancia: 1137 | Epsilon: 0.312
-Episodio: 358 | Paso: 61228 | Reward: 635.00 | Distancia: 701 | Epsilon: 0.311
-Episodio: 359 | Paso: 61390 | Reward: 579.00 | Distancia: 666 | Epsilon: 0.309
-Episodio: 360 | Paso: 61421 | Reward: 253.00 | Distancia: 309 | Epsilon: 0.309
-Episodio: 361 | Paso: 61735 | Reward: 1300.00 | Distancia: 1416 | Epsilon: 0.305
-Episodio: 362 | Paso: 61831 | Reward: 618.00 | Distancia: 695 | Epsilon: 0.304
-Episodio: 363 | Paso: 61968 | Reward: 641.00 | Distancia: 723 | Epsilon: 0.303
+Episodio: 349 | Paso: 61170 | Reward: 1341.00 | Distancia: 1434 | Epsilon: 0.312
+Episodio: 350 | Paso: 61402 | Reward: 1026.00 | Distancia: 1126 | Epsilon: 0.309
+Episodio: 351 | Paso: 61638 | Reward: 799.00 | Distancia: 899 | Epsilon: 0.307
+Episodio: 352 | Paso: 61786 | Reward: 1042.00 | Distancia: 1126 | Epsilon: 0.305
+Episodio: 353 | Paso: 61821 | Reward: 242.00 | Distancia: 306 | Epsilon: 0.305
 Progreso: 62000/100000
-Episodio: 364 | Paso: 62003 | Reward: 254.00 | Distancia: 311 | Epsilon: 0.302
-Episodio: 365 | Paso: 62172 | Reward: 607.00 | Distancia: 695 | Epsilon: 0.301
-Episodio: 366 | Paso: 62313 | Reward: 1162.00 | Distancia: 1240 | Epsilon: 0.299
-Episodio: 367 | Paso: 62527 | Reward: 1040.00 | Distancia: 1136 | Epsilon: 0.297
-Episodio: 368 | Paso: 62751 | Reward: 743.00 | Distancia: 844 | Epsilon: 0.294
-Episodio: 369 | Paso: 62785 | Reward: 248.00 | Distancia: 311 | Epsilon: 0.294
-Episodio: 370 | Paso: 62921 | Reward: 649.00 | Distancia: 723 | Epsilon: 0.292
+Episodio: 354 | Paso: 62020 | Reward: 736.00 | Distancia: 832 | Epsilon: 0.302
+Episodio: 355 | Paso: 62060 | Reward: 239.00 | Distancia: 297 | Epsilon: 0.302
+Episodio: 356 | Paso: 62378 | Reward: 1623.00 | Distancia: 1739 | Epsilon: 0.298
+Episodio: 357 | Paso: 62578 | Reward: 767.00 | Distancia: 861 | Epsilon: 0.296
+Episodio: 358 | Paso: 62830 | Reward: 1396.00 | Distancia: 1499 | Epsilon: 0.293
+Episodio: 359 | Paso: 62864 | Reward: 234.00 | Distancia: 297 | Epsilon: 0.293
 Progreso: 63000/100000
-Episodio: 371 | Paso: 63070 | Reward: 1051.00 | Distancia: 1136 | Epsilon: 0.290
-Episodio: 372 | Paso: 63108 | Reward: 236.00 | Distancia: 300 | Epsilon: 0.290
-Episodio: 373 | Paso: 63196 | Reward: 623.00 | Distancia: 697 | Epsilon: 0.289
-Episodio: 374 | Paso: 63318 | Reward: 644.00 | Distancia: 722 | Epsilon: 0.288
-Episodio: 375 | Paso: 63675 | Reward: 1679.00 | Distancia: 1794 | Epsilon: 0.284
-Episodio: 376 | Paso: 63713 | Reward: 235.00 | Distancia: 292 | Epsilon: 0.283
-Episodio: 377 | Paso: 63975 | Reward: 1306.00 | Distancia: 1406 | Epsilon: 0.280
+Episodio: 360 | Paso: 63168 | Reward: 1299.00 | Distancia: 1413 | Epsilon: 0.289
+Episodio: 361 | Paso: 63278 | Reward: 591.00 | Distancia: 668 | Epsilon: 0.288
+Episodio: 362 | Paso: 63318 | Reward: 240.00 | Distancia: 297 | Epsilon: 0.288
+Episodio: 363 | Paso: 63383 | Reward: 611.00 | Distancia: 681 | Epsilon: 0.287
+Episodio: 364 | Paso: 63547 | Reward: 1340.00 | Distancia: 1429 | Epsilon: 0.285
+Episodio: 365 | Paso: 63578 | Reward: 247.00 | Distancia: 311 | Epsilon: 0.285
+Episodio: 366 | Paso: 63729 | Reward: 759.00 | Distancia: 846 | Epsilon: 0.283
+Episodio: 367 | Paso: 63791 | Reward: 609.00 | Distancia: 678 | Epsilon: 0.282
+Episodio: 368 | Paso: 63876 | Reward: 621.00 | Distancia: 695 | Epsilon: 0.281
+Episodio: 369 | Paso: 63948 | Reward: 603.00 | Distancia: 674 | Epsilon: 0.281
 Progreso: 64000/100000
-Episodio: 378 | Paso: 64080 | Reward: 625.00 | Distancia: 701 | Epsilon: 0.279
-Episodio: 379 | Paso: 64125 | Reward: 221.00 | Distancia: 278 | Epsilon: 0.279
-Episodio: 380 | Paso: 64314 | Reward: 1155.00 | Distancia: 1242 | Epsilon: 0.276
-Episodio: 381 | Paso: 64556 | Reward: 1319.00 | Distancia: 1414 | Epsilon: 0.274
+Episodio: 370 | Paso: 64101 | Reward: 769.00 | Distancia: 846 | Epsilon: 0.279
+Episodio: 371 | Paso: 64276 | Reward: 1040.00 | Distancia: 1128 | Epsilon: 0.277
+Episodio: 372 | Paso: 64366 | Reward: 623.00 | Distancia: 697 | Epsilon: 0.276
+Episodio: 373 | Paso: 64457 | Reward: 598.00 | Distancia: 673 | Epsilon: 0.275
+Episodio: 374 | Paso: 64601 | Reward: 1048.00 | Distancia: 1124 | Epsilon: 0.273
+Episodio: 375 | Paso: 64786 | Reward: 1140.00 | Distancia: 1219 | Epsilon: 0.271
+Episodio: 376 | Paso: 64901 | Reward: 744.00 | Distancia: 822 | Epsilon: 0.270
+Episodio: 377 | Paso: 64934 | Reward: 248.00 | Distancia: 312 | Epsilon: 0.269
 
-VALIDACION | Paso: 65000 | Reward: 249.00 | Distancia: 310.00 | Exito: 0.00%
+VALIDACION | Paso: 65000 | Reward: -19.00 | Distancia: 434.00 | Exito: 0.00%
 Progreso: 65000/100000
-Episodio: 382 | Paso: 65001 | Reward: 1882.00 | Distancia: 2016 | Epsilon: 0.269
-Episodio: 383 | Paso: 65147 | Reward: 646.00 | Distancia: 723 | Epsilon: 0.267
-Episodio: 384 | Paso: 65189 | Reward: 234.00 | Distancia: 299 | Epsilon: 0.267
-Episodio: 385 | Paso: 65376 | Reward: 1150.00 | Distancia: 1235 | Epsilon: 0.265
-Episodio: 386 | Paso: 65512 | Reward: 1160.00 | Distancia: 1236 | Epsilon: 0.263
-Episodio: 387 | Paso: 65870 | Reward: 998.00 | Distancia: 1122 | Epsilon: 0.259
+Episodio: 378 | Paso: 65166 | Reward: 1314.00 | Distancia: 1412 | Epsilon: 0.267
+Episodio: 379 | Paso: 65484 | Reward: 1556.00 | Distancia: 1665 | Epsilon: 0.263
+Episodio: 380 | Paso: 65637 | Reward: 1041.00 | Distancia: 1126 | Epsilon: 0.262
+Episodio: 381 | Paso: 65691 | Reward: 238.00 | Distancia: 299 | Epsilon: 0.261
+Episodio: 382 | Paso: 65730 | Reward: 239.00 | Distancia: 304 | Epsilon: 0.261
+Episodio: 383 | Paso: 65975 | Reward: 1032.00 | Distancia: 1132 | Epsilon: 0.258
 Progreso: 66000/100000
-Episodio: 388 | Paso: 66112 | Reward: 1147.00 | Distancia: 1240 | Epsilon: 0.256
-Episodio: 389 | Paso: 66371 | Reward: 1019.00 | Distancia: 1124 | Epsilon: 0.253
-Episodio: 390 | Paso: 66565 | Reward: 1136.00 | Distancia: 1230 | Epsilon: 0.251
-Episodio: 391 | Paso: 66703 | Reward: 1049.00 | Distancia: 1123 | Epsilon: 0.250
-Episodio: 392 | Paso: 66802 | Reward: 597.00 | Distancia: 666 | Epsilon: 0.248
-Episodio: 393 | Paso: 66833 | Reward: 253.00 | Distancia: 308 | Epsilon: 0.248
+Episodio: 384 | Paso: 66107 | Reward: 778.00 | Distancia: 860 | Epsilon: 0.256
+Episodio: 385 | Paso: 66139 | Reward: 243.00 | Distancia: 307 | Epsilon: 0.256
+Episodio: 386 | Paso: 66212 | Reward: 623.00 | Distancia: 693 | Epsilon: 0.255
+Episodio: 387 | Paso: 66432 | Reward: 1320.00 | Distancia: 1416 | Epsilon: 0.253
+Episodio: 388 | Paso: 66626 | Reward: 1040.00 | Distancia: 1129 | Epsilon: 0.250
+Episodio: 389 | Paso: 66726 | Reward: 623.00 | Distancia: 698 | Epsilon: 0.249
+Episodio: 390 | Paso: 66757 | Reward: 254.00 | Distancia: 311 | Epsilon: 0.249
+Episodio: 391 | Paso: 66830 | Reward: 615.00 | Distancia: 679 | Epsilon: 0.248
+Episodio: 392 | Paso: 66988 | Reward: 1351.00 | Distancia: 1431 | Epsilon: 0.246
 Progreso: 67000/100000
-Episodio: 394 | Paso: 67207 | Reward: 1004.00 | Distancia: 1124 | Epsilon: 0.244
-Episodio: 395 | Paso: 67516 | Reward: 1308.00 | Distancia: 1422 | Epsilon: 0.240
-Episodio: 396 | Paso: 67602 | Reward: 633.00 | Distancia: 707 | Epsilon: 0.239
-Episodio: 397 | Paso: 67678 | Reward: 609.00 | Distancia: 682 | Epsilon: 0.239
-Episodio: 398 | Paso: 67892 | Reward: 737.00 | Distancia: 834 | Epsilon: 0.236
+Episodio: 393 | Paso: 67019 | Reward: 240.00 | Distancia: 303 | Epsilon: 0.246
+Episodio: 394 | Paso: 67124 | Reward: 595.00 | Distancia: 672 | Epsilon: 0.245
+Episodio: 395 | Paso: 67262 | Reward: 754.00 | Distancia: 836 | Epsilon: 0.243
+Episodio: 396 | Paso: 67291 | Reward: 251.00 | Distancia: 314 | Epsilon: 0.243
+Episodio: 397 | Paso: 67378 | Reward: 603.00 | Distancia: 678 | Epsilon: 0.242
+Episodio: 398 | Paso: 67563 | Reward: 1352.00 | Distancia: 1438 | Epsilon: 0.240
+Episodio: 399 | Paso: 67777 | Reward: 1410.00 | Distancia: 1508 | Epsilon: 0.238
+Episodio: 400 | Paso: 67961 | Reward: 1330.00 | Distancia: 1422 | Epsilon: 0.235
 Progreso: 68000/100000
-Episodio: 399 | Paso: 68049 | Reward: 787.00 | Distancia: 874 | Epsilon: 0.234
-Episodio: 400 | Paso: 68246 | Reward: 754.00 | Distancia: 843 | Epsilon: 0.232
-Episodio: 401 | Paso: 68333 | Reward: 634.00 | Distancia: 699 | Epsilon: 0.231
-Episodio: 402 | Paso: 68416 | Reward: 628.00 | Distancia: 701 | Epsilon: 0.230
-Episodio: 403 | Paso: 68674 | Reward: 800.00 | Distancia: 898 | Epsilon: 0.227
-Episodio: 404 | Paso: 68937 | Reward: 1325.00 | Distancia: 1432 | Epsilon: 0.224
+Episodio: 401 | Paso: 68199 | Reward: 1024.00 | Distancia: 1125 | Epsilon: 0.233
+Episodio: 402 | Paso: 68389 | Reward: 1037.00 | Distancia: 1125 | Epsilon: 0.231
+Episodio: 403 | Paso: 68552 | Reward: 1050.00 | Distancia: 1138 | Epsilon: 0.229
+Episodio: 404 | Paso: 68583 | Reward: 246.00 | Distancia: 310 | Epsilon: 0.228
+Episodio: 405 | Paso: 68762 | Reward: 730.00 | Distancia: 820 | Epsilon: 0.226
 Progreso: 69000/100000
-Episodio: 405 | Paso: 69160 | Reward: 1029.00 | Distancia: 1123 | Epsilon: 0.222
-Episodio: 406 | Paso: 69250 | Reward: 622.00 | Distancia: 695 | Epsilon: 0.221
-Episodio: 407 | Paso: 69280 | Reward: 255.00 | Distancia: 310 | Epsilon: 0.221
-Episodio: 408 | Paso: 69528 | Reward: 1339.00 | Distancia: 1430 | Epsilon: 0.218
-Episodio: 409 | Paso: 69723 | Reward: 1044.00 | Distancia: 1131 | Epsilon: 0.216
-Episodio: 410 | Paso: 69905 | Reward: 1068.00 | Distancia: 1155 | Epsilon: 0.214
+Episodio: 406 | Paso: 69035 | Reward: 1027.00 | Distancia: 1127 | Epsilon: 0.223
+Episodio: 407 | Paso: 69176 | Reward: 1044.00 | Distancia: 1127 | Epsilon: 0.222
+Episodio: 408 | Paso: 69272 | Reward: 657.00 | Distancia: 722 | Epsilon: 0.221
+Episodio: 409 | Paso: 69604 | Reward: 1700.00 | Distancia: 1791 | Epsilon: 0.217
+Episodio: 410 | Paso: 69768 | Reward: 749.00 | Distancia: 830 | Epsilon: 0.215
+Episodio: 411 | Paso: 69798 | Reward: 253.00 | Distancia: 308 | Epsilon: 0.215
+Episodio: 412 | Paso: 69832 | Reward: 256.00 | Distancia: 313 | Epsilon: 0.214
+Episodio: 413 | Paso: 69869 | Reward: 248.00 | Distancia: 304 | Epsilon: 0.214
 
-VALIDACION | Paso: 70000 | Reward: -14.00 | Distancia: 434.00 | Exito: 0.00%
+VALIDACION | Paso: 70000 | Reward: 638.00 | Distancia: 723.00 | Exito: 0.00%
+Nuevo mejor modelo guardado
 Progreso: 70000/100000
-Episodio: 411 | Paso: 70076 | Reward: 1048.00 | Distancia: 1137 | Epsilon: 0.212
-Episodio: 412 | Paso: 70136 | Reward: 613.00 | Distancia: 676 | Epsilon: 0.211
-Episodio: 413 | Paso: 70173 | Reward: 229.00 | Distancia: 293 | Epsilon: 0.211
-Episodio: 414 | Paso: 70203 | Reward: 255.00 | Distancia: 311 | Epsilon: 0.210
-Episodio: 415 | Paso: 70350 | Reward: 719.00 | Distancia: 805 | Epsilon: 0.209
-Episodio: 416 | Paso: 70435 | Reward: 638.00 | Distancia: 705 | Epsilon: 0.208
-Episodio: 417 | Paso: 70591 | Reward: 1348.00 | Distancia: 1420 | Epsilon: 0.206
-Episodio: 418 | Paso: 70622 | Reward: 247.00 | Distancia: 310 | Epsilon: 0.206
-Episodio: 419 | Paso: 70853 | Reward: 1032.00 | Distancia: 1125 | Epsilon: 0.203
+Episodio: 414 | Paso: 70003 | Reward: 580.00 | Distancia: 663 | Epsilon: 0.212
+Episodio: 415 | Paso: 70040 | Reward: 242.00 | Distancia: 306 | Epsilon: 0.212
+Episodio: 416 | Paso: 70194 | Reward: 1042.00 | Distancia: 1127 | Epsilon: 0.210
+Episodio: 417 | Paso: 70299 | Reward: 631.00 | Distancia: 707 | Epsilon: 0.209
+Episodio: 418 | Paso: 70382 | Reward: 629.00 | Distancia: 703 | Epsilon: 0.208
+Episodio: 419 | Paso: 70412 | Reward: 247.00 | Distancia: 310 | Epsilon: 0.208
+Episodio: 420 | Paso: 70500 | Reward: 630.00 | Distancia: 698 | Epsilon: 0.207
+Episodio: 421 | Paso: 70636 | Reward: 1048.00 | Distancia: 1129 | Epsilon: 0.205
+Episodio: 422 | Paso: 70703 | Reward: 610.00 | Distancia: 673 | Epsilon: 0.205
+Episodio: 423 | Paso: 70861 | Reward: 1041.00 | Distancia: 1127 | Epsilon: 0.203
 Progreso: 71000/100000
-Episodio: 420 | Paso: 71068 | Reward: 1426.00 | Distancia: 1518 | Epsilon: 0.200
-Episodio: 421 | Paso: 71211 | Reward: 627.00 | Distancia: 713 | Epsilon: 0.199
-Episodio: 422 | Paso: 71275 | Reward: 612.00 | Distancia: 681 | Epsilon: 0.198
-Episodio: 423 | Paso: 71307 | Reward: 254.00 | Distancia: 311 | Epsilon: 0.198
-Episodio: 424 | Paso: 71347 | Reward: 234.00 | Distancia: 299 | Epsilon: 0.197
-Episodio: 425 | Paso: 71429 | Reward: 605.00 | Distancia: 678 | Epsilon: 0.196
-Episodio: 426 | Paso: 71462 | Reward: 242.00 | Distancia: 304 | Epsilon: 0.196
-Episodio: 427 | Paso: 71493 | Reward: 256.00 | Distancia: 313 | Epsilon: 0.196
-Episodio: 428 | Paso: 71566 | Reward: 618.00 | Distancia: 682 | Epsilon: 0.195
-Episodio: 429 | Paso: 71597 | Reward: 255.00 | Distancia: 311 | Epsilon: 0.195
-Episodio: 430 | Paso: 71812 | Reward: 627.00 | Distancia: 722 | Epsilon: 0.192
-Episodio: 431 | Paso: 71985 | Reward: 1037.00 | Distancia: 1125 | Epsilon: 0.190
+Episodio: 424 | Paso: 71073 | Reward: 1055.00 | Distancia: 1153 | Epsilon: 0.200
+Episodio: 425 | Paso: 71375 | Reward: 1913.00 | Distancia: 2025 | Epsilon: 0.197
+Episodio: 426 | Paso: 71567 | Reward: 1341.00 | Distancia: 1435 | Epsilon: 0.195
+Episodio: 427 | Paso: 71638 | Reward: 608.00 | Distancia: 680 | Epsilon: 0.194
+Episodio: 428 | Paso: 71924 | Reward: 1320.00 | Distancia: 1433 | Epsilon: 0.191
 Progreso: 72000/100000
-Episodio: 432 | Paso: 72057 | Reward: 621.00 | Distancia: 686 | Epsilon: 0.189
-Episodio: 433 | Paso: 72423 | Reward: 1306.00 | Distancia: 1431 | Epsilon: 0.185
-Episodio: 434 | Paso: 72517 | Reward: 613.00 | Distancia: 688 | Epsilon: 0.184
-Episodio: 435 | Paso: 72718 | Reward: 1029.00 | Distancia: 1123 | Epsilon: 0.182
-Episodio: 436 | Paso: 72967 | Reward: 1329.00 | Distancia: 1434 | Epsilon: 0.179
+Episodio: 429 | Paso: 72070 | Reward: 1050.00 | Distancia: 1125 | Epsilon: 0.189
+Episodio: 430 | Paso: 72106 | Reward: 249.00 | Distancia: 307 | Epsilon: 0.189
+Episodio: 431 | Paso: 72264 | Reward: 814.00 | Distancia: 899 | Epsilon: 0.187
+Episodio: 432 | Paso: 72414 | Reward: 580.00 | Distancia: 665 | Epsilon: 0.185
+Episodio: 433 | Paso: 72599 | Reward: 1037.00 | Distancia: 1128 | Epsilon: 0.183
+Episodio: 434 | Paso: 72755 | Reward: 1039.00 | Distancia: 1126 | Epsilon: 0.182
+Episodio: 435 | Paso: 72936 | Reward: 1037.00 | Distancia: 1127 | Epsilon: 0.179
 Progreso: 73000/100000
-Episodio: 437 | Paso: 73092 | Reward: 759.00 | Distancia: 840 | Epsilon: 0.178
-Episodio: 438 | Paso: 73340 | Reward: 1342.00 | Distancia: 1440 | Epsilon: 0.175
-Episodio: 439 | Paso: 73498 | Reward: 1344.00 | Distancia: 1431 | Epsilon: 0.173
-Episodio: 440 | Paso: 73542 | Reward: 234.00 | Distancia: 292 | Epsilon: 0.173
-Episodio: 441 | Paso: 73754 | Reward: 1321.00 | Distancia: 1414 | Epsilon: 0.170
-Episodio: 442 | Paso: 73844 | Reward: 651.00 | Distancia: 722 | Epsilon: 0.169
+Episodio: 436 | Paso: 73096 | Reward: 812.00 | Distancia: 898 | Epsilon: 0.178
+Episodio: 437 | Paso: 73364 | Reward: 1026.00 | Distancia: 1122 | Epsilon: 0.175
+Episodio: 438 | Paso: 73783 | Reward: 1889.00 | Distancia: 2018 | Epsilon: 0.170
+Episodio: 439 | Paso: 73814 | Reward: 243.00 | Distancia: 306 | Epsilon: 0.170
 Progreso: 74000/100000
-Episodio: 443 | Paso: 74061 | Reward: 802.00 | Distancia: 898 | Epsilon: 0.167
-Episodio: 444 | Paso: 74139 | Reward: 654.00 | Distancia: 722 | Epsilon: 0.166
-Episodio: 445 | Paso: 74521 | Reward: 1393.00 | Distancia: 1520 | Epsilon: 0.162
-Episodio: 446 | Paso: 74556 | Reward: 248.00 | Distancia: 305 | Epsilon: 0.161
-Episodio: 447 | Paso: 74713 | Reward: 1345.00 | Distancia: 1433 | Epsilon: 0.159
-Episodio: 448 | Paso: 74900 | Reward: 1360.00 | Distancia: 1440 | Epsilon: 0.157
-Episodio: 449 | Paso: 74987 | Reward: 633.00 | Distancia: 700 | Epsilon: 0.156
+Episodio: 440 | Paso: 74029 | Reward: 1031.00 | Distancia: 1126 | Epsilon: 0.167
+Episodio: 441 | Paso: 74090 | Reward: 615.00 | Distancia: 678 | Epsilon: 0.166
+Episodio: 442 | Paso: 74128 | Reward: 247.00 | Distancia: 312 | Epsilon: 0.166
+Episodio: 443 | Paso: 74386 | Reward: 1026.00 | Distancia: 1125 | Epsilon: 0.163
+Episodio: 444 | Paso: 74452 | Reward: 615.00 | Distancia: 679 | Epsilon: 0.162
+Episodio: 445 | Paso: 74488 | Reward: 238.00 | Distancia: 295 | Epsilon: 0.162
+Episodio: 446 | Paso: 74704 | Reward: 1336.00 | Distancia: 1434 | Epsilon: 0.160
+Episodio: 447 | Paso: 74858 | Reward: 745.00 | Distancia: 832 | Epsilon: 0.158
 
-VALIDACION | Paso: 75000 | Reward: 247.00 | Distancia: 310.00 | Exito: 0.00%
+VALIDACION | Paso: 75000 | Reward: 660.00 | Distancia: 722.00 | Exito: 0.00%
 Progreso: 75000/100000
-Episodio: 450 | Paso: 75058 | Reward: 655.00 | Distancia: 722 | Epsilon: 0.156
-Episodio: 451 | Paso: 75089 | Reward: 253.00 | Distancia: 309 | Epsilon: 0.155
-Episodio: 452 | Paso: 75214 | Reward: 602.00 | Distancia: 677 | Epsilon: 0.154
-Episodio: 453 | Paso: 75286 | Reward: 655.00 | Distancia: 722 | Epsilon: 0.153
-Episodio: 454 | Paso: 75374 | Reward: 625.00 | Distancia: 699 | Epsilon: 0.152
-Episodio: 455 | Paso: 75574 | Reward: 1035.00 | Distancia: 1129 | Epsilon: 0.150
-Episodio: 456 | Paso: 75648 | Reward: 607.00 | Distancia: 678 | Epsilon: 0.149
-Episodio: 457 | Paso: 75805 | Reward: 1065.00 | Distancia: 1152 | Epsilon: 0.147
+Episodio: 448 | Paso: 75090 | Reward: 1429.00 | Distancia: 1524 | Epsilon: 0.155
+Episodio: 449 | Paso: 75230 | Reward: 1165.00 | Distancia: 1241 | Epsilon: 0.154
+Episodio: 450 | Paso: 75259 | Reward: 251.00 | Distancia: 314 | Epsilon: 0.153
+Episodio: 451 | Paso: 75338 | Reward: 602.00 | Distancia: 674 | Epsilon: 0.152
+Episodio: 452 | Paso: 75510 | Reward: 1035.00 | Distancia: 1122 | Epsilon: 0.151
+Episodio: 453 | Paso: 75542 | Reward: 252.00 | Distancia: 309 | Epsilon: 0.150
+Episodio: 454 | Paso: 75616 | Reward: 616.00 | Distancia: 681 | Epsilon: 0.149
+Episodio: 455 | Paso: 75802 | Reward: 1340.00 | Distancia: 1434 | Epsilon: 0.147
+Episodio: 456 | Paso: 75910 | Reward: 634.00 | Distancia: 704 | Epsilon: 0.146
+Episodio: 457 | Paso: 75940 | Reward: 252.00 | Distancia: 308 | Epsilon: 0.146
+Episodio: 458 | Paso: 75970 | Reward: 248.00 | Distancia: 311 | Epsilon: 0.145
 Progreso: 76000/100000
-Episodio: 458 | Paso: 76027 | Reward: 817.00 | Distancia: 898 | Epsilon: 0.145
-Episodio: 459 | Paso: 76226 | Reward: 1338.00 | Distancia: 1433 | Epsilon: 0.142
-Episodio: 460 | Paso: 76406 | Reward: 737.00 | Distancia: 828 | Epsilon: 0.140
-Episodio: 461 | Paso: 76547 | Reward: 784.00 | Distancia: 861 | Epsilon: 0.139
-Episodio: 462 | Paso: 76577 | Reward: 246.00 | Distancia: 310 | Epsilon: 0.139
-Episodio: 463 | Paso: 76650 | Reward: 612.00 | Distancia: 675 | Epsilon: 0.138
-Episodio: 464 | Paso: 76728 | Reward: 662.00 | Distancia: 722 | Epsilon: 0.137
-Episodio: 465 | Paso: 76802 | Reward: 655.00 | Distancia: 722 | Epsilon: 0.136
-Episodio: 466 | Paso: 76847 | Reward: 235.00 | Distancia: 300 | Epsilon: 0.135
-Episodio: 467 | Paso: 76880 | Reward: 236.00 | Distancia: 299 | Epsilon: 0.135
+Episodio: 459 | Paso: 76241 | Reward: 1316.00 | Distancia: 1416 | Epsilon: 0.142
+Episodio: 460 | Paso: 76328 | Reward: 629.00 | Distancia: 697 | Epsilon: 0.141
+Episodio: 461 | Paso: 76505 | Reward: 1588.00 | Distancia: 1671 | Epsilon: 0.139
+Episodio: 462 | Paso: 76567 | Reward: 607.00 | Distancia: 677 | Epsilon: 0.139
+Episodio: 463 | Paso: 76790 | Reward: 738.00 | Distancia: 839 | Epsilon: 0.136
+Episodio: 464 | Paso: 76825 | Reward: 247.00 | Distancia: 312 | Epsilon: 0.136
+Episodio: 465 | Paso: 76970 | Reward: 1044.00 | Distancia: 1127 | Epsilon: 0.134
 Progreso: 77000/100000
-Episodio: 468 | Paso: 77052 | Reward: 1037.00 | Distancia: 1125 | Epsilon: 0.133
-Episodio: 469 | Paso: 77082 | Reward: 255.00 | Distancia: 310 | Epsilon: 0.133
-Episodio: 470 | Paso: 77110 | Reward: 249.00 | Distancia: 310 | Epsilon: 0.133
-Episodio: 471 | Paso: 77187 | Reward: 618.00 | Distancia: 690 | Epsilon: 0.132
-Episodio: 472 | Paso: 77389 | Reward: 1340.00 | Distancia: 1436 | Epsilon: 0.129
-Episodio: 473 | Paso: 77515 | Reward: 819.00 | Distancia: 898 | Epsilon: 0.128
-Episodio: 474 | Paso: 77715 | Reward: 1034.00 | Distancia: 1128 | Epsilon: 0.126
-Episodio: 475 | Paso: 77746 | Reward: 249.00 | Distancia: 311 | Epsilon: 0.125
-Episodio: 476 | Paso: 77883 | Reward: 647.00 | Distancia: 722 | Epsilon: 0.124
+Episodio: 466 | Paso: 77151 | Reward: 763.00 | Distancia: 856 | Epsilon: 0.132
+Episodio: 467 | Paso: 77197 | Reward: 238.00 | Distancia: 304 | Epsilon: 0.132
+Episodio: 468 | Paso: 77233 | Reward: 242.00 | Distancia: 307 | Epsilon: 0.131
+Episodio: 469 | Paso: 77302 | Reward: 608.00 | Distancia: 679 | Epsilon: 0.130
+Episodio: 470 | Paso: 77477 | Reward: 1348.00 | Distancia: 1433 | Epsilon: 0.128
+Episodio: 471 | Paso: 77754 | Reward: 1422.00 | Distancia: 1526 | Epsilon: 0.125
+Episodio: 472 | Paso: 77788 | Reward: 255.00 | Distancia: 311 | Epsilon: 0.125
+Episodio: 473 | Paso: 77823 | Reward: 249.00 | Distancia: 313 | Epsilon: 0.124
+Episodio: 474 | Paso: 77971 | Reward: 1047.00 | Distancia: 1124 | Epsilon: 0.123
 Progreso: 78000/100000
-Episodio: 477 | Paso: 78077 | Reward: 1343.00 | Distancia: 1437 | Epsilon: 0.122
-Episodio: 478 | Paso: 78241 | Reward: 600.00 | Distancia: 689 | Epsilon: 0.120
-Episodio: 479 | Paso: 78384 | Reward: 1048.00 | Distancia: 1124 | Epsilon: 0.118
-Episodio: 480 | Paso: 78613 | Reward: 1557.00 | Distancia: 1648 | Epsilon: 0.116
-Episodio: 481 | Paso: 78795 | Reward: 1348.00 | Distancia: 1437 | Epsilon: 0.114
-Episodio: 482 | Paso: 78918 | Reward: 710.00 | Distancia: 790 | Epsilon: 0.112
-Episodio: 483 | Paso: 78987 | Reward: 605.00 | Distancia: 675 | Epsilon: 0.111
+Episodio: 475 | Paso: 78035 | Reward: 605.00 | Distancia: 675 | Epsilon: 0.122
+Episodio: 476 | Paso: 78218 | Reward: 809.00 | Distancia: 898 | Epsilon: 0.120
+Episodio: 477 | Paso: 78254 | Reward: 241.00 | Distancia: 305 | Epsilon: 0.120
+Episodio: 478 | Paso: 78394 | Reward: 1054.00 | Distancia: 1135 | Epsilon: 0.118
+Episodio: 479 | Paso: 78616 | Reward: 1024.00 | Distancia: 1122 | Epsilon: 0.116
+Episodio: 480 | Paso: 78648 | Reward: 244.00 | Distancia: 307 | Epsilon: 0.115
+Episodio: 481 | Paso: 78746 | Reward: 630.00 | Distancia: 699 | Epsilon: 0.114
+Episodio: 482 | Paso: 78855 | Reward: 620.00 | Distancia: 690 | Epsilon: 0.113
 Progreso: 79000/100000
-Episodio: 484 | Paso: 79100 | Reward: 1051.00 | Distancia: 1128 | Epsilon: 0.110
-Episodio: 485 | Paso: 79233 | Reward: 643.00 | Distancia: 723 | Epsilon: 0.109
-Episodio: 486 | Paso: 79305 | Reward: 654.00 | Distancia: 722 | Epsilon: 0.108
-Episodio: 487 | Paso: 79339 | Reward: 248.00 | Distancia: 303 | Epsilon: 0.107
-Episodio: 488 | Paso: 79455 | Reward: 609.00 | Distancia: 690 | Epsilon: 0.106
-Episodio: 489 | Paso: 79640 | Reward: 1345.00 | Distancia: 1433 | Epsilon: 0.104
-Episodio: 490 | Paso: 79800 | Reward: 1038.00 | Distancia: 1123 | Epsilon: 0.102
-Episodio: 491 | Paso: 79987 | Reward: 1035.00 | Distancia: 1127 | Epsilon: 0.100
+Episodio: 483 | Paso: 79085 | Reward: 1418.00 | Distancia: 1521 | Epsilon: 0.110
+Episodio: 484 | Paso: 79269 | Reward: 1150.00 | Distancia: 1242 | Epsilon: 0.108
+Episodio: 485 | Paso: 79336 | Reward: 612.00 | Distancia: 681 | Epsilon: 0.107
+Episodio: 486 | Paso: 79537 | Reward: 1323.00 | Distancia: 1417 | Epsilon: 0.105
+Episodio: 487 | Paso: 79615 | Reward: 623.00 | Distancia: 687 | Epsilon: 0.104
+Episodio: 488 | Paso: 79753 | Reward: 1341.00 | Distancia: 1424 | Epsilon: 0.103
+Episodio: 489 | Paso: 79881 | Reward: 788.00 | Distancia: 868 | Epsilon: 0.101
 
-VALIDACION | Paso: 80000 | Reward: 655.00 | Distancia: 722.00 | Exito: 0.00%
+VALIDACION | Paso: 80000 | Reward: -13.00 | Distancia: 434.00 | Exito: 0.00%
 Progreso: 80000/100000
-Episodio: 492 | Paso: 80017 | Reward: 243.00 | Distancia: 307 | Epsilon: 0.100
-Episodio: 493 | Paso: 80078 | Reward: 609.00 | Distancia: 678 | Epsilon: 0.100
-Episodio: 494 | Paso: 80314 | Reward: 1574.00 | Distancia: 1677 | Epsilon: 0.100
-Episodio: 495 | Paso: 80420 | Reward: 648.00 | Distancia: 723 | Epsilon: 0.100
-Episodio: 496 | Paso: 80521 | Reward: 616.00 | Distancia: 687 | Epsilon: 0.100
-Episodio: 497 | Paso: 80606 | Reward: 620.00 | Distancia: 693 | Epsilon: 0.100
-Episodio: 498 | Paso: 80636 | Reward: 249.00 | Distancia: 312 | Epsilon: 0.100
-Episodio: 499 | Paso: 80798 | Reward: 1040.00 | Distancia: 1128 | Epsilon: 0.100
-Episodio: 500 | Paso: 80840 | Reward: 223.00 | Distancia: 281 | Epsilon: 0.100
+Episodio: 490 | Paso: 80058 | Reward: 755.00 | Distancia: 844 | Epsilon: 0.100
+Episodio: 491 | Paso: 80151 | Reward: 657.00 | Distancia: 722 | Epsilon: 0.100
+Episodio: 492 | Paso: 80189 | Reward: 248.00 | Distancia: 306 | Epsilon: 0.100
+Episodio: 493 | Paso: 80223 | Reward: 243.00 | Distancia: 307 | Epsilon: 0.100
+Episodio: 494 | Paso: 80260 | Reward: 246.00 | Distancia: 311 | Epsilon: 0.100
+Episodio: 495 | Paso: 80296 | Reward: 239.00 | Distancia: 303 | Epsilon: 0.100
+Episodio: 496 | Paso: 80466 | Reward: 1044.00 | Distancia: 1125 | Epsilon: 0.100
+Episodio: 497 | Paso: 80607 | Reward: 1350.00 | Distancia: 1433 | Epsilon: 0.100
+Episodio: 498 | Paso: 80661 | Reward: 197.00 | Distancia: 265 | Epsilon: 0.100
+Episodio: 499 | Paso: 80725 | Reward: 614.00 | Distancia: 683 | Epsilon: 0.100
+Episodio: 500 | Paso: 80755 | Reward: 244.00 | Distancia: 306 | Epsilon: 0.100
+Episodio: 501 | Paso: 80951 | Reward: 1037.00 | Distancia: 1122 | Epsilon: 0.100
 Progreso: 81000/100000
-Episodio: 501 | Paso: 81046 | Reward: 1046.00 | Distancia: 1136 | Epsilon: 0.100
-Episodio: 502 | Paso: 81172 | Reward: 756.00 | Distancia: 835 | Epsilon: 0.100
+Episodio: 502 | Paso: 81011 | Reward: 607.00 | Distancia: 675 | Epsilon: 0.100
+Episodio: 503 | Paso: 81041 | Reward: 249.00 | Distancia: 313 | Epsilon: 0.100
+Episodio: 504 | Paso: 81197 | Reward: 646.00 | Distancia: 722 | Epsilon: 0.100
+Episodio: 505 | Paso: 81280 | Reward: 610.00 | Distancia: 683 | Epsilon: 0.100
+Episodio: 506 | Paso: 81309 | Reward: 251.00 | Distancia: 314 | Epsilon: 0.100
+Episodio: 507 | Paso: 81370 | Reward: 608.00 | Distancia: 677 | Epsilon: 0.100
+Episodio: 508 | Paso: 81741 | Reward: 1002.00 | Distancia: 1122 | Epsilon: 0.100
+Episodio: 509 | Paso: 81916 | Reward: 1433.00 | Distancia: 1525 | Epsilon: 0.100
 Progreso: 82000/100000
-Episodio: 503 | Paso: 82141 | Reward: 2536.00 | Distancia: 2759 | Epsilon: 0.100
-Episodio: 504 | Paso: 82350 | Reward: 1089.00 | Distancia: 1184 | Epsilon: 0.100
-Episodio: 505 | Paso: 82429 | Reward: 603.00 | Distancia: 676 | Epsilon: 0.100
-Episodio: 506 | Paso: 82593 | Reward: 1040.00 | Distancia: 1124 | Epsilon: 0.100
-Episodio: 507 | Paso: 82687 | Reward: 608.00 | Distancia: 677 | Epsilon: 0.100
-Episodio: 508 | Paso: 82935 | Reward: 802.00 | Distancia: 899 | Epsilon: 0.100
-Episodio: 509 | Paso: 82999 | Reward: 616.00 | Distancia: 686 | Epsilon: 0.100
+Episodio: 510 | Paso: 82050 | Reward: 1044.00 | Distancia: 1123 | Epsilon: 0.100
+Episodio: 511 | Paso: 82124 | Reward: 612.00 | Distancia: 683 | Epsilon: 0.100
+Episodio: 512 | Paso: 82208 | Reward: 134.00 | Distancia: 205 | Epsilon: 0.100
+Episodio: 513 | Paso: 82364 | Reward: 1049.00 | Distancia: 1135 | Epsilon: 0.100
+Episodio: 514 | Paso: 82394 | Reward: 253.00 | Distancia: 308 | Epsilon: 0.100
+Episodio: 515 | Paso: 82477 | Reward: 606.00 | Distancia: 679 | Epsilon: 0.100
+Episodio: 516 | Paso: 82592 | Reward: 611.00 | Distancia: 683 | Epsilon: 0.100
+Episodio: 517 | Paso: 82747 | Reward: 645.00 | Distancia: 722 | Epsilon: 0.100
+Episodio: 518 | Paso: 82809 | Reward: 607.00 | Distancia: 676 | Epsilon: 0.100
+Episodio: 519 | Paso: 82875 | Reward: 636.00 | Distancia: 692 | Epsilon: 0.100
+Episodio: 520 | Paso: 82998 | Reward: 1044.00 | Distancia: 1122 | Epsilon: 0.100
 Progreso: 83000/100000
-Episodio: 510 | Paso: 83031 | Reward: 241.00 | Distancia: 303 | Epsilon: 0.100
-Episodio: 511 | Paso: 83163 | Reward: 1201.00 | Distancia: 1277 | Epsilon: 0.100
-Episodio: 512 | Paso: 83417 | Reward: 796.00 | Distancia: 899 | Epsilon: 0.100
-Episodio: 513 | Paso: 83558 | Reward: 655.00 | Distancia: 722 | Epsilon: 0.100
-Episodio: 514 | Paso: 83814 | Reward: 1330.00 | Distancia: 1435 | Epsilon: 0.100
+Episodio: 521 | Paso: 83138 | Reward: 640.00 | Distancia: 722 | Epsilon: 0.100
+Episodio: 522 | Paso: 83258 | Reward: 783.00 | Distancia: 853 | Epsilon: 0.100
+Episodio: 523 | Paso: 83385 | Reward: 1044.00 | Distancia: 1123 | Epsilon: 0.100
+Episodio: 524 | Paso: 83548 | Reward: 1062.00 | Distancia: 1136 | Epsilon: 0.100
+Episodio: 525 | Paso: 83789 | Reward: 1348.00 | Distancia: 1442 | Epsilon: 0.100
+Episodio: 526 | Paso: 83939 | Reward: 1344.00 | Distancia: 1430 | Epsilon: 0.100
 Progreso: 84000/100000
-Episodio: 515 | Paso: 84040 | Reward: 1336.00 | Distancia: 1437 | Epsilon: 0.100
-Episodio: 516 | Paso: 84167 | Reward: 598.00 | Distancia: 680 | Epsilon: 0.100
-Episodio: 517 | Paso: 84367 | Reward: 1327.00 | Distancia: 1414 | Epsilon: 0.100
-Episodio: 518 | Paso: 84418 | Reward: 236.00 | Distancia: 296 | Epsilon: 0.100
-Episodio: 519 | Paso: 84561 | Reward: 639.00 | Distancia: 722 | Epsilon: 0.100
-Episodio: 520 | Paso: 84712 | Reward: 1350.00 | Distancia: 1434 | Epsilon: 0.100
+Episodio: 527 | Paso: 84098 | Reward: 603.00 | Distancia: 678 | Epsilon: 0.100
+Episodio: 528 | Paso: 84240 | Reward: 1050.00 | Distancia: 1126 | Epsilon: 0.100
+Episodio: 529 | Paso: 84363 | Reward: 1050.00 | Distancia: 1129 | Epsilon: 0.100
+Episodio: 530 | Paso: 84510 | Reward: 1045.00 | Distancia: 1129 | Epsilon: 0.100
+Episodio: 531 | Paso: 84718 | Reward: 1037.00 | Distancia: 1129 | Epsilon: 0.100
+Episodio: 532 | Paso: 84809 | Reward: 603.00 | Distancia: 678 | Epsilon: 0.100
+Episodio: 533 | Paso: 84865 | Reward: 179.00 | Distancia: 245 | Epsilon: 0.100
 
-VALIDACION | Paso: 85000 | Reward: 269.00 | Distancia: 722.00 | Exito: 0.00%
+VALIDACION | Paso: 85000 | Reward: 617.00 | Distancia: 680.00 | Exito: 0.00%
 Progreso: 85000/100000
-Episodio: 521 | Paso: 85005 | Reward: 688.00 | Distancia: 802 | Epsilon: 0.100
-Episodio: 522 | Paso: 85042 | Reward: 241.00 | Distancia: 304 | Epsilon: 0.100
-Episodio: 523 | Paso: 85192 | Reward: 1346.00 | Distancia: 1425 | Epsilon: 0.100
-Episodio: 524 | Paso: 85316 | Reward: 617.00 | Distancia: 691 | Epsilon: 0.100
-Episodio: 525 | Paso: 85455 | Reward: 1156.00 | Distancia: 1240 | Epsilon: 0.100
-Episodio: 526 | Paso: 85591 | Reward: 1351.00 | Distancia: 1435 | Epsilon: 0.100
-Episodio: 527 | Paso: 85951 | Reward: 1652.00 | Distancia: 1768 | Epsilon: 0.100
+Episodio: 534 | Paso: 85117 | Reward: 1138.00 | Distancia: 1243 | Epsilon: 0.100
+Episodio: 535 | Paso: 85308 | Reward: 1037.00 | Distancia: 1128 | Epsilon: 0.100
+Episodio: 536 | Paso: 85392 | Reward: 626.00 | Distancia: 692 | Epsilon: 0.100
+Episodio: 537 | Paso: 85460 | Reward: 613.00 | Distancia: 676 | Epsilon: 0.100
+Episodio: 538 | Paso: 85788 | Reward: 1920.00 | Distancia: 2025 | Epsilon: 0.100
 Progreso: 86000/100000
-Episodio: 528 | Paso: 86076 | Reward: 774.00 | Distancia: 855 | Epsilon: 0.100
-Episodio: 529 | Paso: 86135 | Reward: 616.00 | Distancia: 677 | Epsilon: 0.100
-Episodio: 530 | Paso: 86215 | Reward: 654.00 | Distancia: 722 | Epsilon: 0.100
-Episodio: 531 | Paso: 86291 | Reward: 653.00 | Distancia: 722 | Epsilon: 0.100
-Episodio: 532 | Paso: 86400 | Reward: 623.00 | Distancia: 694 | Epsilon: 0.100
-Episodio: 533 | Paso: 86479 | Reward: 632.00 | Distancia: 704 | Epsilon: 0.100
-Episodio: 534 | Paso: 86628 | Reward: 1333.00 | Distancia: 1410 | Epsilon: 0.100
-Episodio: 535 | Paso: 86712 | Reward: 651.00 | Distancia: 722 | Epsilon: 0.100
-Episodio: 536 | Paso: 86782 | Reward: 616.00 | Distancia: 686 | Epsilon: 0.100
-Episodio: 537 | Paso: 86853 | Reward: 655.00 | Distancia: 723 | Epsilon: 0.100
-Episodio: 538 | Paso: 86993 | Reward: 819.00 | Distancia: 898 | Epsilon: 0.100
+Episodio: 539 | Paso: 86029 | Reward: 1428.00 | Distancia: 1531 | Epsilon: 0.100
+Episodio: 540 | Paso: 86184 | Reward: 767.00 | Distancia: 847 | Epsilon: 0.100
+Episodio: 541 | Paso: 86225 | Reward: 240.00 | Distancia: 306 | Epsilon: 0.100
+Episodio: 542 | Paso: 86256 | Reward: 247.00 | Distancia: 311 | Epsilon: 0.100
+Episodio: 543 | Paso: 86320 | Reward: 610.00 | Distancia: 679 | Epsilon: 0.100
+Episodio: 544 | Paso: 86418 | Reward: 612.00 | Distancia: 687 | Epsilon: 0.100
+Episodio: 545 | Paso: 86663 | Reward: 1930.00 | Distancia: 2025 | Epsilon: 0.100
+Episodio: 546 | Paso: 86879 | Reward: 1341.00 | Distancia: 1434 | Epsilon: 0.100
 Progreso: 87000/100000
-Episodio: 539 | Paso: 87071 | Reward: 607.00 | Distancia: 679 | Epsilon: 0.100
-Episodio: 540 | Paso: 87271 | Reward: 1346.00 | Distancia: 1433 | Epsilon: 0.100
-Episodio: 541 | Paso: 87426 | Reward: 822.00 | Distancia: 898 | Epsilon: 0.100
-Episodio: 542 | Paso: 87556 | Reward: 731.00 | Distancia: 804 | Epsilon: 0.100
-Episodio: 543 | Paso: 87593 | Reward: 253.00 | Distancia: 310 | Epsilon: 0.100
-Episodio: 544 | Paso: 87759 | Reward: 1346.00 | Distancia: 1434 | Epsilon: 0.100
-Episodio: 545 | Paso: 87830 | Reward: 655.00 | Distancia: 722 | Epsilon: 0.100
+Episodio: 547 | Paso: 87025 | Reward: 1166.00 | Distancia: 1245 | Epsilon: 0.100
+Episodio: 548 | Paso: 87095 | Reward: 607.00 | Distancia: 679 | Epsilon: 0.100
+Episodio: 549 | Paso: 87322 | Reward: 1338.00 | Distancia: 1439 | Epsilon: 0.100
+Episodio: 550 | Paso: 87466 | Reward: 1047.00 | Distancia: 1127 | Epsilon: 0.100
+Episodio: 551 | Paso: 87555 | Reward: 610.00 | Distancia: 685 | Epsilon: 0.100
+Episodio: 552 | Paso: 87586 | Reward: 244.00 | Distancia: 305 | Epsilon: 0.100
+Episodio: 553 | Paso: 87733 | Reward: 1045.00 | Distancia: 1131 | Epsilon: 0.100
+Episodio: 554 | Paso: 87921 | Reward: 1148.00 | Distancia: 1240 | Epsilon: 0.100
+Episodio: 555 | Paso: 87995 | Reward: 610.00 | Distancia: 681 | Epsilon: 0.100
 Progreso: 88000/100000
-Episodio: 546 | Paso: 88075 | Reward: 1931.00 | Distancia: 2026 | Epsilon: 0.100
-Episodio: 547 | Paso: 88149 | Reward: 736.00 | Distancia: 807 | Epsilon: 0.100
-Episodio: 548 | Paso: 88314 | Reward: 1044.00 | Distancia: 1128 | Epsilon: 0.100
-Episodio: 549 | Paso: 88376 | Reward: 615.00 | Distancia: 685 | Epsilon: 0.100
-Episodio: 550 | Paso: 88447 | Reward: 622.00 | Distancia: 687 | Epsilon: 0.100
-Episodio: 551 | Paso: 88632 | Reward: 1055.00 | Distancia: 1128 | Epsilon: 0.100
-Episodio: 552 | Paso: 88825 | Reward: 1340.00 | Distancia: 1433 | Epsilon: 0.100
-Episodio: 553 | Paso: 88902 | Reward: 661.00 | Distancia: 724 | Epsilon: 0.100
+Episodio: 556 | Paso: 88116 | Reward: 1051.00 | Distancia: 1131 | Epsilon: 0.100
+Episodio: 557 | Paso: 88244 | Reward: 1047.00 | Distancia: 1127 | Epsilon: 0.100
+Episodio: 558 | Paso: 88396 | Reward: 1347.00 | Distancia: 1434 | Epsilon: 0.100
+Episodio: 559 | Paso: 88488 | Reward: 605.00 | Distancia: 681 | Epsilon: 0.100
+Episodio: 560 | Paso: 88562 | Reward: 609.00 | Distancia: 680 | Epsilon: 0.100
+Episodio: 561 | Paso: 88706 | Reward: 1052.00 | Distancia: 1127 | Epsilon: 0.100
 Progreso: 89000/100000
-Episodio: 554 | Paso: 89065 | Reward: 578.00 | Distancia: 667 | Epsilon: 0.100
-Episodio: 555 | Paso: 89210 | Reward: 1045.00 | Distancia: 1129 | Epsilon: 0.100
-Episodio: 556 | Paso: 89382 | Reward: 1344.00 | Distancia: 1434 | Epsilon: 0.100
-Episodio: 557 | Paso: 89551 | Reward: 1334.00 | Distancia: 1415 | Epsilon: 0.100
-Episodio: 558 | Paso: 89760 | Reward: 1331.00 | Distancia: 1422 | Epsilon: 0.100
-Episodio: 559 | Paso: 89837 | Reward: 659.00 | Distancia: 722 | Epsilon: 0.100
 
-VALIDACION | Paso: 90000 | Reward: -12.00 | Distancia: 434.00 | Exito: 0.00%
+VALIDACION | Paso: 90000 | Reward: 147.00 | Distancia: 594.00 | Exito: 0.00%
 Progreso: 90000/100000
-Episodio: 560 | Paso: 90096 | Reward: 1912.00 | Distancia: 2014 | Epsilon: 0.100
-Episodio: 561 | Paso: 90330 | Reward: 1341.00 | Distancia: 1431 | Epsilon: 0.100
-Episodio: 562 | Paso: 90489 | Reward: 1063.00 | Distancia: 1150 | Epsilon: 0.100
-Episodio: 563 | Paso: 90520 | Reward: 243.00 | Distancia: 306 | Epsilon: 0.100
-Episodio: 564 | Paso: 90552 | Reward: 243.00 | Distancia: 305 | Epsilon: 0.100
-Episodio: 565 | Paso: 90695 | Reward: 818.00 | Distancia: 900 | Epsilon: 0.100
-Episodio: 566 | Paso: 90765 | Reward: 616.00 | Distancia: 679 | Epsilon: 0.100
-Episodio: 567 | Paso: 90794 | Reward: 246.00 | Distancia: 309 | Epsilon: 0.100
+Episodio: 562 | Paso: 90164 | Reward: 2866.00 | Distancia: 3161 | Epsilon: 0.100
+Episodio: 563 | Paso: 90319 | Reward: 1354.00 | Distancia: 1442 | Epsilon: 0.100
+Episodio: 564 | Paso: 90352 | Reward: 241.00 | Distancia: 304 | Epsilon: 0.100
+Episodio: 565 | Paso: 90386 | Reward: 232.00 | Distancia: 294 | Epsilon: 0.100
+Episodio: 566 | Paso: 90545 | Reward: 1049.00 | Distancia: 1136 | Epsilon: 0.100
+Episodio: 567 | Paso: 90703 | Reward: 1343.00 | Distancia: 1429 | Epsilon: 0.100
+Episodio: 568 | Paso: 90732 | Reward: 247.00 | Distancia: 307 | Epsilon: 0.100
+Episodio: 569 | Paso: 90805 | Reward: 626.00 | Distancia: 690 | Epsilon: 0.100
+Episodio: 570 | Paso: 90968 | Reward: 1352.00 | Distancia: 1440 | Epsilon: 0.100
 Progreso: 91000/100000
-Episodio: 568 | Paso: 91011 | Reward: 1687.00 | Distancia: 1786 | Epsilon: 0.100
-Episodio: 569 | Paso: 91041 | Reward: 251.00 | Distancia: 315 | Epsilon: 0.100
-Episodio: 570 | Paso: 91112 | Reward: 654.00 | Distancia: 722 | Epsilon: 0.100
-Episodio: 571 | Paso: 91498 | Reward: 1022.00 | Distancia: 1155 | Epsilon: 0.100
-Episodio: 572 | Paso: 91565 | Reward: 631.00 | Distancia: 694 | Epsilon: 0.100
-Episodio: 573 | Paso: 91671 | Reward: 654.00 | Distancia: 722 | Epsilon: 0.100
-Episodio: 574 | Paso: 91701 | Reward: 259.00 | Distancia: 315 | Epsilon: 0.100
-Episodio: 575 | Paso: 91777 | Reward: 653.00 | Distancia: 723 | Epsilon: 0.100
-Episodio: 576 | Paso: 91906 | Reward: 773.00 | Distancia: 854 | Epsilon: 0.100
+Episodio: 571 | Paso: 91045 | Reward: 660.00 | Distancia: 722 | Epsilon: 0.100
+Episodio: 572 | Paso: 91243 | Reward: 1324.00 | Distancia: 1406 | Epsilon: 0.100
+Episodio: 573 | Paso: 91369 | Reward: 819.00 | Distancia: 898 | Epsilon: 0.100
+Episodio: 574 | Paso: 91459 | Reward: 741.00 | Distancia: 812 | Epsilon: 0.100
+Episodio: 575 | Paso: 91612 | Reward: 759.00 | Distancia: 845 | Epsilon: 0.100
+Episodio: 576 | Paso: 91803 | Reward: 1599.00 | Distancia: 1678 | Epsilon: 0.100
+Episodio: 577 | Paso: 91980 | Reward: 1045.00 | Distancia: 1128 | Epsilon: 0.100
 Progreso: 92000/100000
-Episodio: 577 | Paso: 92064 | Reward: 1334.00 | Distancia: 1413 | Epsilon: 0.100
-Episodio: 578 | Paso: 92144 | Reward: 621.00 | Distancia: 694 | Epsilon: 0.100
-Episodio: 579 | Paso: 92428 | Reward: 1018.00 | Distancia: 1128 | Epsilon: 0.100
-Episodio: 580 | Paso: 92504 | Reward: 655.00 | Distancia: 722 | Epsilon: 0.100
-Episodio: 581 | Paso: 92667 | Reward: 1435.00 | Distancia: 1523 | Epsilon: 0.100
-Episodio: 582 | Paso: 92787 | Reward: 645.00 | Distancia: 722 | Epsilon: 0.100
-Episodio: 583 | Paso: 92976 | Reward: 1356.00 | Distancia: 1443 | Epsilon: 0.100
+Episodio: 578 | Paso: 92140 | Reward: 1343.00 | Distancia: 1414 | Epsilon: 0.100
+Episodio: 579 | Paso: 92270 | Reward: 1058.00 | Distancia: 1130 | Epsilon: 0.100
+Episodio: 580 | Paso: 92445 | Reward: 1040.00 | Distancia: 1127 | Epsilon: 0.100
+Episodio: 581 | Paso: 92508 | Reward: 609.00 | Distancia: 679 | Epsilon: 0.100
+Episodio: 582 | Paso: 92574 | Reward: 623.00 | Distancia: 693 | Epsilon: 0.100
+Episodio: 583 | Paso: 92636 | Reward: 610.00 | Distancia: 679 | Epsilon: 0.100
+Episodio: 584 | Paso: 92820 | Reward: 1037.00 | Distancia: 1128 | Epsilon: 0.100
+Episodio: 585 | Paso: 92969 | Reward: 1048.00 | Distancia: 1131 | Epsilon: 0.100
 Progreso: 93000/100000
-Episodio: 584 | Paso: 93148 | Reward: 641.00 | Distancia: 722 | Epsilon: 0.100
-Episodio: 585 | Paso: 93228 | Reward: 653.00 | Distancia: 722 | Epsilon: 0.100
-Episodio: 586 | Paso: 93258 | Reward: 255.00 | Distancia: 311 | Epsilon: 0.100
-Episodio: 587 | Paso: 93378 | Reward: 738.00 | Distancia: 818 | Epsilon: 0.100
-Episodio: 588 | Paso: 93408 | Reward: 256.00 | Distancia: 311 | Epsilon: 0.100
-Episodio: 589 | Paso: 93501 | Reward: 657.00 | Distancia: 722 | Epsilon: 0.100
-Episodio: 590 | Paso: 93704 | Reward: 1036.00 | Distancia: 1132 | Epsilon: 0.100
-Episodio: 591 | Paso: 93776 | Reward: 654.00 | Distancia: 722 | Epsilon: 0.100
+Episodio: 586 | Paso: 93085 | Reward: 1162.00 | Distancia: 1240 | Epsilon: 0.100
+Episodio: 587 | Paso: 93115 | Reward: 247.00 | Distancia: 310 | Epsilon: 0.100
+Episodio: 588 | Paso: 93307 | Reward: 1037.00 | Distancia: 1124 | Epsilon: 0.100
+Episodio: 589 | Paso: 93464 | Reward: 1041.00 | Distancia: 1126 | Epsilon: 0.100
+Episodio: 590 | Paso: 93591 | Reward: 1062.00 | Distancia: 1136 | Epsilon: 0.100
+Episodio: 591 | Paso: 93622 | Reward: 240.00 | Distancia: 303 | Epsilon: 0.100
+Episodio: 592 | Paso: 93744 | Reward: 1056.00 | Distancia: 1136 | Epsilon: 0.100
+Episodio: 593 | Paso: 93914 | Reward: 1040.00 | Distancia: 1128 | Epsilon: 0.100
+Episodio: 594 | Paso: 93990 | Reward: 656.00 | Distancia: 723 | Epsilon: 0.100
 Progreso: 94000/100000
-Episodio: 592 | Paso: 94092 | Reward: 1299.00 | Distancia: 1416 | Epsilon: 0.100
-Episodio: 593 | Paso: 94243 | Reward: 815.00 | Distancia: 898 | Epsilon: 0.100
-Episodio: 594 | Paso: 94335 | Reward: 650.00 | Distancia: 722 | Epsilon: 0.100
-Episodio: 595 | Paso: 94486 | Reward: 1052.00 | Distancia: 1137 | Epsilon: 0.100
-Episodio: 596 | Paso: 94555 | Reward: 656.00 | Distancia: 722 | Epsilon: 0.100
-Episodio: 597 | Paso: 94704 | Reward: 1039.00 | Distancia: 1123 | Epsilon: 0.100
+Episodio: 595 | Paso: 94063 | Reward: 610.00 | Distancia: 681 | Epsilon: 0.100
+Episodio: 596 | Paso: 94124 | Reward: 610.00 | Distancia: 680 | Epsilon: 0.100
+Episodio: 597 | Paso: 94752 | Reward: 1246.00 | Distancia: 1416 | Epsilon: 0.100
+Episodio: 598 | Paso: 94885 | Reward: 1053.00 | Distancia: 1123 | Epsilon: 0.100
+Episodio: 599 | Paso: 94960 | Reward: 613.00 | Distancia: 679 | Epsilon: 0.100
 
-VALIDACION | Paso: 95000 | Reward: 738.00 | Distancia: 809.00 | Exito: 0.00%
+VALIDACION | Paso: 95000 | Reward: 271.00 | Distancia: 722.00 | Exito: 0.00%
 Progreso: 95000/100000
-Episodio: 598 | Paso: 95003 | Reward: 1660.00 | Distancia: 1776 | Epsilon: 0.100
-Episodio: 599 | Paso: 95380 | Reward: 1051.00 | Distancia: 1178 | Epsilon: 0.100
-Episodio: 600 | Paso: 95453 | Reward: 609.00 | Distancia: 681 | Epsilon: 0.100
-Episodio: 601 | Paso: 95519 | Reward: 617.00 | Distancia: 680 | Epsilon: 0.100
-Episodio: 602 | Paso: 95660 | Reward: 1349.00 | Distancia: 1428 | Epsilon: 0.100
-Episodio: 603 | Paso: 95779 | Reward: 1048.00 | Distancia: 1126 | Epsilon: 0.100
-Episodio: 604 | Paso: 95968 | Reward: 1342.00 | Distancia: 1436 | Epsilon: 0.100
+Episodio: 600 | Paso: 95043 | Reward: 605.00 | Distancia: 677 | Epsilon: 0.100
+Episodio: 601 | Paso: 95116 | Reward: 655.00 | Distancia: 722 | Epsilon: 0.100
+Episodio: 602 | Paso: 95253 | Reward: 818.00 | Distancia: 898 | Epsilon: 0.100
+Episodio: 603 | Paso: 95429 | Reward: 1039.00 | Distancia: 1128 | Epsilon: 0.100
+Episodio: 604 | Paso: 95579 | Reward: 1042.00 | Distancia: 1126 | Epsilon: 0.100
+Episodio: 605 | Paso: 95612 | Reward: 246.00 | Distancia: 306 | Epsilon: 0.100
+Episodio: 606 | Paso: 95880 | Reward: 1413.00 | Distancia: 1520 | Epsilon: 0.100
 Progreso: 96000/100000
-Episodio: 605 | Paso: 96051 | Reward: 619.00 | Distancia: 686 | Epsilon: 0.100
-Episodio: 606 | Paso: 96081 | Reward: 244.00 | Distancia: 307 | Epsilon: 0.100
-Episodio: 607 | Paso: 96140 | Reward: 610.00 | Distancia: 678 | Epsilon: 0.100
-Episodio: 608 | Paso: 96217 | Reward: 614.00 | Distancia: 680 | Epsilon: 0.100
-Episodio: 609 | Paso: 96349 | Reward: 1350.00 | Distancia: 1433 | Epsilon: 0.100
-Episodio: 610 | Paso: 96535 | Reward: 1038.00 | Distancia: 1128 | Epsilon: 0.100
-Episodio: 611 | Paso: 96727 | Reward: 1335.00 | Distancia: 1425 | Epsilon: 0.100
-Episodio: 612 | Paso: 96818 | Reward: 605.00 | Distancia: 677 | Epsilon: 0.100
-Episodio: 613 | Paso: 96921 | Reward: 647.00 | Distancia: 722 | Epsilon: 0.100
-Episodio: 614 | Paso: 96949 | Reward: 251.00 | Distancia: 314 | Epsilon: 0.100
+Episodio: 607 | Paso: 96010 | Reward: 736.00 | Distancia: 819 | Epsilon: 0.100
+Episodio: 608 | Paso: 96387 | Reward: 2366.00 | Distancia: 2471 | Epsilon: 0.100
+Episodio: 609 | Paso: 96486 | Reward: 606.00 | Distancia: 682 | Epsilon: 0.100
+Episodio: 610 | Paso: 96621 | Reward: 817.00 | Distancia: 898 | Epsilon: 0.100
+Episodio: 611 | Paso: 96869 | Reward: 1025.00 | Distancia: 1125 | Epsilon: 0.100
+Episodio: 612 | Paso: 96954 | Reward: 608.00 | Distancia: 682 | Epsilon: 0.100
 Progreso: 97000/100000
-Episodio: 615 | Paso: 97027 | Reward: 613.00 | Distancia: 678 | Epsilon: 0.100
-Episodio: 616 | Paso: 97180 | Reward: 1353.00 | Distancia: 1434 | Epsilon: 0.100
-Episodio: 617 | Paso: 97239 | Reward: 607.00 | Distancia: 675 | Epsilon: 0.100
-Episodio: 618 | Paso: 97549 | Reward: 1033.00 | Distancia: 1151 | Epsilon: 0.100
-Episodio: 619 | Paso: 97609 | Reward: 607.00 | Distancia: 676 | Epsilon: 0.100
-Episodio: 620 | Paso: 97749 | Reward: 640.00 | Distancia: 722 | Epsilon: 0.100
-Episodio: 621 | Paso: 97824 | Reward: 656.00 | Distancia: 724 | Epsilon: 0.100
-Episodio: 622 | Paso: 97888 | Reward: 624.00 | Distancia: 692 | Epsilon: 0.100
-Episodio: 623 | Paso: 97919 | Reward: 245.00 | Distancia: 309 | Epsilon: 0.100
-Episodio: 624 | Paso: 97948 | Reward: 242.00 | Distancia: 304 | Epsilon: 0.100
+Episodio: 613 | Paso: 97013 | Reward: 610.00 | Distancia: 679 | Epsilon: 0.100
+Episodio: 614 | Paso: 97041 | Reward: 249.00 | Distancia: 311 | Epsilon: 0.100
+Episodio: 615 | Paso: 97145 | Reward: 610.00 | Distancia: 687 | Epsilon: 0.100
+Episodio: 616 | Paso: 97304 | Reward: 1047.00 | Distancia: 1133 | Epsilon: 0.100
+Episodio: 617 | Paso: 97362 | Reward: 612.00 | Distancia: 680 | Epsilon: 0.100
+Episodio: 618 | Paso: 97494 | Reward: 1160.00 | Distancia: 1242 | Epsilon: 0.100
+Episodio: 619 | Paso: 97670 | Reward: 1152.00 | Distancia: 1245 | Epsilon: 0.100
+Episodio: 620 | Paso: 97729 | Reward: 609.00 | Distancia: 678 | Epsilon: 0.100
+Episodio: 621 | Paso: 97863 | Reward: 1044.00 | Distancia: 1122 | Epsilon: 0.100
+Episodio: 622 | Paso: 98000 | Reward: 1041.00 | Distancia: 1122 | Epsilon: 0.100
 Progreso: 98000/100000
-Episodio: 625 | Paso: 98099 | Reward: 1338.00 | Distancia: 1416 | Epsilon: 0.100
-Episodio: 626 | Paso: 98160 | Reward: 609.00 | Distancia: 677 | Epsilon: 0.100
-Episodio: 627 | Paso: 98335 | Reward: 1350.00 | Distancia: 1435 | Epsilon: 0.100
-Episodio: 628 | Paso: 98366 | Reward: 245.00 | Distancia: 308 | Epsilon: 0.100
-Episodio: 629 | Paso: 98427 | Reward: 608.00 | Distancia: 678 | Epsilon: 0.100
-Episodio: 630 | Paso: 98566 | Reward: 649.00 | Distancia: 723 | Epsilon: 0.100
-Episodio: 631 | Paso: 98630 | Reward: 609.00 | Distancia: 679 | Epsilon: 0.100
-Episodio: 632 | Paso: 98809 | Reward: 1586.00 | Distancia: 1668 | Epsilon: 0.100
-Episodio: 633 | Paso: 98928 | Reward: 748.00 | Distancia: 821 | Epsilon: 0.100
-Episodio: 634 | Paso: 98963 | Reward: 235.00 | Distancia: 298 | Epsilon: 0.100
-Episodio: 635 | Paso: 98997 | Reward: 243.00 | Distancia: 306 | Epsilon: 0.100
+Episodio: 623 | Paso: 98155 | Reward: 1340.00 | Distancia: 1427 | Epsilon: 0.100
+Episodio: 624 | Paso: 98374 | Reward: 1028.00 | Distancia: 1126 | Epsilon: 0.100
+Episodio: 625 | Paso: 98441 | Reward: 625.00 | Distancia: 695 | Epsilon: 0.100
+Episodio: 626 | Paso: 98831 | Reward: 1007.00 | Distancia: 1136 | Epsilon: 0.100
+Episodio: 627 | Paso: 98904 | Reward: 607.00 | Distancia: 679 | Epsilon: 0.100
 Progreso: 99000/100000
-Episodio: 636 | Paso: 99027 | Reward: 247.00 | Distancia: 310 | Epsilon: 0.100
-Episodio: 637 | Paso: 99186 | Reward: 1343.00 | Distancia: 1423 | Epsilon: 0.100
-Episodio: 638 | Paso: 99295 | Reward: 1054.00 | Distancia: 1130 | Epsilon: 0.100
-Episodio: 639 | Paso: 99356 | Reward: 608.00 | Distancia: 677 | Epsilon: 0.100
-Episodio: 640 | Paso: 99542 | Reward: 1575.00 | Distancia: 1668 | Epsilon: 0.100
-Episodio: 641 | Paso: 99574 | Reward: 243.00 | Distancia: 306 | Epsilon: 0.100
-Episodio: 642 | Paso: 99759 | Reward: 1434.00 | Distancia: 1519 | Epsilon: 0.100
-Episodio: 643 | Paso: 99881 | Reward: 820.00 | Distancia: 898 | Epsilon: 0.100
+Episodio: 628 | Paso: 99033 | Reward: 1056.00 | Distancia: 1129 | Epsilon: 0.100
+Episodio: 629 | Paso: 99216 | Reward: 1428.00 | Distancia: 1518 | Epsilon: 0.100
+Episodio: 630 | Paso: 99364 | Reward: 1154.00 | Distancia: 1240 | Epsilon: 0.100
+Episodio: 631 | Paso: 99433 | Reward: 615.00 | Distancia: 685 | Epsilon: 0.100
+Episodio: 632 | Paso: 99572 | Reward: 1044.00 | Distancia: 1125 | Epsilon: 0.100
+Episodio: 633 | Paso: 99648 | Reward: 598.00 | Distancia: 670 | Epsilon: 0.100
+Episodio: 634 | Paso: 99771 | Reward: 820.00 | Distancia: 898 | Epsilon: 0.100
+Episodio: 635 | Paso: 99837 | Reward: 620.00 | Distancia: 690 | Epsilon: 0.100
+Episodio: 636 | Paso: 99950 | Reward: 1059.00 | Distancia: 1137 | Epsilon: 0.100
 
-VALIDACION | Paso: 100000 | Reward: 1329.00 | Distancia: 1415.00 | Exito: 0.00%
+VALIDACION | Paso: 100000 | Reward: 1164.00 | Distancia: 1243.00 | Exito: 0.00%
+Nuevo mejor modelo guardado
 Progreso: 100000/100000
 
-Tiempo total: 962.89 s
-Modelo guardado en: models/double_dqn_seed456_1797343384631590717
-Resultados guardados en: results/double_dqn_seed456_1797343384631590717
+Tiempo total: 1048.16 s
+Modelo guardado en: models/double_dqn_seed456_1797421723827486514
+Resultados guardados en: results/double_dqn_seed456_1797421723827486514

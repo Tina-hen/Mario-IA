@@ -1,0 +1,68 @@
+Accion: ['right', 'A', 'B'] | Posicion X: 40
+Episodio: 1 | Reward: 247.00 | Distancia: 310 | Exito: 0
+Accion: ['right', 'A', 'B'] | Posicion X: 40
+Episodio: 2 | Reward: 247.00 | Distancia: 310 | Exito: 0
+Accion: ['right', 'A', 'B'] | Posicion X: 40
+Episodio: 3 | Reward: 247.00 | Distancia: 310 | Exito: 0
+Accion: ['right', 'A', 'B'] | Posicion X: 40
+Episodio: 4 | Reward: 247.00 | Distancia: 310 | Exito: 0
+Accion: ['right', 'A', 'B'] | Posicion X: 40
+Episodio: 5 | Reward: 247.00 | Distancia: 310 | Exito: 0
+Accion: ['right', 'A', 'B'] | Posicion X: 40
+Episodio: 6 | Reward: 247.00 | Distancia: 310 | Exito: 0
+Accion: ['right', 'A', 'B'] | Posicion X: 40
+Episodio: 7 | Reward: 247.00 | Distancia: 310 | Exito: 0
+Accion: ['right', 'A', 'B'] | Posicion X: 40
+Episodio: 8 | Reward: 247.00 | Distancia: 310 | Exito: 0
+Accion: ['right', 'A', 'B'] | Posicion X: 40
+Episodio: 9 | Reward: 247.00 | Distancia: 310 | Exito: 0
+Accion: ['right', 'A', 'B'] | Posicion X: 40
+Episodio: 10 | Reward: 247.00 | Distancia: 310 | Exito: 0
+Accion: ['right', 'A', 'B'] | Posicion X: 40
+Episodio: 11 | Reward: 247.00 | Distancia: 310 | Exito: 0
+Accion: ['right', 'A', 'B'] | Posicion X: 40
+Episodio: 12 | Reward: 247.00 | Distancia: 310 | Exito: 0
+Accion: ['right', 'A', 'B'] | Posicion X: 40
+Episodio: 13 | Reward: 247.00 | Distancia: 310 | Exito: 0
+Accion: ['right', 'A', 'B'] | Posicion X: 40
+Episodio: 14 | Reward: 247.00 | Distancia: 310 | Exito: 0
+Accion: ['right', 'A', 'B'] | Posicion X: 40
+Episodio: 15 | Reward: 247.00 | Distancia: 310 | Exito: 0
+Accion: ['right', 'A', 'B'] | Posicion X: 40
+Episodio: 16 | Reward: 247.00 | Distancia: 310 | Exito: 0
+Accion: ['right', 'A', 'B'] | Posicion X: 40
+Episodio: 17 | Reward: 247.00 | Distancia: 310 | Exito: 0
+Accion: ['right', 'A', 'B'] | Posicion X: 40
+Episodio: 18 | Reward: 247.00 | Distancia: 310 | Exito: 0
+Accion: ['right', 'A', 'B'] | Posicion X: 40
+Episodio: 19 | Reward: 247.00 | Distancia: 310 | Exito: 0
+Accion: ['right', 'A', 'B'] | Posicion X: 40
+Episodio: 20 | Reward: 247.00 | Distancia: 310 | Exito: 0
+Accion: ['right', 'A', 'B'] | Posicion X: 40
+Episodio: 21 | Reward: 247.00 | Distancia: 310 | Exito: 0
+Accion: ['right', 'A', 'B'] | Posicion X: 40
+Episodio: 22 | Reward: 247.00 | Distancia: 310 | Exito: 0
+Accion: ['right', 'A', 'B'] | Posicion X: 40
+Episodio: 23 | Reward: 247.00 | Distancia: 310 | Exito: 0
+Accion: ['right', 'A', 'B'] | Posicion X: 40
+Episodio: 24 | Reward: 247.00 | Distancia: 310 | Exito: 0
+Accion: ['right', 'A', 'B'] | Posicion X: 40
+Episodio: 25 | Reward: 247.00 | Distancia: 310 | Exito: 0
+Accion: ['right', 'A', 'B'] | Posicion X: 40
+Episodio: 26 | Reward: 247.00 | Distancia: 310 | Exito: 0
+Accion: ['right', 'A', 'B'] | Posicion X: 40
+Episodio: 27 | Reward: 247.00 | Distancia: 310 | Exito: 0
+Accion: ['right', 'A', 'B'] | Posicion X: 40
+Episodio: 28 | Reward: 247.00 | Distancia: 310 | Exito: 0
+Accion: ['right', 'A', 'B'] | Posicion X: 40
+Episodio: 29 | Reward: 247.00 | Distancia: 310 | Exito: 0
+Accion: ['right', 'A', 'B'] | Posicion X: 40
+Episodio: 30 | Reward: 247.00 | Distancia: 310 | Exito: 0
+
+--- RESULTADOS DE EVALUACION ---
+Nivel: 1-1
+Episodios: 30
+Recompensa: 247.00 +/- 0.00
+Distancia media: 310.00
+Tasa de exito: 0.00%
+Resultados guardados en: results/dqn_seed456_1797000579018143934/evaluation_1-1_1797432751219083519.csv

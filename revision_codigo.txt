@@ -1,0 +1,1676 @@
+
+========== agents/double_dqn.py ==========
+     1	from agents.dqn import DQNAgent
+     2	
+     3	
+     4	class DoubleDQNAgent(DQNAgent):
+     5	
+     6	    def compute_next_q(self, next_states):
+     7	
+     8	        # La red principal selecciona la accion
+     9	        next_actions = self.online_network(
+    10	            next_states
+    11	        ).argmax(dim=1, keepdim=True)
+    12	
+    13	        # La red objetivo evalua la accion
+    14	        next_q = self.target_network(
+    15	            next_states
+    16	        ).gather(1, next_actions)
+    17	
+    18	        return next_q.squeeze(1)
+
+========== agents/dqn.py ==========
+     1	import random
+     2	import torch
+     3	import torch.nn as nn
+     4	
+     5	from agents.network import QNetwork
+     6	from agents.replay_buffer import ReplayBuffer
+     7	
+     8	
+     9	class DQNAgent:
+    10	
+    11	    def __init__(
+    12	        self,
+    13	        observation_shape,
+    14	        n_actions,
+    15	        learning_rate=0.0001,
+    16	        gamma=0.99,
+    17	        buffer_size=2000,
+    18	        batch_size=32,
+    19	        device="cpu"
+    20	    ):
+    21	
+    22	        self.device = torch.device(device)
+    23	        self.n_actions = n_actions
+    24	        self.gamma = gamma
+    25	        self.batch_size = batch_size
+    26	
+    27	        # Red principal
+    28	        self.online_network = QNetwork(
+    29	            observation_shape,
+    30	            n_actions
+    31	        ).to(self.device)
+    32	
+    33	        # Red objetivo
+    34	        self.target_network = QNetwork(
+    35	            observation_shape,
+    36	            n_actions
+    37	        ).to(self.device)
+    38	
+    39	        self.update_target()
+    40	
+    41	        self.target_network.eval()
+    42	        self.target_network.requires_grad_(False)
+    43	
+    44	        self.optimizer = torch.optim.Adam(
+    45	            self.online_network.parameters(),
+    46	            lr=learning_rate
+    47	        )
+    48	
+    49	        self.loss_function = nn.SmoothL1Loss()
+    50	
+    51	        self.memory = ReplayBuffer(buffer_size)
+    52	
+    53	    def select_action(self, state, epsilon):
+    54	
+    55	        # Exploracion
+    56	        if random.random() < epsilon:
+    57	            return random.randrange(self.n_actions)
+    58	
+    59	        # Explotacion
+    60	        state = torch.as_tensor(
+    61	            state,
+    62	            device=self.device
+    63	        ).unsqueeze(0)
+    64	
+    65	        with torch.no_grad():
+    66	
+    67	            q_values = self.online_network(state)
+    68	
+    69	            return q_values.argmax(dim=1).item()
+    70	
+    71	    def learn(self):
+    72	
+    73	        if len(self.memory) < self.batch_size:
+    74	            return None
+    75	
+    76	        states, actions, rewards, next_states, dones, steps = (
+    77	            self.memory.sample(self.batch_size)
+    78	        )
+    79	
+    80	        steps = torch.as_tensor(
+    81	            steps,
+    82	            device=self.device
+    83	        )
+    84	
+    85	        states = torch.as_tensor(
+    86	            states, device=self.device
+    87	        )
+    88	
+    89	        actions = torch.as_tensor(
+    90	            actions, device=self.device
+    91	        ).unsqueeze(1)
+    92	
+    93	        rewards = torch.as_tensor(
+    94	            rewards, device=self.device
+    95	        )
+    96	
+    97	        next_states = torch.as_tensor(
+    98	            next_states, device=self.device
+    99	        )
+   100	
+   101	        dones = torch.as_tensor(
+   102	            dones, device=self.device
+   103	        )
+   104	
+   105	        # Q(s,a) de la accion realizada
+   106	        current_q = self.online_network(
+   107	            states
+   108	        ).gather(1, actions).squeeze(1)
+   109	
+   110	        # Objetivo de Bellman
+   111	        with torch.no_grad():
+   112	
+   113	            next_q = self.compute_next_q(next_states)
+   114	
+   115	            '''target_q = (
+   116	                rewards
+   117	                + self.gamma * (1 - dones) * next_q
+   118	            )'''
+   119	            target_q = (
+   120	                rewards
+   121	                + (self.gamma ** steps) * (1 - dones) * next_q
+   122	            )
+   123	
+   124	        # Calcular error
+   125	        loss = self.loss_function(
+   126	            current_q,
+   127	            target_q
+   128	        )
+   129	
+   130	        # Actualizar red neuronal
+   131	        self.optimizer.zero_grad()
+   132	
+   133	        loss.backward()
+   134	
+   135	        nn.utils.clip_grad_norm_(
+   136	            self.online_network.parameters(),
+   137	            max_norm=10.0
+   138	        )
+   139	
+   140	        self.optimizer.step()
+   141	
+   142	        return loss.item()
+   143	
+   144	    def update_target(self):
+   145	
+   146	        self.target_network.load_state_dict(
+   147	            self.online_network.state_dict()
+   148	        )
+   149	
+   150	    def save(self, path):
+   151	
+   152	        torch.save(
+   153	            self.online_network.state_dict(),
+   154	            path
+   155	        )
+   156	
+   157	    def load(self, path):
+   158	
+   159	        self.online_network.load_state_dict(
+   160	            torch.load(
+   161	                path,
+   162	                map_location=self.device,
+   163	                weights_only=True
+   164	            )
+   165	        )
+   166	
+   167	        self.update_target()
+   168	
+   169	    def compute_next_q(self, next_states):
+   170	
+   171	        return self.target_network(
+   172	            next_states
+   173	        ).max(dim=1).values
+========== agents/__init__.py ==========
+
+========== agents/network.py ==========
+     1	
+     2	import torch
+     3	import torch.nn as nn
+     4	
+     5	
+     6	class QNetwork(nn.Module):
+     7	
+     8	    def __init__(self, observation_shape, n_actions):
+     9	        super().__init__()
+    10	
+    11	        channels = observation_shape[0]
+    12	
+    13	        self.conv = nn.Sequential(
+    14	            nn.Conv2d(channels, 32, kernel_size=8, stride=4),
+    15	            nn.ReLU(),
+    16	
+    17	            nn.Conv2d(32, 64, kernel_size=4, stride=2),
+    18	            nn.ReLU(),
+    19	
+    20	            nn.Conv2d(64, 64, kernel_size=3, stride=1),
+    21	            nn.ReLU(),
+    22	            
+    23	            nn.Flatten()
+    24	        )
+    25	
+    26	        # Calcular automaticamente el tamaño de salida
+    27	        with torch.no_grad():
+    28	            dummy = torch.zeros(1, *observation_shape)
+    29	            conv_size = self.conv(dummy).shape[1]
+    30	
+    31	        self.fc = nn.Sequential(
+    32	            nn.Linear(conv_size, 512),
+    33	            nn.ReLU(),
+    34	            nn.Linear(512, n_actions)
+    35	        )
+    36	
+    37	    def forward(self, x):
+    38	
+    39	        # Normalizar pixeles de [0,255] a [0,1]
+    40	        x = x.float() / 255.0
+    41	
+    42	        x = self.conv(x)
+    43	
+    44	        return self.fc(x)
+
+========== agents/random_agent.py ==========
+     1	# Creamos un agente aleatorio para las pruebas 
+     2	class RandomAgent:
+     3	
+     4	    def __init__(self, action_space):
+     5	        self.action_space = action_space
+     6	
+     7	    def select_action(self, observation):
+     8	        return self.action_space.sample()
+========== agents/replay_buffer.py ==========
+     1	import random
+     2	import numpy as np
+     3	from collections import deque
+     4	
+     5	
+     6	class ReplayBuffer:
+     7	
+     8	    def __init__(self, capacity):
+     9	
+    10	        self.buffer = deque(maxlen=capacity)
+    11	        self.success_buffer = deque(maxlen=5000)
+    12	        self.current_episode = []
+    13	
+    14	        self.success_fraction = 0.0
+    15	
+    16	        self.n_step = 1
+    17	        self.gamma = 0.99
+    18	        self.n_step_buffer = deque()
+    19	
+    20	    def add(self, state, action, reward,
+    21	            next_state, terminated, truncated=False):
+    22	
+    23	        self.n_step_buffer.append(
+    24	            (state, action, reward, next_state, terminated)
+    25	        )
+    26	
+    27	        if len(self.n_step_buffer) >= self.n_step:
+    28	            self.store_transition()
+    29	
+    30	        if terminated or truncated:
+    31	            while self.n_step_buffer:
+    32	                self.store_transition()
+    33	
+    34	    def store_transition(self):
+    35	
+    36	        state, action = self.n_step_buffer[0][:2]
+    37	
+    38	        total_reward = 0.0
+    39	        steps = 0
+    40	
+    41	        for transition in self.n_step_buffer:
+    42	
+    43	            _, _, reward, next_state, terminated = transition
+    44	
+    45	            total_reward += (self.gamma ** steps) * reward
+    46	            steps += 1
+    47	
+    48	            if terminated or steps >= self.n_step:
+    49	                break
+    50	
+    51	        transition = (
+    52	            state,
+    53	            action,
+    54	            total_reward,
+    55	            next_state,
+    56	            terminated,
+    57	            steps
+    58	        )
+    59	
+    60	        self.buffer.append(transition)
+    61	
+    62	        if self.success_fraction > 0:
+    63	            self.current_episode.append(transition)
+    64	
+    65	        self.n_step_buffer.popleft()
+    66	
+    67	    def finish_episode(self, success):
+    68	
+    69	        if success and self.success_fraction > 0:
+    70	            self.success_buffer.extend(self.current_episode)
+    71	
+    72	        self.current_episode.clear()
+    73	
+    74	    def sample(self, batch_size):
+    75	
+    76	        n_success = min(
+    77	            int(batch_size * self.success_fraction),
+    78	            len(self.success_buffer)
+    79	        )
+    80	
+    81	        n_normal = batch_size - n_success
+    82	
+    83	        batch = random.sample(self.buffer, n_normal)
+    84	
+    85	        if n_success > 0:
+    86	            batch.extend(
+    87	                random.sample(self.success_buffer, n_success)
+    88	            )
+    89	
+    90	        random.shuffle(batch)
+    91	
+    92	        states, actions, rewards, next_states, dones, steps = (
+    93	            zip(*batch)
+    94	        )
+    95	
+    96	        return (
+    97	            np.stack(states),
+    98	            np.array(actions, dtype=np.int64),
+    99	            np.array(rewards, dtype=np.float32),
+   100	            np.stack(next_states),
+   101	            np.array(dones, dtype=np.float32),
+   102	            np.array(steps, dtype=np.float32)
+   103	        )
+   104	
+   105	    def __len__(self):
+   106	        return len(self.buffer)
+========== environment/mario_env.py ==========
+     1	
+     2	import gymnasium as gym
+     3	import gym_super_mario_bros
+     4	
+     5	from nes_py.wrappers import JoypadSpace
+     6	from gym_super_mario_bros.actions import SIMPLE_MOVEMENT
+     7	
+     8	from environment.wrappers import (
+     9	    FrameSkip,
+    10	    ResizeRGB,
+    11	    FrameStackRGB,
+    12	    RewardShaping
+    13	)
+    14	
+    15	
+    16	def create_env(
+    17	    level="1-1",
+    18	    render=False,
+    19	    max_steps=10000,
+    20	    preprocess=True,
+    21	    reward_shaping=False,
+    22	    death_penalty=50.0,
+    23	    success_bonus=100.0
+    24	):
+    25	
+    26	    env = gym.make(
+    27	        f"SuperMarioBros-{level}-v0",
+    28	        render_mode="rgb_array" if render else None
+    29	    )
+    30	
+    31	    env = JoypadSpace(env, SIMPLE_MOVEMENT)
+    32	    
+    33	    env = gym.wrappers.TimeLimit(
+    34	        env,
+    35	        max_episode_steps=max_steps
+    36	    )
+    37	
+    38	    if reward_shaping:
+    39	
+    40	        env = RewardShaping(
+    41	            env,
+    42	            death_penalty=death_penalty,
+    43	            success_bonus=success_bonus
+    44	        )
+    45	
+    46	    env = FrameSkip(env, skip=4)
+    47	
+    48	    if preprocess:
+    49	
+    50	        env = ResizeRGB(
+    51	            env,
+    52	            width=128,
+    53	            height=120
+    54	        )
+    55	
+    56	        env = FrameStackRGB(
+    57	            env,
+    58	            num_frames=4
+    59	        )
+    60	
+    61	    return env
+    62	
+    63	# NOTACION: 
+    64	#
+    65	# Con el nuemro de pasos definimos el truncamiento que se pide en la práctica 
+    66	# En este caso ponemos un límite de 10000 pasos
+    67	# Es un LIMITE PORVISIONAL, para las primeras  pruebas 
+========== environment/wrappers.py ==========
+     1	
+     2	import gymnasium as gym
+     3	import numpy as np
+     4	import cv2
+     5	
+     6	from collections import deque
+     7	
+     8	
+     9	class FrameSkip(gym.Wrapper):
+    10	
+    11	    def __init__(self, env, skip=4):
+    12	        super().__init__(env)
+    13	        self.skip = skip
+    14	
+    15	    def step(self, action):
+    16	
+    17	        total_reward = 0.0
+    18	
+    19	        for _ in range(self.skip):
+    20	
+    21	            obs, reward, terminated, truncated, info = (
+    22	                self.env.step(action)
+    23	            )
+    24	
+    25	            total_reward += reward
+    26	
+    27	            if terminated or truncated:
+    28	                break
+    29	
+    30	        return (
+    31	            obs,
+    32	            total_reward,
+    33	            terminated,
+    34	            truncated,
+    35	            info
+    36	        )
+    37	
+    38	
+    39	class ResizeRGB(gym.ObservationWrapper):
+    40	
+    41	    def __init__(self, env, width=128, height=120):
+    42	
+    43	        super().__init__(env)
+    44	
+    45	        self.width = width
+    46	        self.height = height
+    47	
+    48	        self.observation_space = gym.spaces.Box(
+    49	            low=0,
+    50	            high=255,
+    51	            shape=(3, height, width),
+    52	            dtype=np.uint8
+    53	        )
+    54	
+    55	    def observation(self, observation):
+    56	
+    57	        image = cv2.resize(
+    58	            observation,
+    59	            (self.width, self.height),
+    60	            interpolation=cv2.INTER_AREA
+    61	        )
+    62	
+    63	        # HWC -> CHW
+    64	        image = np.transpose(image, (2, 0, 1))
+    65	
+    66	        return image
+    67	
+    68	
+    69	class FrameStackRGB(gym.Wrapper):
+    70	
+    71	    def __init__(self, env, num_frames=4):
+    72	
+    73	        super().__init__(env)
+    74	
+    75	        self.num_frames = num_frames
+    76	        self.frames = deque(maxlen=num_frames)
+    77	
+    78	        channels, height, width = (
+    79	            env.observation_space.shape
+    80	        )
+    81	
+    82	        self.observation_space = gym.spaces.Box(
+    83	            low=0,
+    84	            high=255,
+    85	            shape=(
+    86	                channels * num_frames,
+    87	                height,
+    88	                width
+    89	            ),
+    90	            dtype=np.uint8
+    91	        )
+    92	
+    93	    def reset(self, **kwargs):
+    94	
+    95	        obs, info = self.env.reset(**kwargs)
+    96	
+    97	        self.frames.clear()
+    98	
+    99	        for _ in range(self.num_frames):
+   100	            self.frames.append(obs.copy())
+   101	
+   102	        return self._get_observation(), info
+   103	
+   104	    def step(self, action):
+   105	
+   106	        obs, reward, terminated, truncated, info = (
+   107	            self.env.step(action)
+   108	        )
+   109	
+   110	        self.frames.append(obs.copy())
+   111	
+   112	        return (
+   113	            self._get_observation(),
+   114	            reward,
+   115	            terminated,
+   116	            truncated,
+   117	            info
+   118	        )
+   119	
+   120	    def _get_observation(self):
+   121	
+   122	        return np.concatenate(
+   123	            list(self.frames),
+   124	            axis=0
+   125	        )
+   126	
+   127	
+   128	class RewardShaping(gym.Wrapper):
+   129	
+   130	    def __init__(
+   131	        self,
+   132	        env,
+   133	        death_penalty=50.0,
+   134	        success_bonus=100.0
+   135	    ):
+   136	        super().__init__(env)
+   137	
+   138	        self.death_penalty = death_penalty
+   139	        self.success_bonus = success_bonus
+   140	
+   141	        self.max_x = 0
+   142	        self.stuck_steps = 0
+   143	
+   144	    def reset(self, **kwargs):
+   145	
+   146	        obs, info = self.env.reset(**kwargs)
+   147	
+   148	        self.max_x = info.get("x_pos", 0)
+   149	        self.stuck_steps = 0
+   150	        self.previous_score = info.get("score", 0)
+   151	        self.previous_status = info.get("status", "small")
+   152	
+   153	        return obs, info
+   154	
+   155	    def step(self, action):
+   156	
+   157	        obs, reward, terminated, truncated, info = (
+   158	            self.env.step(action)
+   159	        )
+   160	
+   161	        original_reward = float(reward)
+   162	        reward = original_reward
+   163	        info = dict(info)
+   164	
+   165	        x = info.get("x_pos", 0)
+   166	
+   167	        # Comprobar si Mario consigue avanzar
+   168	        if x > self.max_x:
+   169	            self.max_x = x
+   170	            self.stuck_steps = 0
+   171	        else:
+   172	            self.stuck_steps += 1
+   173	
+   174	        # Penalizar el estancamiento prolongado
+   175	        if self.stuck_steps >= 120:
+   176	            reward -= 0.5
+   177	
+   178	        # Recompensa por completar el nivel
+   179	        if info.get("flag_get", False):
+   180	            reward += self.success_bonus
+   181	
+   182	        # Penalizacion por muerte
+   183	        elif terminated:
+   184	            reward -= self.death_penalty
+   185	
+   186	        # Recompensa adicional por puntuacion
+   187	        current_score = info.get("score", 0)
+   188	
+   189	        if not info.get("flag_get", False):
+   190	            score_gain = max(
+   191	                0,
+   192	                current_score - self.previous_score
+   193	            )
+   194	
+   195	            reward += min(score_gain, 1000) * 0.005
+   196	
+   197	        self.previous_score = current_score
+   198	
+   199	        # Nivel de potenciacion de Mario
+   200	        status_values = {
+   201	            "small": 0,
+   202	            "tall": 1,
+   203	            "fireball": 2
+   204	        }
+   205	
+   206	        current_status = info.get("status", "small")
+   207	
+   208	        previous_power = status_values.get(
+   209	            self.previous_status, 0
+   210	        )
+   211	
+   212	        current_power = status_values.get(
+   213	            current_status, 0
+   214	        )
+   215	
+   216	        # Premiar potenciaciones y penalizar perderlas
+   217	        if not terminated:
+   218	            reward += 20.0 * (
+   219	                current_power - previous_power
+   220	            )
+   221	
+   222	        self.previous_status = current_status
+   223	
+   224	        info["original_reward"] = original_reward
+   225	        info["shaped_reward"] = reward
+   226	
+   227	        return (
+   228	            obs,
+   229	            reward,
+   230	            terminated,
+   231	            truncated,
+   232	            info
+   233	        )
+========== train.py ==========
+     1	import csv
+     2	import time
+     3	import random
+     4	import argparse
+     5	import shutil
+     6	
+     7	import numpy as np
+     8	import torch
+     9	import yaml
+    10	
+    11	from pathlib import Path
+    12	from environment.mario_env import create_env
+    13	from agents.dqn import DQNAgent
+    14	from agents.double_dqn import DoubleDQNAgent
+    15	from validation import validate_agent
+    16	
+    17	
+    18	def train(config_path):
+    19	
+    20	    with open(config_path, encoding="utf-8") as file:
+    21	        cfg = yaml.safe_load(file)
+    22	
+    23	    seed = cfg["seed"]
+    24	
+    25	    # Reproducibilidad
+    26	    random.seed(seed)
+    27	    np.random.seed(seed)
+    28	    torch.manual_seed(seed)
+    29	
+    30	    if torch.cuda.is_available():
+    31	        torch.cuda.manual_seed_all(seed)
+    32	
+    33	    device = cfg["device"]
+    34	
+    35	    if device == "auto":
+    36	
+    37	        device = (
+    38	            "cuda"
+    39	            if torch.cuda.is_available()
+    40	            else "cpu"
+    41	        )
+    42	
+    43	    if device == "cpu":
+    44	        torch.set_num_threads(2)
+    45	
+    46	    print("Dispositivo:", device)
+    47	
+    48	    env = create_env(
+    49	    level=cfg["level"],
+    50	    max_steps=cfg["max_episode_steps"],
+    51	    reward_shaping=cfg.get("reward_shaping", False),
+    52	    death_penalty=cfg.get("death_penalty", 100.0),
+    53	    success_bonus=cfg.get("success_bonus", 100.0)
+    54	)
+    55	
+    56	    env.action_space.seed(seed)
+    57	
+    58	    algorithm = cfg.get("algorithm", "dqn")
+    59	
+    60	    agents = {
+    61	        "dqn": DQNAgent,
+    62	        "double_dqn": DoubleDQNAgent
+    63	    }
+    64	
+    65	    AgentClass = agents[algorithm]
+    66	
+    67	    agent = AgentClass(
+    68	        observation_shape=env.observation_space.shape,
+    69	        n_actions=env.action_space.n,
+    70	        learning_rate=cfg["learning_rate"],
+    71	        gamma=cfg["gamma"],
+    72	        buffer_size=cfg["buffer_size"],
+    73	        batch_size=cfg["batch_size"],
+    74	        device=device
+    75	    )
+    76	    # Cargar un modelo previamente entrenado
+    77	    agent.memory.success_fraction = cfg.get(
+    78	        "success_fraction", 0.0
+    79	        )
+    80	    agent.memory.n_step = cfg.get("n_step", 1)
+    81	    agent.memory.gamma = cfg["gamma"]
+    82	
+    83	    initial_model = cfg.get("initial_model")
+    84	
+    85	    if initial_model:
+    86	        agent.load(initial_model)
+    87	        print("Continuando desde:", initial_model)
+    88	
+    89	    # Carpetas de resultados
+    90	    run_name = (
+    91	    f"{algorithm}_seed{seed}_{time.time_ns()}"
+    92	    )
+    93	
+    94	    result_dir = Path("results") / run_name
+    95	    model_dir = Path("models") / run_name
+    96	
+    97	    result_dir.mkdir(parents=True, exist_ok=True)
+    98	    model_dir.mkdir(parents=True, exist_ok=True)
+    99	
+   100	    shutil.copyfile(
+   101	        config_path,
+   102	        result_dir / "config.yaml"
+   103	    )
+   104	
+   105	    results = []
+   106	
+   107	    validation_results = []
+   108	
+   109	    best_score = (-float("inf"),) * 7
+   110	
+   111	    eval_frequency = cfg.get("eval_frequency", 10000)
+   112	
+   113	    eval_episodes = cfg.get("eval_episodes", 3)
+   114	
+   115	    obs, info = env.reset(seed=seed)
+   116	
+   117	    episode = 0
+   118	    episode_reward = 0.0
+   119	    episode_steps = 0
+   120	    episode_losses = []
+   121	    max_x = info.get("x_pos", 0)
+   122	
+   123	    epsilon = cfg["epsilon_start"]
+   124	
+   125	    stuck_steps = 0
+   126	    exploration_remaining = 0
+   127	    exploration_action = None
+   128	
+   129	    start_time = time.perf_counter()
+   130	
+   131	    try:
+   132	        if initial_model:
+   133	            metrics = validate_agent(
+   134	                agent=agent,
+   135	                level=cfg["level"],
+   136	                max_steps=cfg["max_episode_steps"],
+   137	                episodes=eval_episodes
+   138	            )
+   139	
+   140	            best_score = (
+   141	                metrics["success_rate"],
+   142	                metrics["mean_distance"],
+   143	                metrics["mean_powerups"],
+   144	                metrics["mean_gameplay_score"],
+   145	                metrics["mean_coins"],
+   146	                metrics["mean_time"],
+   147	                metrics["mean_reward"]
+   148	            )
+   149	
+   150	            validation_results.append({
+   151	                "algorithm": algorithm,
+   152	                "seed": seed,
+   153	                "total_steps": 0,
+   154	                **metrics
+   155	            })
+   156	
+   157	            agent.save(model_dir / "best_model.pt")
+   158	
+   159	            print("VALIDACION INICIAL:", metrics)
+   160	
+   161	        for step in range(1, cfg["total_steps"] + 1):
+   162	            # Decaimiento lineal de epsilon
+   163	            progress = min(
+   164	                step / cfg["epsilon_decay_steps"],
+   165	                1.0
+   166	            )
+   167	
+   168	            epsilon = (
+   169	                cfg["epsilon_start"]
+   170	                + progress * (
+   171	                    cfg["epsilon_end"]
+   172	                    - cfg["epsilon_start"]
+   173	                )
+   174	            )
+   175	
+   176	            # Seleccionar accion
+   177	            # Exploracion adicional ante estancamiento
+   178	            if stuck_steps >= 15 and exploration_remaining == 0:
+   179	
+   180	                exploration_action = random.randrange(
+   181	                    env.action_space.n
+   182	                )
+   183	
+   184	                exploration_remaining = 4
+   185	                stuck_steps = 0
+   186	
+   187	            if exploration_remaining > 0:
+   188	
+   189	                action = exploration_action
+   190	                exploration_remaining -= 1
+   191	
+   192	            else:
+   193	
+   194	                action = agent.select_action(obs, epsilon)
+   195	
+   196	            # Interactuar con Mario
+   197	            next_obs, reward, terminated, truncated, info = (
+   198	                env.step(action)
+   199	            )
+   200	
+   201	            # Guardar experiencia
+   202	            learning_reward = reward * cfg.get(
+   203	                "reward_scale", 1.0
+   204	            )
+   205	
+   206	            agent.memory.add(
+   207	                obs,
+   208	                action,
+   209	                learning_reward,
+   210	                next_obs,
+   211	                terminated,
+   212	                truncated
+   213	                )
+   214	
+   215	            obs = next_obs
+   216	
+   217	            episode_reward += reward
+   218	            episode_steps += 1
+   219	
+   220	            
+   221	            current_x = info.get("x_pos", 0)
+   222	
+   223	            if current_x > max_x:
+   224	                stuck_steps = 0
+   225	            else:
+   226	                stuck_steps += 1
+   227	
+   228	            max_x = max(max_x, current_x)
+   229	
+   230	            # Entrenar la red
+   231	            if (
+   232	                step >= cfg["learning_starts"]
+   233	                and step % cfg["train_frequency"] == 0
+   234	            ):
+   235	
+   236	                loss = agent.learn()
+   237	
+   238	                if loss is not None:
+   239	                    episode_losses.append(loss)
+   240	
+   241	            # Actualizar red objetivo
+   242	            if step % cfg["target_update_frequency"] == 0:
+   243	
+   244	                agent.update_target()
+   245	
+   246	            # Fin del episodio
+   247	            if terminated or truncated:
+   248	
+   249	                agent.memory.finish_episode(
+   250	                    success=bool(info.get("flag_get", False))
+   251	                )
+   252	
+   253	                episode += 1
+   254	
+   255	                mean_loss = (
+   256	                    float(np.mean(episode_losses))
+   257	                    if episode_losses
+   258	                    else None
+   259	                )
+   260	
+   261	                results.append({
+   262	                    "agent": algorithm,
+   263	                    "level": cfg["level"],
+   264	                    "seed": seed,
+   265	                    "episode": episode,
+   266	                    "total_steps": step,
+   267	                    "episode_steps": episode_steps,
+   268	                    "reward": episode_reward,
+   269	                    "max_x": max_x,
+   270	                    "success": int(
+   271	                        info.get("flag_get", False)
+   272	                    ),
+   273	                    "truncated": truncated,
+   274	                    "epsilon": epsilon,
+   275	                    "loss": mean_loss,
+   276	                    "elapsed_seconds": (
+   277	                        time.perf_counter() - start_time
+   278	                    )
+   279	                })
+   280	
+   281	                print(
+   282	                    f"Episodio: {episode} | "
+   283	                    f"Paso: {step} | "
+   284	                    f"Reward: {episode_reward:.2f} | "
+   285	                    f"Distancia: {max_x} | "
+   286	                    f"Epsilon: {epsilon:.3f}"
+   287	                )
+   288	
+   289	                obs, info = env.reset(
+   290	                    seed=seed + episode
+   291	                )
+   292	                stuck_steps = 0
+   293	                exploration_remaining = 0
+   294	                exploration_action = None
+   295	
+   296	                episode_reward = 0.0
+   297	                episode_steps = 0
+   298	                episode_losses = []
+   299	
+   300	                max_x = info.get("x_pos", 0)
+   301	
+   302	
+   303	            
+   304	            if (
+   305	                step % eval_frequency == 0
+   306	                or step == cfg["total_steps"]
+   307	            ):
+   308	
+   309	                metrics = validate_agent(
+   310	                    agent=agent,
+   311	                    level=cfg["level"],
+   312	                    max_steps=cfg["max_episode_steps"],
+   313	                    episodes=eval_episodes
+   314	                )
+   315	
+   316	                validation_results.append({
+   317	                    "algorithm": algorithm,
+   318	                    "seed": seed,
+   319	                    "total_steps": step,
+   320	                    **metrics
+   321	                })
+   322	
+   323	                print(
+   324	                    f"\nVALIDACION | Paso: {step} | "
+   325	                    f"Reward: {metrics['mean_reward']:.2f} | "
+   326	                    f"Distancia: {metrics['mean_distance']:.2f} | "
+   327	                    f"Exito: {metrics['success_rate']:.2f}%"
+   328	                )
+   329	
+   330	                score = (
+   331	                metrics["success_rate"],
+   332	                metrics["mean_distance"],
+   333	                metrics["mean_powerups"],
+   334	                metrics["mean_gameplay_score"],
+   335	                metrics["mean_coins"],
+   336	                metrics["mean_time"],
+   337	                metrics["mean_reward"]
+   338	                )
+   339	
+   340	                if score > best_score:
+   341	                    best_score = score
+   342	
+   343	                    agent.save(
+   344	                        model_dir / "best_model.pt"
+   345	                    )
+   346	
+   347	                    print("Nuevo mejor modelo guardado")
+   348	
+   349	                with open(
+   350	                    result_dir / "validation.csv",
+   351	                    "w",
+   352	                    newline="",
+   353	                    encoding="utf-8"
+   354	                ) as file:
+   355	
+   356	                    writer = csv.DictWriter(
+   357	                        file,
+   358	                        fieldnames=validation_results[0].keys()
+   359	                    )
+   360	
+   361	                    writer.writeheader()
+   362	                    writer.writerows(validation_results)
+   363	
+   364	            
+   365	            if step % 1000 == 0:
+   366	
+   367	                agent.save(
+   368	                    model_dir / "checkpoint.pt"
+   369	                )
+   370	
+   371	                print(
+   372	                    f"Progreso: {step}/"
+   373	                    f"{cfg['total_steps']}"
+   374	                )
+   375	
+   376	    except KeyboardInterrupt:
+   377	
+   378	        print("\nEntrenamiento interrumpido.")
+   379	
+   380	    finally:
+   381	
+   382	        agent.save(model_dir / "dqn_final.pt")
+   383	
+   384	        if results:
+   385	
+   386	            with open(
+   387	                result_dir / "training.csv",
+   388	                "w",
+   389	                newline="",
+   390	                encoding="utf-8"
+   391	            ) as file:
+   392	
+   393	                writer = csv.DictWriter(
+   394	                    file,
+   395	                    fieldnames=results[0].keys()
+   396	                )
+   397	
+   398	                writer.writeheader()
+   399	                writer.writerows(results)
+   400	
+   401	        env.close()
+   402	
+   403	        duration = time.perf_counter() - start_time
+   404	
+   405	        print(f"\nTiempo total: {duration:.2f} s")
+   406	        print("Modelo guardado en:", model_dir)
+   407	        print("Resultados guardados en:", result_dir)
+   408	
+   409	
+   410	if __name__ == "__main__":
+   411	
+   412	    parser = argparse.ArgumentParser()
+   413	
+   414	    parser.add_argument(
+   415	        "--config",
+   416	        default="configs/dqn.yaml"
+   417	    )
+   418	
+   419	    args = parser.parse_args()
+   420	
+   421	    train(args.config)
+   422	
+   423	
+   424	# .\.venv\Scripts\python.exe train.py --config configs/double_dqn_simple.yaml
+   425	# $model = Get-ChildItem models -Directory -Filter "double_dqn_seed*" | Sort-Object LastWriteTime -Descending | Select-Object -First 1
+   426	# .\.venv\Scripts\python.exe evaluate.py --model "$($model.FullName)\best_model.pt" --level 1-1 --episodes 1 --render
+   427	
+   428	# 
+========== validation.py ==========
+     1	import numpy as np
+     2	import torch
+     3	
+     4	from environment.mario_env import create_env
+     5	
+     6	
+     7	def validate_agent(agent, level, max_steps, episodes=3):
+     8	
+     9	    env = create_env(
+    10	        level=level,
+    11	        render=False,
+    12	        max_steps=max_steps,
+    13	        reward_shaping=False
+    14	    )
+    15	
+    16	    rewards = []
+    17	    distances = []
+    18	    successes = []
+    19	    scores = []
+    20	    gameplay_scores = []
+    21	    coins = []
+    22	    powerups = []
+    23	    remaining_times = []
+    24	    steps_list = []
+    25	
+    26	    status_values = {
+    27	        "small": 0,
+    28	        "tall": 1,
+    29	        "fireball": 2
+    30	    }
+    31	
+    32	    previous_mode = agent.online_network.training
+    33	    agent.online_network.eval()
+    34	
+    35	    try:
+    36	        with torch.no_grad():
+    37	
+    38	            for episode in range(episodes):
+    39	
+    40	                obs, info = env.reset(
+    41	                    seed=2000 + episode
+    42	                )
+    43	
+    44	                terminated = False
+    45	                truncated = False
+    46	
+    47	                total_reward = 0.0
+    48	                max_x = info.get("x_pos", 0)
+    49	
+    50	                episode_steps = 0
+    51	                episode_powerups = 0
+    52	                gameplay_score = info.get("score", 0)
+    53	
+    54	                previous_status = info.get(
+    55	                    "status", "small"
+    56	                )
+    57	
+    58	                while not (terminated or truncated):
+    59	
+    60	                    state = torch.as_tensor(
+    61	                        obs,
+    62	                        device=agent.device
+    63	                    ).unsqueeze(0)
+    64	
+    65	                    action = agent.online_network(
+    66	                        state
+    67	                    ).argmax(dim=1).item()
+    68	
+    69	                    obs, reward, terminated, truncated, info = (
+    70	                        env.step(action)
+    71	                    )
+    72	
+    73	                    total_reward += reward
+    74	                    episode_steps += 1
+    75	
+    76	                    max_x = max(
+    77	                        max_x,
+    78	                        info.get("x_pos", 0)
+    79	                    )
+    80	
+    81	                    if not info.get("flag_get", False):
+    82	                        gameplay_score = info.get(
+    83	                            "score", 0
+    84	                        )
+    85	
+    86	                    current_status = info.get(
+    87	                        "status", "small"
+    88	                    )
+    89	
+    90	                    if (
+    91	                        status_values.get(current_status, 0)
+    92	                        > status_values.get(previous_status, 0)
+    93	                    ):
+    94	                        episode_powerups += 1
+    95	
+    96	                    previous_status = current_status
+    97	
+    98	                rewards.append(total_reward)
+    99	                distances.append(max_x)
+   100	
+   101	                successes.append(
+   102	                    int(info.get("flag_get", False))
+   103	                )
+   104	
+   105	                scores.append(info.get("score", 0))
+   106	                gameplay_scores.append(gameplay_score)
+   107	                coins.append(info.get("coins", 0))
+   108	                powerups.append(episode_powerups)
+   109	                remaining_times.append(info.get("time", 0))
+   110	                steps_list.append(episode_steps)
+   111	
+   112	    finally:
+   113	
+   114	        env.close()
+   115	        agent.online_network.train(previous_mode)
+   116	
+   117	    return {
+   118	        "mean_reward": float(np.mean(rewards)),
+   119	        "std_reward": float(np.std(rewards)),
+   120	        "mean_distance": float(np.mean(distances)),
+   121	        "success_rate": float(np.mean(successes) * 100),
+   122	
+   123	        "mean_score": float(np.mean(scores)),
+   124	        "mean_gameplay_score": float(np.mean(gameplay_scores)),
+   125	        "mean_coins": float(np.mean(coins)),
+   126	        "mean_powerups": float(np.mean(powerups)),
+   127	        "mean_time": float(np.mean(remaining_times)),
+   128	        "mean_steps": float(np.mean(steps_list))
+   129	    }
+========== evaluate.py ==========
+     1	
+     2	import argparse
+     3	import csv
+     4	import time
+     5	
+     6	import cv2
+     7	import numpy as np
+     8	import torch
+     9	
+    10	from pathlib import Path
+    11	from environment.mario_env import create_env
+    12	from agents.dqn import DQNAgent
+    13	from gym_super_mario_bros.actions import COMPLEX_MOVEMENT
+    14	
+    15	
+    16	def evaluate(model_path, level, episodes, render):
+    17	
+    18	    torch.set_num_threads(2)
+    19	
+    20	    env = create_env(
+    21	        level=level,
+    22	        render=render,
+    23	        max_steps=10000
+    24	    )
+    25	
+    26	    agent = DQNAgent(
+    27	        observation_shape=env.observation_space.shape,
+    28	        n_actions=env.action_space.n,
+    29	        device="cpu"
+    30	    )
+    31	
+    32	    # Cargar modelo entrenado
+    33	    agent.load(model_path)
+    34	    agent.online_network.eval()
+    35	
+    36	    results = []
+    37	    stop = False
+    38	
+    39	    try:
+    40	
+    41	        for episode in range(episodes):
+    42	
+    43	            obs, info = env.reset(seed=1000 + episode)
+    44	
+    45	            terminated = False
+    46	            truncated = False
+    47	
+    48	            total_reward = 0.0
+    49	            steps = 0
+    50	            max_x = info.get("x_pos", 0)
+    51	
+    52	            start = time.perf_counter()
+    53	
+    54	            while not (terminated or truncated):
+    55	
+    56	                # Sin exploracion aleatoria
+    57	                action = agent.select_action(
+    58	                    obs,
+    59	                    epsilon=0.0
+    60	                )
+    61	                if steps % 30 == 0:
+    62	                    print(
+    63	                        "Accion:", COMPLEX_MOVEMENT[action],
+    64	                        "| Posicion X:", info.get("x_pos")
+    65	                    )
+    66	
+    67	                obs, reward, terminated, truncated, info = (
+    68	                    env.step(action)
+    69	                )
+    70	
+    71	                total_reward += reward
+    72	                steps += 1
+    73	
+    74	                max_x = max(
+    75	                    max_x,
+    76	                    info.get("x_pos", 0)
+    77	                )
+    78	
+    79	                if render:
+    80	
+    81	                    frame = env.render()
+    82	
+    83	                    frame = cv2.cvtColor(
+    84	                        frame,
+    85	                        cv2.COLOR_RGB2BGR
+    86	                    )
+    87	
+    88	                    frame = cv2.resize(
+    89	                        frame,
+    90	                        (768, 720),
+    91	                        interpolation=cv2.INTER_NEAREST
+    92	                    )
+    93	
+    94	                    cv2.imshow(
+    95	                        f"Mario IA - Nivel {level}",
+    96	                        frame
+    97	                    )
+    98	
+    99	                    if cv2.waitKey(40) & 0xFF == ord("q"):
+   100	
+   101	                        stop = True
+   102	                        break
+   103	
+   104	            if stop:
+   105	                break
+   106	
+   107	            success = int(info.get("flag_get", False))
+   108	
+   109	            results.append({
+   110	                "agent": (
+   111	                        "double_dqn"
+   112	                        if Path(model_path).parent.name.startswith("double_dqn")
+   113	                        else "dqn"
+   114	                    ),
+   115	                "level": level,
+   116	                "episode": episode + 1,
+   117	                "seed": 1000 + episode,
+   118	                "reward": total_reward,
+   119	                "max_x": max_x,
+   120	                "steps": steps,
+   121	                "success": success,
+   122	                "truncated": truncated,
+   123	                "duration": time.perf_counter() - start
+   124	            })
+   125	
+   126	            print(
+   127	                f"Episodio: {episode + 1} | "
+   128	                f"Reward: {total_reward:.2f} | "
+   129	                f"Distancia: {max_x} | "
+   130	                f"Exito: {success}"
+   131	            )
+   132	
+   133	    finally:
+   134	
+   135	        env.close()
+   136	
+   137	        if render:
+   138	            cv2.destroyAllWindows()
+   139	
+   140	    if not results:
+   141	
+   142	        print("No hay episodios completados.")
+   143	        return
+   144	
+   145	    rewards = [r["reward"] for r in results]
+   146	    distances = [r["max_x"] for r in results]
+   147	    successes = [r["success"] for r in results]
+   148	
+   149	    print("\n--- RESULTADOS DE EVALUACION ---")
+   150	
+   151	    print("Nivel:", level)
+   152	    print("Episodios:", len(results))
+   153	
+   154	    print(
+   155	        f"Recompensa: {np.mean(rewards):.2f}"
+   156	        f" +/- {np.std(rewards):.2f}"
+   157	    )
+   158	
+   159	    print(
+   160	        f"Distancia media: {np.mean(distances):.2f}"
+   161	    )
+   162	
+   163	    print(
+   164	        f"Tasa de exito: "
+   165	        f"{np.mean(successes) * 100:.2f}%"
+   166	    )
+   167	
+   168	    # Guardar resultados
+   169	    run_name = Path(model_path).parent.name
+   170	
+   171	    output = Path("results") / run_name
+   172	
+   173	    output.mkdir(parents=True, exist_ok=True)
+   174	
+   175	    csv_path = output / (
+   176	        f"evaluation_{level}_{time.time_ns()}.csv"
+   177	    )
+   178	
+   179	    with open(
+   180	        csv_path,
+   181	        "w",
+   182	        newline="",
+   183	        encoding="utf-8"
+   184	    ) as file:
+   185	
+   186	        writer = csv.DictWriter(
+   187	            file,
+   188	            fieldnames=results[0].keys()
+   189	        )
+   190	
+   191	        writer.writeheader()
+   192	        writer.writerows(results)
+   193	
+   194	    print("Resultados guardados en:", csv_path)
+   195	
+   196	
+   197	if __name__ == "__main__":
+   198	
+   199	    parser = argparse.ArgumentParser()
+   200	
+   201	    parser.add_argument(
+   202	        "--model",
+   203	        required=True
+   204	    )
+   205	
+   206	    parser.add_argument(
+   207	        "--level",
+   208	        default="1-1"
+   209	    )
+   210	
+   211	    parser.add_argument(
+   212	        "--episodes",
+   213	        type=int,
+   214	        default=10
+   215	    )
+   216	
+   217	    parser.add_argument(
+   218	        "--render",
+   219	        action="store_true"
+   220	    )
+   221	
+   222	    args = parser.parse_args()
+   223	
+   224	    evaluate(
+   225	        args.model,
+   226	        args.level,
+   227	        args.episodes,
+   228	        args.render
+   229	    )
+
+========== baseline.py ==========
+     1	import csv
+     2	import time 
+     3	import numpy as np 
+     4	
+     5	from pathlib import Path
+     6	from environment.mario_env import create_env
+     7	from agents.random_agent import RandomAgent
+     8	
+     9	
+    10	LEVEL = "1-1"
+    11	SEEDS = [42, 123, 456]
+    12	EPISODES = 30 
+    13	MAX_STEPS = 10000
+    14	
+    15	results = []
+    16	
+    17	for seed in SEEDS:
+    18	
+    19	    env = create_env(
+    20	        level = LEVEL, 
+    21	        max_steps=MAX_STEPS
+    22	    )
+    23	
+    24	    env.action_space.seed(seed)
+    25	
+    26	    agent = RandomAgent(env.action_space)
+    27	
+    28	    try:
+    29	
+    30	        for episode in range(EPISODES):
+    31	            obs, info = env.reset(seed = seed + episode)
+    32	
+    33	            total_reward = 0 
+    34	            steps = 0
+    35	            max_x = info.get("x_pos", 0)
+    36	
+    37	            terminated = False 
+    38	            truncated = False 
+    39	
+    40	            start_time = time.perf_counter()
+    41	
+    42	            while not (terminated or truncated):
+    43	                action = agent.select_action(obs)
+    44	
+    45	                obs, reward, terminated, truncated, info = (
+    46	                    env.step(action)
+    47	                )
+    48	
+    49	                total_reward += reward 
+    50	                steps += 1 
+    51	
+    52	                max_x = max(
+    53	                    max_x, 
+    54	                    info.get("x_pos", 0)
+    55	                )
+    56	
+    57	            duration = time.perf_counter() - start_time
+    58	
+    59	            success = int(info.get("flag_get", False))
+    60	
+    61	            results.append({
+    62	                "agent" : "random", 
+    63	                "level": LEVEL, 
+    64	                "seed": seed, 
+    65	                "episode" : episode + 1 , 
+    66	                "reward" : total_reward, 
+    67	                "max_x": max_x, 
+    68	                "steps": steps, 
+    69	                "success": success, 
+    70	                "truncated": truncated, 
+    71	                "duration": duration
+    72	            })
+    73	
+    74	            print(
+    75	                    f"Semilla: {seed} | "
+    76	                f"Episodio: {episode + 1} | "
+    77	                f"Reward: {total_reward:.2f} | "
+    78	                f"Distancia: {max_x} | "
+    79	                f"Exito: {success}"
+    80	            )
+    81	    finally: 
+    82	        env.close()
+    83	        
+    84	# Guardamos resultados
+    85	
+    86	Path("results").mkdir(exist_ok=True)
+    87	
+    88	with open(
+    89	    "results/random_baseline.csv", 
+    90	    "w", 
+    91	    newline= "", 
+    92	    encoding= "utf-8", 
+    93	) as file: 
+    94	    writer = csv.DictWriter(
+    95	        file, 
+    96	        fieldnames=results[0].keys()
+    97	    )
+    98	
+    99	    writer.writeheader()
+   100	    writer.writerows(results)
+   101	
+   102	# Calculamos metricas 
+   103	
+   104	rewards = [r["reward"] for r in results]
+   105	distances = [r["max_x"] for r in results]
+   106	successes = [r["success"] for r in results]
+   107	durations = [r["duration"] for r in results]
+   108	
+   109	print("\n--- RESULTADOS BASELINE ---")
+   110	
+   111	print(f"Episodios: {len(results)}")
+   112	
+   113	print(
+   114	    f"Recompensa media: {np.mean(rewards):.2f}"
+   115	    f" +/- {np.std(rewards):.2f}"
+   116	)
+   117	
+   118	print(
+   119	    f"Posicion maxima media: "
+   120	    f"{np.mean(distances):.2f}"
+   121	)
+   122	
+   123	print(
+   124	    f"Tasa de exito: "
+   125	    f"{np.mean(successes) * 100:.2f}%"
+   126	)
+   127	
+   128	print(
+   129	    f"Tiempo total: "
+   130	    f"{sum(durations):.2f} segundos"
+   131	)
+   132	
+   133	print("\nResultados guardados en results/")
+   134	
+   135	
+   136	
+
+========== configs/dqn_comparacion_42.yaml ==========
+     1	algorithm: dqn
+     2	seed: 42
+     3	level: 1-1
+     4	device: cuda
+     5	total_steps: 100000
+     6	max_episode_steps: 10000
+     7	learning_rate: 0.0001
+     8	gamma: 0.99
+     9	buffer_size: 50000
+    10	batch_size: 128
+    11	learning_starts: 5000
+    12	train_frequency: 4
+    13	target_update_frequency: 1000
+    14	n_step: 1
+    15	success_fraction: 0.0
+    16	epsilon_start: 1.0
+    17	epsilon_end: 0.1
+    18	epsilon_decay_steps: 80000
+    19	reward_shaping: false
+    20	reward_scale: 0.1
+    21	eval_frequency: 5000
+    22	eval_episodes: 3
+
+========== configs/double_dqn_comparacion_42.yaml ==========
+     1	algorithm: double_dqn
+     2	seed: 42
+     3	level: 1-1
+     4	device: cuda
+     5	total_steps: 100000
+     6	max_episode_steps: 10000
+     7	learning_rate: 0.0001
+     8	gamma: 0.99
+     9	buffer_size: 50000
+    10	batch_size: 128
+    11	learning_starts: 5000
+    12	train_frequency: 4
+    13	target_update_frequency: 1000
+    14	n_step: 1
+    15	success_fraction: 0.0
+    16	epsilon_start: 1.0
+    17	epsilon_end: 0.1
+    18	epsilon_decay_steps: 80000
+    19	reward_shaping: false
+    20	reward_scale: 0.1
+    21	eval_frequency: 5000
+    22	eval_episodes: 3
+
+========== models/ganador/config.yaml ==========
+     1	algorithm: double_dqn
+     2	level: "1-1"
+     3	seed: 42
+     4	device: cuda
+     5	# models/double_dqn_seed42_1796231102671785548/best_model.pt
+     6	initial_model: "models/double_dqn_seed42_1796231102671785548/best_model.pt"
+     7	# 100000
+     8	total_steps: 100000
+     9	max_episode_steps: 10000
+    10	
+    11	learning_rate: 0.000025
+    12	gamma: 0.995
+    13	
+    14	buffer_size: 50000
+    15	batch_size: 32
+    16	learning_starts: 5000
+    17	train_frequency: 4
+    18	target_update_frequency: 1000
+    19	
+    20	n_step: 3
+    21	success_fraction: 0.0
+    22	
+    23	epsilon_start: 0.2
+    24	epsilon_end: 0.05
+    25	epsilon_decay_steps: 80000
+    26	
+    27	reward_shaping: true
+    28	death_penalty: 25.0
+    29	success_bonus: 300.0
+    30	reward_scale: 0.1
+    31	
+    32	eval_frequency: 2500
+    33	eval_episodes: 3
+    34	
+    35	#initial_model: "models/double_dqn_seed42_1796222040649520223/best_model.pt"
+    36	#initial_model: "models/double_dqn_seed42_1795683532705002500/best_model.pt"
+    37	#"double_dqn_seed42_1795683532705002500" Ahora porbamos con esto 
+    38	# "models/double_dqn_seed42_1796214573987127013/best_model.pt"

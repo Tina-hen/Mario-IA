@@ -1,0 +1,7 @@
+Algoritmo,Semilla,Episodios,Retorno,DT episodios,Distancia,Exito (%)
+double_dqn,42,30,140.0,0.0,594.0,0.0
+double_dqn,123,30,270.0,0.0,722.0,0.0
+double_dqn,456,30,1048.0,0.0,1127.0,0.0
+dqn,42,30,250.0,0.0,313.0,0.0
+dqn,123,30,140.0,0.0,594.0,0.0
+dqn,456,30,247.0,0.0,310.0,0.0
