@@ -172,7 +172,11 @@ y de la evaluación de generalización.
 - baseline.py: agente aleatorio.
 - live_mario.py: visualización en directo.
 - train_multinivel.py: entrenamiento conjunto en varios niveles.
-
+- analizar_aprendizaje.py: análisis de las curvas de aprendizaje,
+  eficiencia de muestras y coste computacional.
+- analizar_barridos.py: análisis de sensibilidad de hiperparámetros
+  y generación de resultados estadísticos para las tres semillas.
+  
 ## Hardware y software
 
 - NVIDIA GeForce RTX 5070 Ti.

@@ -1,14 +1,11 @@
+# Entornos virtuales
 .venv/
-__pycache__/
-*.pyc
-.vscode/
+.venv-*/
 .conda/
-.venv/
-.venv-py312/
+
+# Archivos temporales de Python
 __pycache__/
 *.pyc
 
-.venv/
-.venv-py312/
-__pycache__/
-*.pyc
+# Configuración local del editor
+.vscode/
